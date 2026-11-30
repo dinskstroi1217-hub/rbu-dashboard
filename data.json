@@ -1,14 +1,14 @@
 {
-  "updated": "2026-11-30T06:30:18.824Z",
+  "updated": "2026-11-30T08:30:21.700Z",
   "source_freshness": {
     "sheets": {
-      "batch_id": "6643861bbc9a41c482a2944bf4fd49a7",
-      "published_at": "2026-11-30T06:15:37.095924+00:00",
+      "batch_id": "c25c887fa7a0430f9015db94a5110896",
+      "published_at": "2026-11-30T08:16:29.627550+00:00",
       "last_refresh_status": "ok",
       "dispatcher_diagnostics": [
         {
           "base": "НТ",
-          "accepted_rows": 6054,
+          "accepted_rows": 6055,
           "unknown_grade_rows": 14
         },
         {
@@ -23,122 +23,122 @@
         },
         {
           "base": "ТИМ",
-          "accepted_rows": 4023,
+          "accepted_rows": 4024,
           "unknown_grade_rows": 1
         }
       ],
       "sources": [
         {
           "source": "dispatcher_din",
-          "fetched_at": "2026-11-30T06:15:09.732Z",
+          "fetched_at": "2026-11-30T08:15:14.097Z",
           "event_through": "2026-11-29",
           "rows": 36521
         },
         {
           "source": "dispatcher_din_fmt",
-          "fetched_at": "2026-11-30T06:15:18.361Z",
+          "fetched_at": "2026-11-30T08:15:24.550Z",
           "event_through": "2026-11-29",
           "rows": 36521
         },
         {
           "source": "dispatcher_kr",
-          "fetched_at": "2026-11-30T06:15:07.375Z",
+          "fetched_at": "2026-11-30T08:15:11.590Z",
           "event_through": "2026-11-29",
           "rows": 17011
         },
         {
           "source": "dispatcher_kr_fmt",
-          "fetched_at": "2026-11-30T06:15:15.850Z",
+          "fetched_at": "2026-11-30T08:15:22.125Z",
           "event_through": "2026-11-29",
           "rows": 17011
         },
         {
           "source": "dispatcher_nt",
-          "fetched_at": "2026-11-30T06:15:05.248Z",
+          "fetched_at": "2026-11-30T08:15:07.725Z",
           "event_through": "2026-11-30",
           "rows": 25127
         },
         {
           "source": "dispatcher_nt_fmt",
-          "fetched_at": "2026-11-30T06:15:14.203Z",
+          "fetched_at": "2026-11-30T08:15:19.937Z",
           "event_through": "2026-11-30",
           "rows": 25127
         },
         {
           "source": "dispatcher_tim",
-          "fetched_at": "2026-11-30T06:15:11.420Z",
+          "fetched_at": "2026-11-30T08:15:16.349Z",
           "event_through": "2026-11-30",
           "rows": 20341
         },
         {
           "source": "dispatcher_tim_fmt",
-          "fetched_at": "2026-11-30T06:15:19.946Z",
+          "fetched_at": "2026-11-30T08:15:26.390Z",
           "event_through": "2026-11-30",
           "rows": 20341
         },
         {
           "source": "enert_materials_fmt",
-          "fetched_at": "2026-11-30T06:15:34.654Z",
+          "fetched_at": "2026-11-30T08:16:27.145Z",
           "event_through": "2026-11-29",
           "rows": 37993
         },
         {
           "source": "jbi_sales_din",
-          "fetched_at": "2026-11-30T06:15:21.818Z",
-          "event_through": "2026-11-28",
+          "fetched_at": "2026-11-30T08:15:28.491Z",
+          "event_through": "2026-11-30",
           "rows": 21140
         },
         {
           "source": "jbi_sales_kr",
-          "fetched_at": "2026-11-30T06:15:24.953Z",
+          "fetched_at": "2026-11-30T08:15:33.027Z",
           "event_through": "2026-11-23",
           "rows": 13126
         },
         {
           "source": "jbi_sales_tim",
-          "fetched_at": "2026-11-30T06:15:23.016Z",
+          "fetched_at": "2026-11-30T08:15:30.901Z",
           "event_through": "2026-11-30",
           "rows": 7132
         },
         {
           "source": "kip_din",
-          "fetched_at": "2026-11-30T06:15:26.091Z",
+          "fetched_at": "2026-11-30T08:15:34.050Z",
           "event_through": null,
           "rows": 653
         },
         {
           "source": "kip_kr",
-          "fetched_at": "2026-11-30T06:15:29.176Z",
+          "fetched_at": "2026-11-30T08:15:35.551Z",
           "event_through": null,
           "rows": 475
         },
         {
           "source": "kip_nt",
-          "fetched_at": "2026-11-30T06:15:28.116Z",
+          "fetched_at": "2026-11-30T08:15:35.064Z",
           "event_through": null,
           "rows": 577
         },
         {
           "source": "kip_spectech",
-          "fetched_at": "2026-11-30T06:15:32.129Z",
+          "fetched_at": "2026-11-30T08:15:38.347Z",
           "event_through": null,
           "rows": 760
         },
         {
           "source": "kip_tim",
-          "fetched_at": "2026-11-30T06:15:30.402Z",
+          "fetched_at": "2026-11-30T08:15:36.105Z",
           "event_through": null,
           "rows": 566
         },
         {
           "source": "kip_tyagachi",
-          "fetched_at": "2026-11-30T06:15:31.439Z",
+          "fetched_at": "2026-11-30T08:15:37.178Z",
           "event_through": null,
           "rows": 689
         },
         {
           "source": "recipes",
-          "fetched_at": "2026-11-30T06:15:12.565Z",
+          "fetched_at": "2026-11-30T08:15:17.539Z",
           "event_through": "2024-03-01",
           "rows": 57
         }
@@ -563928,7 +563928,7 @@
             "shipmentVolume": 65.2
           }
         },
-        "shipmentVolume": 149.9
+        "shipmentVolume": 52
       },
       "ДИН 1": {
         "totalVolume": 152.7,
@@ -567136,7 +567136,7 @@
                 "devChem": -0.71
               }
             ],
-            "shipmentVolume": 61.5
+            "shipmentVolume": 53.1
           },
           "300Б": {
             "totalVolume": 22.3,
@@ -567187,7 +567187,7 @@
                 "devChem": -4.61
               }
             ],
-            "shipmentVolume": 49.3
+            "shipmentVolume": 32.5
           },
           "100Б": {
             "totalVolume": 6.1,
@@ -567243,7 +567243,7 @@
             "shipmentVolume": 16.8
           }
         },
-        "shipmentVolume": 153.3
+        "shipmentVolume": 111.3
       },
       "ДИН 1": {
         "totalVolume": 255.5,
@@ -570415,7 +570415,7 @@
                 "devChem": -5.38
               }
             ],
-            "shipmentVolume": 90.5
+            "shipmentVolume": 82.5
           },
           "400Б": {
             "totalVolume": 10,
@@ -570445,7 +570445,7 @@
             "shipmentVolume": 10
           }
         },
-        "shipmentVolume": 179.7
+        "shipmentVolume": 171.7
       },
       "ДИН 1": {
         "totalVolume": 212.45,
@@ -574373,7 +574373,7 @@
             "shipmentVolume": 31
           }
         },
-        "shipmentVolume": 493.59999999999997
+        "shipmentVolume": 462.59999999999997
       },
       "ДИН 1": {
         "totalVolume": 240.6,
@@ -581955,7 +581955,7 @@
             "shipmentVolume": 62
           }
         },
-        "shipmentVolume": 89.7
+        "shipmentVolume": 27.7
       },
       "ДИН 1": {
         "totalVolume": 160.2,
@@ -589527,7 +589527,7 @@
             "shipmentVolume": 47
           }
         },
-        "shipmentVolume": 242.39999999999998
+        "shipmentVolume": 195.39999999999998
       },
       "ДИН 1": {
         "totalVolume": 84.4,
@@ -592645,7 +592645,7 @@
             "shipmentVolume": 61
           }
         },
-        "shipmentVolume": 329.5
+        "shipmentVolume": 268.5
       },
       "ДИН 1": {
         "totalVolume": 2.7,
@@ -594828,7 +594828,7 @@
             "shipmentVolume": 55
           }
         },
-        "shipmentVolume": 298.1
+        "shipmentVolume": 243.1
       },
       "ДИН 1": {
         "totalVolume": 34.6,
@@ -597220,7 +597220,7 @@
                 "devChem": 11.25
               }
             ],
-            "shipmentVolume": 92
+            "shipmentVolume": 2
           },
           "250Б": {
             "totalVolume": 10,
@@ -597487,7 +597487,7 @@
             "shipmentVolume": 114
           }
         },
-        "shipmentVolume": 349.5
+        "shipmentVolume": 259.5
       },
       "ДИН 1": {
         "totalVolume": 204.07,
@@ -600556,7 +600556,7 @@
             "shipmentVolume": 176
           }
         },
-        "shipmentVolume": 372.5
+        "shipmentVolume": 196.5
       },
       "ДИН 1": {
         "totalVolume": 107,
@@ -602729,7 +602729,7 @@
                 "devChem": 18.13
               }
             ],
-            "shipmentVolume": 73.5
+            "shipmentVolume": 52
           },
           "100Б": {
             "totalVolume": 6.5,
@@ -602831,7 +602831,7 @@
                 "devChem": -9.66
               }
             ],
-            "shipmentVolume": 16.7
+            "shipmentVolume": 12.2
           },
           "М200 Р": {
             "totalVolume": 10.3,
@@ -602902,7 +602902,7 @@
             "shipmentVolume": 168
           }
         },
-        "shipmentVolume": 277
+        "shipmentVolume": 83
       },
       "ДИН 1": {
         "totalVolume": 171.1,
@@ -606124,7 +606124,7 @@
             "shipmentVolume": 115
           }
         },
-        "shipmentVolume": 284.7
+        "shipmentVolume": 169.7
       },
       "ДИН 1": {
         "totalVolume": 32,
@@ -609695,7 +609695,7 @@
             "shipmentVolume": 166
           }
         },
-        "shipmentVolume": 303.7
+        "shipmentVolume": 137.7
       },
       "ДИН 1": {
         "totalVolume": 209,
@@ -614093,7 +614093,7 @@
             "shipmentVolume": 164.5
           }
         },
-        "shipmentVolume": 433.8
+        "shipmentVolume": 269.3
       },
       "ДИН 1": {
         "totalVolume": 123.3,
@@ -617857,7 +617857,7 @@
             "shipmentVolume": 63.5
           }
         },
-        "shipmentVolume": 224.5
+        "shipmentVolume": 161
       },
       "ДИН 2": {
         "totalVolume": 235.4,
@@ -621784,7 +621784,7 @@
             "shipmentVolume": 103
           }
         },
-        "shipmentVolume": 324.2
+        "shipmentVolume": 221.2
       },
       "ДИН 1": {
         "totalVolume": 168.3,
@@ -626536,7 +626536,7 @@
             "shipmentVolume": 95
           }
         },
-        "shipmentVolume": 159.3
+        "shipmentVolume": 64.3
       },
       "ДИН 1": {
         "totalVolume": 112,
@@ -630843,7 +630843,7 @@
             "shipmentVolume": 89
           }
         },
-        "shipmentVolume": 199.7
+        "shipmentVolume": 110.7
       },
       "ДИН 1": {
         "totalVolume": 137.4,
@@ -634119,7 +634119,7 @@
             "shipmentVolume": 72.5
           }
         },
-        "shipmentVolume": 219.39999999999998
+        "shipmentVolume": 146.89999999999998
       },
       "ДИН 2": {
         "totalVolume": 174.4,
@@ -661168,7 +661168,7 @@
                 "devChem": -99.56
               }
             ],
-            "shipmentVolume": 4.5
+            "shipmentVolume": 184.5
           },
           "300Б": {
             "totalVolume": 12.5,
@@ -661948,7 +661948,7 @@
             ]
           }
         },
-        "shipmentVolume": 110
+        "shipmentVolume": 290
       }
     },
     "2026-10-02": {
@@ -679593,7 +679593,7 @@
                 "devChem": -0.65
               }
             ],
-            "shipmentVolume": 211
+            "shipmentVolume": 31
           },
           "350Б": {
             "totalVolume": 20,
@@ -679659,7 +679659,7 @@
                 "devChem": -1.74
               }
             ],
-            "shipmentVolume": 13.5
+            "shipmentVolume": 6.5
           },
           "М300Б\\Х": {
             "totalVolume": 0,
@@ -679676,7 +679676,7 @@
             "shipmentVolume": 7.5
           }
         },
-        "shipmentVolume": 252
+        "shipmentVolume": 57.5
       },
       "ДИН 1": {
         "totalVolume": 97.5,
@@ -682999,7 +682999,7 @@
                 "devChem": -6.72
               }
             ],
-            "shipmentVolume": 60.5
+            "shipmentVolume": 31.5
           },
           "250Б": {
             "totalVolume": 48,
@@ -683113,7 +683113,7 @@
             "shipmentVolume": 48
           }
         },
-        "shipmentVolume": 152
+        "shipmentVolume": 123
       },
       "ДИН 1": {
         "totalVolume": 306.7,
@@ -705328,7 +705328,7 @@
                 "devChem": -3.55
               }
             ],
-            "shipmentVolume": 45
+            "shipmentVolume": 10
           },
           "250Б": {
             "totalVolume": 10,
@@ -705355,7 +705355,7 @@
                 "devChem": 1.79
               }
             ],
-            "shipmentVolume": 75
+            "shipmentVolume": 10
           },
           "350Б": {
             "totalVolume": 0,
@@ -705372,7 +705372,7 @@
             "shipmentVolume": 79
           }
         },
-        "shipmentVolume": 199
+        "shipmentVolume": 20
       },
       "ДИН 2": {
         "totalVolume": 148.1,
@@ -761809,7 +761809,8 @@
                 "devGravel": -6.37,
                 "devChem": -6.43
               }
-            ]
+            ],
+            "shipmentVolume": 25
           },
           "300Б": {
             "totalVolume": 12,
@@ -761847,7 +761848,8 @@
                 "devGravel": -6.53,
                 "devChem": -4.84
               }
-            ]
+            ],
+            "shipmentVolume": 12
           },
           "100Б": {
             "totalVolume": 45,
@@ -761945,7 +761947,8 @@
                 "devGravel": 8.58,
                 "devChem": 0
               }
-            ]
+            ],
+            "shipmentVolume": 45.5
           },
           "350Б": {
             "totalVolume": 9,
@@ -761971,7 +761974,8 @@
                 "devGravel": -6.34,
                 "devChem": -5.88
               }
-            ]
+            ],
+            "shipmentVolume": 9
           },
           "500Б": {
             "totalVolume": 57.5,
@@ -762057,7 +762061,8 @@
                 "devGravel": -4.63,
                 "devChem": -24.74
               }
-            ]
+            ],
+            "shipmentVolume": 57.5
           },
           "400Б": {
             "totalVolume": 35.5,
@@ -762131,9 +762136,11 @@
                 "devGravel": -5.82,
                 "devChem": 0
               }
-            ]
+            ],
+            "shipmentVolume": 35.5
           }
-        }
+        },
+        "shipmentVolume": 184.5
       },
       "ДИН 1": {
         "totalVolume": 139,
@@ -763413,7 +763420,8 @@
                 "devGravel": -9.35,
                 "devChem": -6.05
               }
-            ]
+            ],
+            "shipmentVolume": 66
           },
           "М100 Р": {
             "totalVolume": 1.5,
@@ -763439,7 +763447,8 @@
                 "devGravel": 0,
                 "devChem": -98.67
               }
-            ]
+            ],
+            "shipmentVolume": 1.5
           },
           "300Б": {
             "totalVolume": 29,
@@ -763513,7 +763522,8 @@
                 "devGravel": -1.59,
                 "devChem": -4.57
               }
-            ]
+            ],
+            "shipmentVolume": 29
           },
           "200Б": {
             "totalVolume": 4.2,
@@ -763575,7 +763585,8 @@
                 "devGravel": -2.8,
                 "devChem": -26.09
               }
-            ]
+            ],
+            "shipmentVolume": 4.2
           },
           "250Б": {
             "totalVolume": 22.2,
@@ -763637,9 +763648,11 @@
                 "devGravel": -0.61,
                 "devChem": -2.55
               }
-            ]
+            ],
+            "shipmentVolume": 22.2
           }
-        }
+        },
+        "shipmentVolume": 122.9
       },
       "ТИМ": {
         "totalVolume": 83.9,
@@ -763909,7 +763922,8 @@
                 "devGravel": -6.42,
                 "devChem": 66.67
               }
-            ]
+            ],
+            "shipmentVolume": 20
           },
           "300Б": {
             "totalVolume": 36,
@@ -763983,7 +763997,8 @@
                 "devGravel": -1.33,
                 "devChem": -4.84
               }
-            ]
+            ],
+            "shipmentVolume": 36
           },
           "200Б": {
             "totalVolume": 5.4,
@@ -764021,7 +764036,8 @@
                 "devGravel": -2.5,
                 "devChem": -105.43
               }
-            ]
+            ],
+            "shipmentVolume": 5.4
           },
           "М250КРЫШКИ": {
             "totalVolume": 10.5,
@@ -764047,7 +764063,8 @@
                 "devGravel": 3.81,
                 "devChem": 29.29
               }
-            ]
+            ],
+            "shipmentVolume": 10.5
           },
           "250Б": {
             "totalVolume": 12,
@@ -764085,9 +764102,11 @@
                 "devGravel": 1.11,
                 "devChem": -2.3
               }
-            ]
+            ],
+            "shipmentVolume": 12
           }
-        }
+        },
+        "shipmentVolume": 83.9
       },
       "ДИН": {
         "totalVolume": 244.1,
@@ -764273,7 +764292,8 @@
                 "devGravel": -20.37,
                 "devChem": 14.71
               }
-            ]
+            ],
+            "shipmentVolume": 125
           },
           "300Б": {
             "totalVolume": 28,
@@ -764335,7 +764355,8 @@
                 "devGravel": -13.63,
                 "devChem": 4.3
               }
-            ]
+            ],
+            "shipmentVolume": 28
           },
           "150Б": {
             "totalVolume": 2.5,
@@ -764399,7 +764420,8 @@
                 "devGravel": -2.64,
                 "devChem": -27.69
               }
-            ]
+            ],
+            "shipmentVolume": 13
           },
           "М250КОЛЬЦА": {
             "totalVolume": 16,
@@ -764617,7 +764639,8 @@
                 "devGravel": 19.76,
                 "devChem": -27.5
               }
-            ]
+            ],
+            "shipmentVolume": 16
           },
           "250Б": {
             "totalVolume": 7.8,
@@ -764667,7 +764690,8 @@
                 "devGravel": -10.65,
                 "devChem": -89.84
               }
-            ]
+            ],
+            "shipmentVolume": 7.8
           },
           "М100БФБС": {
             "totalVolume": 34.9,
@@ -765089,7 +765113,8 @@
                 "devGravel": -6.98,
                 "devChem": 33.33
               }
-            ]
+            ],
+            "shipmentVolume": 36.4
           },
           "М250ФБС": {
             "totalVolume": 1.5,
@@ -765153,7 +765178,8 @@
                 "devGravel": -6,
                 "devChem": 6.52
               }
-            ]
+            ],
+            "shipmentVolume": 4
           },
           "М400СТОЛБЫ": {
             "totalVolume": 14.9,
@@ -765192,8 +765218,23 @@
                 "devChem": -45.71
               }
             ]
+          },
+          "400Б": {
+            "totalVolume": 0,
+            "dispatcherVolume": 0,
+            "factCement": 0,
+            "factSand": 0,
+            "factGravel": 0,
+            "factChem": 0,
+            "normCement": 0,
+            "normSand": 0,
+            "normGravel": 0,
+            "normChem": 0,
+            "batches": [],
+            "shipmentVolume": 14.9
           }
-        }
+        },
+        "shipmentVolume": 245.1
       }
     },
     "2026-10-31": {
@@ -765369,7 +765410,8 @@
                 "devGravel": -19.75,
                 "devChem": 33.75
               }
-            ]
+            ],
+            "shipmentVolume": 120
           },
           "300Б": {
             "totalVolume": 24.8,
@@ -765431,7 +765473,8 @@
                 "devGravel": -11.56,
                 "devChem": -7.83
               }
-            ]
+            ],
+            "shipmentVolume": 24.8
           },
           "200Б": {
             "totalVolume": 3.5,
@@ -765457,7 +765500,8 @@
                 "devGravel": -8.06,
                 "devChem": -1.86
               }
-            ]
+            ],
+            "shipmentVolume": 3.5
           },
           "250Б": {
             "totalVolume": 39,
@@ -765519,7 +765563,8 @@
                 "devGravel": -6.6,
                 "devChem": -5.16
               }
-            ]
+            ],
+            "shipmentVolume": 39
           },
           "М200 Р": {
             "totalVolume": 3.5,
@@ -765545,7 +765590,8 @@
                 "devGravel": 0,
                 "devChem": 11.52
               }
-            ]
+            ],
+            "shipmentVolume": 2
           },
           "М100 Р": {
             "totalVolume": 2,
@@ -765571,9 +765617,11 @@
                 "devGravel": 0,
                 "devChem": -104
               }
-            ]
+            ],
+            "shipmentVolume": 2
           }
-        }
+        },
+        "shipmentVolume": 191.3
       },
       "ДИН 2": {
         "totalVolume": 250.9,
@@ -766681,7 +766729,8 @@
                 "devGravel": -12.76,
                 "devChem": -4.84
               }
-            ]
+            ],
+            "shipmentVolume": 49.5
           },
           "350Б": {
             "totalVolume": 24.5,
@@ -766755,7 +766804,8 @@
                 "devGravel": 1.02,
                 "devChem": -5.88
               }
-            ]
+            ],
+            "shipmentVolume": 24.5
           },
           "М300Б\\Х": {
             "totalVolume": 4.5,
@@ -766781,7 +766831,8 @@
                 "devGravel": -0.08,
                 "devChem": 0
               }
-            ]
+            ],
+            "shipmentVolume": 4.5
           },
           "200Б": {
             "totalVolume": 10,
@@ -766831,7 +766882,8 @@
                 "devGravel": -3.6,
                 "devChem": 4.35
               }
-            ]
+            ],
+            "shipmentVolume": 10
           },
           "250Б": {
             "totalVolume": 23.5,
@@ -766881,7 +766933,8 @@
                 "devGravel": 0.22,
                 "devChem": -4.08
               }
-            ]
+            ],
+            "shipmentVolume": 23.5
           },
           "М350Б\\Х": {
             "totalVolume": 12,
@@ -766919,7 +766972,8 @@
                 "devGravel": -10.96,
                 "devChem": 0
               }
-            ]
+            ],
+            "shipmentVolume": 12
           },
           "М100 Р": {
             "totalVolume": 0,
@@ -766932,9 +766986,11 @@
             "normSand": 0,
             "normGravel": 0,
             "normChem": 0,
-            "batches": []
+            "batches": [],
+            "shipmentVolume": 5
           }
-        }
+        },
+        "shipmentVolume": 129
       },
       "ТИМ": {
         "totalVolume": 250.7,
@@ -767060,7 +767116,8 @@
                 "devGravel": -8.87,
                 "devChem": -0.98
               }
-            ]
+            ],
+            "shipmentVolume": 82
           },
           "250Б": {
             "totalVolume": 30.5,
@@ -767122,7 +767179,8 @@
                 "devGravel": -10.23,
                 "devChem": -2.68
               }
-            ]
+            ],
+            "shipmentVolume": 30.5
           },
           "300Б": {
             "totalVolume": 19,
@@ -767160,7 +767218,8 @@
                 "devGravel": -8.6,
                 "devChem": -0.23
               }
-            ]
+            ],
+            "shipmentVolume": 19
           },
           "М250КОЛЬЦА": {
             "totalVolume": 15.5,
@@ -767366,7 +767425,8 @@
                 "devGravel": -9.18,
                 "devChem": -10
               }
-            ]
+            ],
+            "shipmentVolume": 15.5
           },
           "100Б": {
             "totalVolume": 103.7,
@@ -767524,9 +767584,11 @@
                 "devGravel": 0,
                 "devChem": 0
               }
-            ]
+            ],
+            "shipmentVolume": 106
           }
-        }
+        },
+        "shipmentVolume": 253
       },
       "ДИН": {
         "totalVolume": 250.9,
@@ -767832,7 +767894,8 @@
                 "devGravel": 0.19,
                 "devChem": 44.44
               }
-            ]
+            ],
+            "shipmentVolume": 35.2
           },
           "300Б": {
             "totalVolume": 163.5,
@@ -768134,7 +768197,8 @@
                 "devGravel": -10.06,
                 "devChem": 7.9
               }
-            ]
+            ],
+            "shipmentVolume": 164.5
           },
           "М250КОЛЬЦА": {
             "totalVolume": 13.3,
@@ -768316,7 +768380,8 @@
                 "devGravel": 28.94,
                 "devChem": -100
               }
-            ]
+            ],
+            "shipmentVolume": 13.3
           },
           "200Б": {
             "totalVolume": 14.95,
@@ -768390,7 +768455,8 @@
                 "devGravel": 227.85,
                 "devChem": 117.39
               }
-            ]
+            ],
+            "shipmentVolume": 11.3
           },
           "250Б": {
             "totalVolume": 8.7,
@@ -768440,7 +768506,8 @@
                 "devGravel": -2.4,
                 "devChem": 7.14
               }
-            ]
+            ],
+            "shipmentVolume": 13
           },
           "350Б": {
             "totalVolume": 1.4,
@@ -768466,7 +768533,8 @@
                 "devGravel": -13.42,
                 "devChem": -91.6
               }
-            ]
+            ],
+            "shipmentVolume": 1.4
           },
           "М250КРЫШКИ": {
             "totalVolume": 13,
@@ -768504,7 +768572,8 @@
                 "devGravel": 3.92,
                 "devChem": -30.83
               }
-            ]
+            ],
+            "shipmentVolume": 13
           },
           "М200 Р": {
             "totalVolume": 1.5,
@@ -768530,9 +768599,11 @@
                 "devGravel": 0,
                 "devChem": 10.75
               }
-            ]
+            ],
+            "shipmentVolume": 1.5
           }
-        }
+        },
+        "shipmentVolume": 253.20000000000002
       }
     },
     "2026-11-01": {
@@ -768768,7 +768839,8 @@
                 "devGravel": -22.45,
                 "devChem": 22.75
               }
-            ]
+            ],
+            "shipmentVolume": 174
           },
           "300Б": {
             "totalVolume": 24,
@@ -768818,7 +768890,8 @@
                 "devGravel": -2.81,
                 "devChem": -3.23
               }
-            ]
+            ],
+            "shipmentVolume": 24
           },
           "250Б": {
             "totalVolume": 28.5,
@@ -768868,7 +768941,8 @@
                 "devGravel": -6.17,
                 "devChem": -3.17
               }
-            ]
+            ],
+            "shipmentVolume": 30
           },
           "400Б": {
             "totalVolume": 8,
@@ -768894,9 +768968,11 @@
                 "devGravel": -4.98,
                 "devChem": -4.61
               }
-            ]
+            ],
+            "shipmentVolume": 8
           }
-        }
+        },
+        "shipmentVolume": 236
       },
       "ДИН 2": {
         "totalVolume": 144.1,
@@ -769688,7 +769764,8 @@
                 "devGravel": 0.2,
                 "devChem": -9.78
               }
-            ]
+            ],
+            "shipmentVolume": 3
           },
           "300Б": {
             "totalVolume": 70.4,
@@ -769846,7 +769923,8 @@
                 "devGravel": -11.49,
                 "devChem": -8.42
               }
-            ]
+            ],
+            "shipmentVolume": 70.4
           },
           "250Б": {
             "totalVolume": 6,
@@ -769872,7 +769950,8 @@
                 "devGravel": 0.36,
                 "devChem": -8.33
               }
-            ]
+            ],
+            "shipmentVolume": 6
           },
           "М100 Р": {
             "totalVolume": 0,
@@ -769885,9 +769964,11 @@
             "normSand": 0,
             "normGravel": 0,
             "normChem": 0,
-            "batches": []
+            "batches": [],
+            "shipmentVolume": 5
           }
-        }
+        },
+        "shipmentVolume": 84.4
       },
       "ТИМ": {
         "totalVolume": 166.2,
@@ -770121,7 +770202,8 @@
                 "devGravel": -3.06,
                 "devChem": 0
               }
-            ]
+            ],
+            "shipmentVolume": 16.7
           },
           "350Б": {
             "totalVolume": 138,
@@ -770315,7 +770397,8 @@
                 "devGravel": -5.66,
                 "devChem": -1.37
               }
-            ]
+            ],
+            "shipmentVolume": 140
           },
           "300Б": {
             "totalVolume": 5.5,
@@ -770353,7 +770436,8 @@
                 "devGravel": -0.95,
                 "devChem": -4.52
               }
-            ]
+            ],
+            "shipmentVolume": 5.5
           },
           "250Б": {
             "totalVolume": 6,
@@ -770379,9 +770463,11 @@
                 "devGravel": 0.06,
                 "devChem": -1.79
               }
-            ]
+            ],
+            "shipmentVolume": 6
           }
-        }
+        },
+        "shipmentVolume": 168.2
       },
       "ДИН": {
         "totalVolume": 144.1,
@@ -770567,7 +770653,8 @@
                 "devGravel": 40,
                 "devChem": -36.11
               }
-            ]
+            ],
+            "shipmentVolume": 14.4
           },
           "350Б": {
             "totalVolume": 26,
@@ -770617,7 +770704,8 @@
                 "devGravel": -8.76,
                 "devChem": -97.3
               }
-            ]
+            ],
+            "shipmentVolume": 26
           },
           "М100БФБС": {
             "totalVolume": 34,
@@ -770907,7 +770995,8 @@
                 "devGravel": -5.47,
                 "devChem": 44.44
               }
-            ]
+            ],
+            "shipmentVolume": 34
           },
           "250Б": {
             "totalVolume": 6,
@@ -770933,7 +771022,8 @@
                 "devGravel": -4.69,
                 "devChem": -96.73
               }
-            ]
+            ],
+            "shipmentVolume": 6
           },
           "300Б": {
             "totalVolume": 54.8,
@@ -771055,7 +771145,8 @@
                 "devGravel": -15.26,
                 "devChem": -95.34
               }
-            ]
+            ],
+            "shipmentVolume": 54.8
           },
           "200Б": {
             "totalVolume": 8.9,
@@ -771129,9 +771220,11 @@
                 "devGravel": 10,
                 "devChem": -108.7
               }
-            ]
+            ],
+            "shipmentVolume": 8.9
           }
-        }
+        },
+        "shipmentVolume": 144.1
       }
     },
     "2026-11-02": {
@@ -771247,7 +771340,8 @@
                 "devGravel": -5.67,
                 "devChem": -2.14
               }
-            ]
+            ],
+            "shipmentVolume": 64.5
           },
           "400Б": {
             "totalVolume": 12.9,
@@ -771285,7 +771379,8 @@
                 "devGravel": -6.52,
                 "devChem": -4.16
               }
-            ]
+            ],
+            "shipmentVolume": 12.9
           },
           "200Б": {
             "totalVolume": 3,
@@ -771323,7 +771418,8 @@
                 "devGravel": -0.2,
                 "devChem": -8.7
               }
-            ]
+            ],
+            "shipmentVolume": 3
           },
           "300Б": {
             "totalVolume": 15,
@@ -771385,9 +771481,25 @@
                 "devGravel": -3.71,
                 "devChem": -3.23
               }
-            ]
+            ],
+            "shipmentVolume": 15
+          },
+          "450Б": {
+            "totalVolume": 0,
+            "dispatcherVolume": 0,
+            "factCement": 0,
+            "factSand": 0,
+            "factGravel": 0,
+            "factChem": 0,
+            "normCement": 0,
+            "normSand": 0,
+            "normGravel": 0,
+            "normChem": 0,
+            "batches": [],
+            "shipmentVolume": 199
           }
-        }
+        },
+        "shipmentVolume": 95.4
       },
       "ДИН 1": {
         "totalVolume": 322.9,
@@ -772277,7 +772389,8 @@
                 "devGravel": 0.68,
                 "devChem": -2.38
               }
-            ]
+            ],
+            "shipmentVolume": 15
           },
           "М250КРЫШКИ": {
             "totalVolume": 10.5,
@@ -772303,7 +772416,8 @@
                 "devGravel": 3.2,
                 "devChem": 29.29
               }
-            ]
+            ],
+            "shipmentVolume": 10.5
           },
           "300Б": {
             "totalVolume": 30,
@@ -772365,7 +772479,8 @@
                 "devGravel": 0.13,
                 "devChem": -2.82
               }
-            ]
+            ],
+            "shipmentVolume": 30
           },
           "М100БФБС": {
             "totalVolume": 44.5,
@@ -772931,7 +773046,8 @@
                 "devGravel": -14.34,
                 "devChem": 66.67
               }
-            ]
+            ],
+            "shipmentVolume": 44.5
           },
           "150Б": {
             "totalVolume": 4,
@@ -772957,9 +773073,11 @@
                 "devGravel": -0.56,
                 "devChem": 0
               }
-            ]
+            ],
+            "shipmentVolume": 4
           }
-        }
+        },
+        "shipmentVolume": 104
       },
       "ДИН": {
         "totalVolume": 389.5,
@@ -773037,7 +773155,8 @@
                 "devGravel": -7.74,
                 "devChem": -2.22
               }
-            ]
+            ],
+            "shipmentVolume": 32.2
           },
           "250Б": {
             "totalVolume": 323.2,
@@ -773555,7 +773674,8 @@
                 "devGravel": -6.09,
                 "devChem": -95.63
               }
-            ]
+            ],
+            "shipmentVolume": 323.2
           },
           "150Б": {
             "totalVolume": 5.5,
@@ -773607,7 +773727,8 @@
                 "devGravel": -9.55,
                 "devChem": -7.02
               }
-            ]
+            ],
+            "shipmentVolume": 16.4
           },
           "М250КОЛЬЦА": {
             "totalVolume": 4,
@@ -773669,7 +773790,8 @@
                 "devGravel": 34.47,
                 "devChem": -100
               }
-            ]
+            ],
+            "shipmentVolume": 5
           },
           "М400СТОЛБЫ": {
             "totalVolume": 14.9,
@@ -773733,7 +773855,8 @@
                 "devGravel": 1.33,
                 "devChem": -98.19
               }
-            ]
+            ],
+            "shipmentVolume": 1.2
           },
           "М250КРЫШКИ": {
             "totalVolume": 12.5,
@@ -773771,9 +773894,11 @@
                 "devGravel": 3.24,
                 "devChem": -31.67
               }
-            ]
+            ],
+            "shipmentVolume": 12.5
           }
-        }
+        },
+        "shipmentVolume": 390.49999999999994
       }
     },
     "2026-11-03": {
@@ -773853,7 +773978,8 @@
                 "devGravel": -8.1,
                 "devChem": -4.35
               }
-            ]
+            ],
+            "shipmentVolume": 20.3
           },
           "350Б": {
             "totalVolume": 23.97,
@@ -773915,7 +774041,8 @@
                 "devGravel": 2.88,
                 "devChem": 5.88
               }
-            ]
+            ],
+            "shipmentVolume": 24.5
           },
           "250Б": {
             "totalVolume": 36.5,
@@ -773977,7 +774104,8 @@
                 "devGravel": -6.45,
                 "devChem": 1.79
               }
-            ]
+            ],
+            "shipmentVolume": 36.5
           },
           "300Б": {
             "totalVolume": 16.6,
@@ -774027,7 +774155,8 @@
                 "devGravel": -6.03,
                 "devChem": -3.23
               }
-            ]
+            ],
+            "shipmentVolume": 16.6
           },
           "400Б": {
             "totalVolume": 3.7,
@@ -774053,9 +774182,11 @@
                 "devGravel": -6.55,
                 "devChem": -4.69
               }
-            ]
+            ],
+            "shipmentVolume": 3.7
           }
-        }
+        },
+        "shipmentVolume": 101.60000000000001
       },
       "ДИН 1": {
         "totalVolume": 200.9,
@@ -775177,7 +775308,8 @@
                 "devGravel": -0.58,
                 "devChem": 1.79
               }
-            ]
+            ],
+            "shipmentVolume": 64.3
           },
           "350Б": {
             "totalVolume": 3,
@@ -775203,7 +775335,8 @@
                 "devGravel": 1.33,
                 "devChem": -4.9
               }
-            ]
+            ],
+            "shipmentVolume": 3
           },
           "300Б": {
             "totalVolume": 15,
@@ -775253,7 +775386,8 @@
                 "devGravel": -0.27,
                 "devChem": -6.13
               }
-            ]
+            ],
+            "shipmentVolume": 15
           },
           "200Б": {
             "totalVolume": 7.7,
@@ -775279,7 +775413,8 @@
                 "devGravel": -0.23,
                 "devChem": -9.37
               }
-            ]
+            ],
+            "shipmentVolume": 7.7
           },
           "М100 Р": {
             "totalVolume": 0,
@@ -775292,9 +775427,11 @@
             "normSand": 0,
             "normGravel": 0,
             "normChem": 0,
-            "batches": []
+            "batches": [],
+            "shipmentVolume": 8
           }
-        }
+        },
+        "shipmentVolume": 98
       },
       "ТИМ": {
         "totalVolume": 229.3,
@@ -775588,7 +775725,8 @@
                 "devGravel": -5.66,
                 "devChem": 61.11
               }
-            ]
+            ],
+            "shipmentVolume": 23
           },
           "М300Б\\Х": {
             "totalVolume": 97.5,
@@ -775746,7 +775884,8 @@
                 "devGravel": -8.16,
                 "devChem": 0
               }
-            ]
+            ],
+            "shipmentVolume": 87.5
           },
           "300Б": {
             "totalVolume": 24.5,
@@ -775808,7 +775947,8 @@
                 "devGravel": -10.7,
                 "devChem": -0.27
               }
-            ]
+            ],
+            "shipmentVolume": 34.5
           },
           "100Б": {
             "totalVolume": 74,
@@ -775942,7 +776082,8 @@
                 "devGravel": -31.46,
                 "devChem": 0
               }
-            ]
+            ],
+            "shipmentVolume": 77
           },
           "М250КРЫШКИ": {
             "totalVolume": 10.3,
@@ -775968,9 +776109,11 @@
                 "devGravel": 3.17,
                 "devChem": 30.1
               }
-            ]
+            ],
+            "shipmentVolume": 10.3
           }
-        }
+        },
+        "shipmentVolume": 232.3
       },
       "ДИН": {
         "totalVolume": 235.7,
@@ -776096,7 +776239,8 @@
                 "devGravel": -9.5,
                 "devChem": -100
               }
-            ]
+            ],
+            "shipmentVolume": 33.5
           },
           "250Б": {
             "totalVolume": 60.5,
@@ -776230,7 +776374,8 @@
                 "devGravel": -8.64,
                 "devChem": -100
               }
-            ]
+            ],
+            "shipmentVolume": 60.5
           },
           "400Б": {
             "totalVolume": 16,
@@ -776280,7 +776425,8 @@
                 "devGravel": -6.67,
                 "devChem": -100
               }
-            ]
+            ],
+            "shipmentVolume": 30.9
           },
           "350Б": {
             "totalVolume": 25,
@@ -776330,7 +776476,8 @@
                 "devGravel": -6.55,
                 "devChem": -100
               }
-            ]
+            ],
+            "shipmentVolume": 63
           },
           "М400СТОЛБЫ": {
             "totalVolume": 14.9,
@@ -776444,7 +776591,8 @@
                 "devGravel": 0.5,
                 "devChem": -100
               }
-            ]
+            ],
+            "shipmentVolume": 14.8
           },
           "М100БФБС": {
             "totalVolume": 26,
@@ -776770,7 +776918,8 @@
                 "devGravel": -4.34,
                 "devChem": 22.22
               }
-            ]
+            ],
+            "shipmentVolume": 26
           },
           "М250КРЫШКИ": {
             "totalVolume": 7,
@@ -776796,7 +776945,8 @@
                 "devGravel": -1.41,
                 "devChem": -24.29
               }
-            ]
+            ],
+            "shipmentVolume": 8
           },
           "М250КОЛЬЦА": {
             "totalVolume": 0,
@@ -776824,7 +776974,8 @@
               }
             ]
           }
-        }
+        },
+        "shipmentVolume": 236.70000000000002
       }
     },
     "2026-11-04": {
@@ -777096,7 +777247,8 @@
                 "devGravel": -29.15,
                 "devChem": 23.44
               }
-            ]
+            ],
+            "shipmentVolume": 200
           },
           "250Б": {
             "totalVolume": 6,
@@ -777134,9 +777286,11 @@
                 "devGravel": -5.44,
                 "devChem": -2.38
               }
-            ]
+            ],
+            "shipmentVolume": 3
           }
-        }
+        },
+        "shipmentVolume": 203
       },
       "ДИН 2": {
         "totalVolume": 53.9,
@@ -777950,7 +778104,8 @@
                 "devGravel": -12.96,
                 "devChem": -100
               }
-            ]
+            ],
+            "shipmentVolume": 34.5
           },
           "300Б": {
             "totalVolume": 27,
@@ -778012,7 +778167,8 @@
                 "devGravel": -1.69,
                 "devChem": -3.05
               }
-            ]
+            ],
+            "shipmentVolume": 27
           },
           "350Б": {
             "totalVolume": 13.2,
@@ -778050,7 +778206,8 @@
                 "devGravel": -6.52,
                 "devChem": -5.56
               }
-            ]
+            ],
+            "shipmentVolume": 13.2
           },
           "400Б": {
             "totalVolume": 31,
@@ -778112,9 +778269,11 @@
                 "devGravel": 0.77,
                 "devChem": -4.87
               }
-            ]
+            ],
+            "shipmentVolume": 31
           }
-        }
+        },
+        "shipmentVolume": 105.7
       },
       "ТИМ": {
         "totalVolume": 139.3,
@@ -778180,7 +778339,8 @@
                 "devGravel": 0,
                 "devChem": 0
               }
-            ]
+            ],
+            "shipmentVolume": 27
           },
           "М250КРЫШКИ": {
             "totalVolume": 10.3,
@@ -778206,7 +778366,8 @@
                 "devGravel": 5.71,
                 "devChem": 29.61
               }
-            ]
+            ],
+            "shipmentVolume": 10.3
           },
           "250Б": {
             "totalVolume": 6,
@@ -778232,7 +778393,8 @@
                 "devGravel": 0.29,
                 "devChem": 1.79
               }
-            ]
+            ],
+            "shipmentVolume": 6
           },
           "М300ПК": {
             "totalVolume": 55,
@@ -778836,9 +778998,25 @@
                 "devGravel": -8.11,
                 "devChem": 72.22
               }
-            ]
+            ],
+            "shipmentVolume": 41
+          },
+          "300Б": {
+            "totalVolume": 0,
+            "dispatcherVolume": 0,
+            "factCement": 0,
+            "factSand": 0,
+            "factGravel": 0,
+            "factChem": 0,
+            "normCement": 0,
+            "normSand": 0,
+            "normGravel": 0,
+            "normChem": 0,
+            "batches": [],
+            "shipmentVolume": 55
           }
-        }
+        },
+        "shipmentVolume": 139.3
       },
       "ДИН": {
         "totalVolume": 53.9,
@@ -779204,7 +779382,8 @@
                 "devGravel": -6.04,
                 "devChem": 33.33
               }
-            ]
+            ],
+            "shipmentVolume": 28.5
           },
           "250Б": {
             "totalVolume": 2.5,
@@ -779230,7 +779409,8 @@
                 "devGravel": -9.24,
                 "devChem": -97.14
               }
-            ]
+            ],
+            "shipmentVolume": 2.5
           },
           "М250КОЛЬЦА": {
             "totalVolume": 0.5,
@@ -779256,7 +779436,8 @@
                 "devGravel": 47.76,
                 "devChem": -100
               }
-            ]
+            ],
+            "shipmentVolume": 0.5
           },
           "М400СТОЛБЫ": {
             "totalVolume": 14.9,
@@ -779332,9 +779513,25 @@
                 "devGravel": -2.67,
                 "devChem": -20
               }
-            ]
+            ],
+            "shipmentVolume": 7.5
+          },
+          "400Б": {
+            "totalVolume": 0,
+            "dispatcherVolume": 0,
+            "factCement": 0,
+            "factSand": 0,
+            "factGravel": 0,
+            "factChem": 0,
+            "normCement": 0,
+            "normSand": 0,
+            "normGravel": 0,
+            "normChem": 0,
+            "batches": [],
+            "shipmentVolume": 14.9
           }
-        }
+        },
+        "shipmentVolume": 53.9
       }
     },
     "2026-11-05": {
@@ -779618,7 +779815,8 @@
                 "devGravel": -20.88,
                 "devChem": 19.5
               }
-            ]
+            ],
+            "shipmentVolume": 202
           },
           "200Б": {
             "totalVolume": 1.3,
@@ -779656,7 +779854,8 @@
                 "devGravel": -8.25,
                 "devChem": -7.61
               }
-            ]
+            ],
+            "shipmentVolume": 1.3
           },
           "300Б": {
             "totalVolume": 31.5,
@@ -779718,7 +779917,8 @@
                 "devGravel": -6.37,
                 "devChem": 0.92
               }
-            ]
+            ],
+            "shipmentVolume": 34.5
           },
           "250Б": {
             "totalVolume": 3,
@@ -779744,9 +779944,11 @@
                 "devGravel": -5.83,
                 "devChem": -4.76
               }
-            ]
+            ],
+            "shipmentVolume": 3
           }
-        }
+        },
+        "shipmentVolume": 240.8
       },
       "ДИН 1": {
         "totalVolume": 68.9,
@@ -780464,7 +780666,8 @@
                 "devGravel": -1.78,
                 "devChem": -1.61
               }
-            ]
+            ],
+            "shipmentVolume": 48.1
           },
           "200Б": {
             "totalVolume": 4.5,
@@ -780502,7 +780705,8 @@
                 "devGravel": -9.3,
                 "devChem": -1.09
               }
-            ]
+            ],
+            "shipmentVolume": 4.5
           },
           "М100 Р": {
             "totalVolume": 8.5,
@@ -780552,7 +780756,8 @@
                 "devGravel": 0,
                 "devChem": 10.4
               }
-            ]
+            ],
+            "shipmentVolume": 8.5
           },
           "250Б": {
             "totalVolume": 13.7,
@@ -780602,7 +780807,8 @@
                 "devGravel": -11.17,
                 "devChem": -2.68
               }
-            ]
+            ],
+            "shipmentVolume": 13.7
           },
           "М300Б\\Х": {
             "totalVolume": 11,
@@ -780640,7 +780846,8 @@
                 "devGravel": -0.3,
                 "devChem": 0
               }
-            ]
+            ],
+            "shipmentVolume": 11
           },
           "100Б": {
             "totalVolume": 0,
@@ -780655,7 +780862,8 @@
             "normChem": 0,
             "batches": []
           }
-        }
+        },
+        "shipmentVolume": 85.8
       },
       "ТИМ": {
         "totalVolume": 153.3,
@@ -780697,7 +780905,8 @@
                 "devGravel": 4.06,
                 "devChem": -4.9
               }
-            ]
+            ],
+            "shipmentVolume": 11.2
           },
           "300Б": {
             "totalVolume": 32,
@@ -780771,7 +780980,8 @@
                 "devGravel": 0.89,
                 "devChem": -3.36
               }
-            ]
+            ],
+            "shipmentVolume": 32
           },
           "М250КРЫШКИ": {
             "totalVolume": 10.3,
@@ -780797,7 +781007,8 @@
                 "devGravel": 3.21,
                 "devChem": 29.85
               }
-            ]
+            ],
+            "shipmentVolume": 10.3
           },
           "500Б": {
             "totalVolume": 99.8,
@@ -780931,9 +781142,11 @@
                 "devGravel": -6.32,
                 "devChem": -0.13
               }
-            ]
+            ],
+            "shipmentVolume": 99.8
           }
-        }
+        },
+        "shipmentVolume": 153.3
       },
       "ДИН": {
         "totalVolume": 98.4,
@@ -781059,7 +781272,8 @@
                 "devGravel": -4.86,
                 "devChem": -100
               }
-            ]
+            ],
+            "shipmentVolume": 56.9
           },
           "М150 Р": {
             "totalVolume": 6,
@@ -781085,7 +781299,8 @@
                 "devGravel": 0,
                 "devChem": -100
               }
-            ]
+            ],
+            "shipmentVolume": 6
           },
           "400Б": {
             "totalVolume": 3,
@@ -781111,7 +781326,8 @@
                 "devGravel": -4.08,
                 "devChem": -45.61
               }
-            ]
+            ],
+            "shipmentVolume": 3
           },
           "150Б": {
             "totalVolume": 1,
@@ -781137,7 +781353,8 @@
                 "devGravel": -6.06,
                 "devChem": 0
               }
-            ]
+            ],
+            "shipmentVolume": 1
           },
           "350Б": {
             "totalVolume": 2,
@@ -781163,7 +781380,8 @@
                 "devGravel": -4.56,
                 "devChem": -4.41
               }
-            ]
+            ],
+            "shipmentVolume": 2
           },
           "М100БФБС": {
             "totalVolume": 21,
@@ -781465,7 +781683,8 @@
                 "devGravel": -6.04,
                 "devChem": 27.78
               }
-            ]
+            ],
+            "shipmentVolume": 21
           },
           "М250КРЫШКИ": {
             "totalVolume": 8,
@@ -781491,7 +781710,8 @@
                 "devGravel": -1.18,
                 "devChem": -31.25
               }
-            ]
+            ],
+            "shipmentVolume": 8
           },
           "М250КОЛЬЦА": {
             "totalVolume": 0.5,
@@ -781517,9 +781737,11 @@
                 "devGravel": 49.65,
                 "devChem": -100
               }
-            ]
+            ],
+            "shipmentVolume": 0.5
           }
-        }
+        },
+        "shipmentVolume": 98.4
       }
     },
     "2026-11-06": {
@@ -781551,7 +781773,8 @@
                 "devGravel": 0.07,
                 "devChem": 2.56
               }
-            ]
+            ],
+            "shipmentVolume": 7.8
           },
           "300Б": {
             "totalVolume": 69,
@@ -781673,7 +781896,8 @@
                 "devGravel": 0.48,
                 "devChem": 0.65
               }
-            ]
+            ],
+            "shipmentVolume": 69.5
           },
           "250Б": {
             "totalVolume": 36,
@@ -781759,7 +781983,8 @@
                 "devGravel": -0.14,
                 "devChem": -2.86
               }
-            ]
+            ],
+            "shipmentVolume": 36.5
           },
           "200Б": {
             "totalVolume": 0.7,
@@ -781785,7 +782010,8 @@
                 "devGravel": -5.43,
                 "devChem": 5.59
               }
-            ]
+            ],
+            "shipmentVolume": 0.7
           },
           "350Б": {
             "totalVolume": 10,
@@ -781811,7 +782037,8 @@
                 "devGravel": 0.26,
                 "devChem": -5.29
               }
-            ]
+            ],
+            "shipmentVolume": 10
           },
           "450Б": {
             "totalVolume": 0,
@@ -781826,7 +782053,8 @@
             "normChem": 0,
             "batches": []
           }
-        }
+        },
+        "shipmentVolume": 124.5
       },
       "ДИН 1": {
         "totalVolume": 105.3,
@@ -782956,7 +783184,8 @@
                 "devGravel": -1.78,
                 "devChem": -4.63
               }
-            ]
+            ],
+            "shipmentVolume": 113.1
           },
           "250Б": {
             "totalVolume": 10,
@@ -783018,7 +783247,8 @@
                 "devGravel": 0.26,
                 "devChem": -4.17
               }
-            ]
+            ],
+            "shipmentVolume": 7
           },
           "350Б": {
             "totalVolume": 17.5,
@@ -783080,7 +783310,8 @@
                 "devGravel": -9.21,
                 "devChem": -0.74
               }
-            ]
+            ],
+            "shipmentVolume": 17.5
           },
           "М100 Р": {
             "totalVolume": 0,
@@ -783093,7 +783324,8 @@
             "normSand": 0,
             "normGravel": 0,
             "normChem": 0,
-            "batches": []
+            "batches": [],
+            "shipmentVolume": 9.5
           },
           "200Б": {
             "totalVolume": 0,
@@ -783106,9 +783338,11 @@
             "normSand": 0,
             "normGravel": 0,
             "normChem": 0,
-            "batches": []
+            "batches": [],
+            "shipmentVolume": 3
           }
-        }
+        },
+        "shipmentVolume": 150.1
       },
       "ТИМ": {
         "totalVolume": 95,
@@ -783186,7 +783420,8 @@
                 "devGravel": -0.02,
                 "devChem": -3.23
               }
-            ]
+            ],
+            "shipmentVolume": 46
           },
           "М100БФБС": {
             "totalVolume": 39,
@@ -783668,7 +783903,8 @@
                 "devGravel": -5.28,
                 "devChem": 55.56
               }
-            ]
+            ],
+            "shipmentVolume": 39
           },
           "М250КОЛЬЦА": {
             "totalVolume": 1,
@@ -783706,7 +783942,8 @@
                 "devGravel": -23.76,
                 "devChem": -10
               }
-            ]
+            ],
+            "shipmentVolume": 1
           },
           "250Б": {
             "totalVolume": 9,
@@ -783732,9 +783969,11 @@
                 "devGravel": 0.13,
                 "devChem": -2.98
               }
-            ]
+            ],
+            "shipmentVolume": 9
           }
-        }
+        },
+        "shipmentVolume": 95
       },
       "ДИН": {
         "totalVolume": 155.4,
@@ -783836,7 +784075,8 @@
                 "devGravel": -11.07,
                 "devChem": -101.79
               }
-            ]
+            ],
+            "shipmentVolume": 25.3
           },
           "М250КОЛЬЦА": {
             "totalVolume": 16,
@@ -784066,7 +784306,8 @@
                 "devGravel": 24.59,
                 "devChem": -30
               }
-            ]
+            ],
+            "shipmentVolume": 16
           },
           "200Б": {
             "totalVolume": 43.5,
@@ -784152,7 +784393,8 @@
                 "devGravel": -5.42,
                 "devChem": -100
               }
-            ]
+            ],
+            "shipmentVolume": 43.5
           },
           "350Б": {
             "totalVolume": 21.5,
@@ -784202,7 +784444,8 @@
                 "devGravel": -4.51,
                 "devChem": -100
               }
-            ]
+            ],
+            "shipmentVolume": 21.5
           },
           "300Б": {
             "totalVolume": 15.1,
@@ -784276,7 +784519,8 @@
                 "devGravel": -28.19,
                 "devChem": -100
               }
-            ]
+            ],
+            "shipmentVolume": 16.1
           },
           "М100БФБС": {
             "totalVolume": 26,
@@ -784602,7 +784846,8 @@
                 "devGravel": -6.79,
                 "devChem": 33.33
               }
-            ]
+            ],
+            "shipmentVolume": 27
           },
           "М250КРЫШКИ": {
             "totalVolume": 8,
@@ -784640,9 +784885,11 @@
                 "devGravel": -1.39,
                 "devChem": -30.31
               }
-            ]
+            ],
+            "shipmentVolume": 8
           }
-        }
+        },
+        "shipmentVolume": 157.4
       }
     },
     "2026-11-07": {
@@ -784674,7 +784921,8 @@
                 "devGravel": 2.7,
                 "devChem": 7.84
               }
-            ]
+            ],
+            "shipmentVolume": 1.5
           },
           "450Б": {
             "totalVolume": 184,
@@ -784916,7 +785164,8 @@
                 "devGravel": -21.27,
                 "devChem": 20.75
               }
-            ]
+            ],
+            "shipmentVolume": 184
           },
           "200Б": {
             "totalVolume": 0.8,
@@ -784942,7 +785191,8 @@
                 "devGravel": 2.75,
                 "devChem": -18.48
               }
-            ]
+            ],
+            "shipmentVolume": 0.8
           },
           "250Б": {
             "totalVolume": 6,
@@ -784968,9 +785218,11 @@
                 "devGravel": -0.16,
                 "devChem": -2.98
               }
-            ]
+            ],
+            "shipmentVolume": 6
           }
-        }
+        },
+        "shipmentVolume": 192.3
       },
       "ДИН 2": {
         "totalVolume": 69.2,
@@ -785632,7 +785884,8 @@
                 "devGravel": -3.7,
                 "devChem": -5.16
               }
-            ]
+            ],
+            "shipmentVolume": 5
           },
           "М100 Р": {
             "totalVolume": 0,
@@ -785645,9 +785898,11 @@
             "normSand": 0,
             "normGravel": 0,
             "normChem": 0,
-            "batches": []
+            "batches": [],
+            "shipmentVolume": 7
           }
-        }
+        },
+        "shipmentVolume": 12
       },
       "ТИМ": {
         "totalVolume": 156.5,
@@ -786841,7 +787096,8 @@
                 "devGravel": -6.79,
                 "devChem": 66.67
               }
-            ]
+            ],
+            "shipmentVolume": 95.5
           },
           "350Б": {
             "totalVolume": 23.5,
@@ -786903,7 +787159,8 @@
                 "devGravel": -0.11,
                 "devChem": -4.9
               }
-            ]
+            ],
+            "shipmentVolume": 23.5
           },
           "250Б": {
             "totalVolume": 9,
@@ -786929,7 +787186,8 @@
                 "devGravel": -0.06,
                 "devChem": -3.37
               }
-            ]
+            ],
+            "shipmentVolume": 9
           },
           "300Б": {
             "totalVolume": 28.5,
@@ -786979,9 +787237,11 @@
                 "devGravel": -0.5,
                 "devChem": -0.48
               }
-            ]
+            ],
+            "shipmentVolume": 28.5
           }
-        }
+        },
+        "shipmentVolume": 156.5
       },
       "ДИН": {
         "totalVolume": 69.2,
@@ -787203,7 +787463,8 @@
                 "devGravel": 20.39,
                 "devChem": -20.83
               }
-            ]
+            ],
+            "shipmentVolume": 14.8
           },
           "М400СТОЛБЫ": {
             "totalVolume": 14.9,
@@ -787495,7 +787756,8 @@
                 "devGravel": -1.04,
                 "devChem": 22.22
               }
-            ]
+            ],
+            "shipmentVolume": 20
           },
           "200Б": {
             "totalVolume": 6,
@@ -787533,7 +787795,8 @@
                 "devGravel": -0.4,
                 "devChem": -100
               }
-            ]
+            ],
+            "shipmentVolume": 6
           },
           "М200 Р": {
             "totalVolume": 1.5,
@@ -787559,7 +787822,8 @@
                 "devGravel": 0,
                 "devChem": -98.92
               }
-            ]
+            ],
+            "shipmentVolume": 1.5
           },
           "М250КРЫШКИ": {
             "totalVolume": 8,
@@ -787585,7 +787849,8 @@
                 "devGravel": -1.28,
                 "devChem": -30.31
               }
-            ]
+            ],
+            "shipmentVolume": 8
           },
           "300Б": {
             "totalVolume": 4,
@@ -787611,9 +787876,25 @@
                 "devGravel": -14.24,
                 "devChem": -99.6
               }
-            ]
+            ],
+            "shipmentVolume": 4
+          },
+          "400Б": {
+            "totalVolume": 0,
+            "dispatcherVolume": 0,
+            "factCement": 0,
+            "factSand": 0,
+            "factGravel": 0,
+            "factChem": 0,
+            "normCement": 0,
+            "normSand": 0,
+            "normGravel": 0,
+            "normChem": 0,
+            "batches": [],
+            "shipmentVolume": 14.9
           }
-        }
+        },
+        "shipmentVolume": 69.2
       }
     },
     "2026-11-08": {
@@ -787729,7 +788010,8 @@
                 "devGravel": -5.45,
                 "devChem": -3.87
               }
-            ]
+            ],
+            "shipmentVolume": 67
           },
           "450Б": {
             "totalVolume": 187,
@@ -787983,7 +788265,8 @@
                 "devGravel": -21.07,
                 "devChem": 20.5
               }
-            ]
+            ],
+            "shipmentVolume": 187
           },
           "250Б": {
             "totalVolume": 10,
@@ -788009,7 +788292,8 @@
                 "devGravel": 0.16,
                 "devChem": -3.21
               }
-            ]
+            ],
+            "shipmentVolume": 10
           },
           "200Б": {
             "totalVolume": 2,
@@ -788035,9 +788319,11 @@
                 "devGravel": 2.8,
                 "devChem": -2.17
               }
-            ]
+            ],
+            "shipmentVolume": 2
           }
-        }
+        },
+        "shipmentVolume": 266
       },
       "ДИН 1": {
         "totalVolume": 154,
@@ -788733,7 +789019,8 @@
                 "devGravel": 0,
                 "devChem": 6
               }
-            ]
+            ],
+            "shipmentVolume": 7
           },
           "250Б": {
             "totalVolume": 1.5,
@@ -788759,7 +789046,8 @@
                 "devGravel": 3.3,
                 "devChem": -3.57
               }
-            ]
+            ],
+            "shipmentVolume": 1.5
           },
           "300Б": {
             "totalVolume": 13.2,
@@ -788797,9 +789085,11 @@
                 "devGravel": -9.2,
                 "devChem": -46.13
               }
-            ]
+            ],
+            "shipmentVolume": 13.2
           }
-        }
+        },
+        "shipmentVolume": 21.7
       },
       "ТИМ": {
         "totalVolume": 33,
@@ -789021,7 +789311,8 @@
                 "devGravel": 0.71,
                 "devChem": 0
               }
-            ]
+            ],
+            "shipmentVolume": 17
           },
           "300Б": {
             "totalVolume": 16,
@@ -789071,9 +789362,11 @@
                 "devGravel": -11.07,
                 "devChem": -2.74
               }
-            ]
+            ],
+            "shipmentVolume": 16
           }
-        }
+        },
+        "shipmentVolume": 33
       },
       "ДИН": {
         "totalVolume": 154,
@@ -789211,7 +789504,8 @@
                 "devGravel": -5.05,
                 "devChem": -100
               }
-            ]
+            ],
+            "shipmentVolume": 58
           },
           "100Б": {
             "totalVolume": 12,
@@ -789563,7 +789857,8 @@
                 "devGravel": -0.47,
                 "devChem": -100
               }
-            ]
+            ],
+            "shipmentVolume": 14.9
           },
           "300Б": {
             "totalVolume": 51.7,
@@ -789673,7 +789968,8 @@
                 "devGravel": -4.5,
                 "devChem": -100
               }
-            ]
+            ],
+            "shipmentVolume": 50.7
           },
           "М400СТОЛБЫ": {
             "totalVolume": 14.9,
@@ -789737,9 +790033,39 @@
                 "devGravel": -4.1,
                 "devChem": -100
               }
-            ]
+            ],
+            "shipmentVolume": 2
+          },
+          "М100БФБС": {
+            "totalVolume": 0,
+            "dispatcherVolume": 0,
+            "factCement": 0,
+            "factSand": 0,
+            "factGravel": 0,
+            "factChem": 0,
+            "normCement": 0,
+            "normSand": 0,
+            "normGravel": 0,
+            "normChem": 0,
+            "batches": [],
+            "shipmentVolume": 12
+          },
+          "400Б": {
+            "totalVolume": 0,
+            "dispatcherVolume": 0,
+            "factCement": 0,
+            "factSand": 0,
+            "factGravel": 0,
+            "factChem": 0,
+            "normCement": 0,
+            "normSand": 0,
+            "normGravel": 0,
+            "normChem": 0,
+            "batches": [],
+            "shipmentVolume": 14.9
           }
-        }
+        },
+        "shipmentVolume": 152.50000000000003
       }
     },
     "2026-11-09": {
@@ -790011,7 +790337,8 @@
                 "devGravel": -21.67,
                 "devChem": 20.83
               }
-            ]
+            ],
+            "shipmentVolume": 193
           },
           "400Б": {
             "totalVolume": 9.3,
@@ -790049,7 +790376,8 @@
                 "devGravel": 3.6,
                 "devChem": -7.89
               }
-            ]
+            ],
+            "shipmentVolume": 12.5
           },
           "250Б": {
             "totalVolume": 8,
@@ -790099,7 +790427,8 @@
                 "devGravel": -6.21,
                 "devChem": -4.29
               }
-            ]
+            ],
+            "shipmentVolume": 8.5
           },
           "200Б": {
             "totalVolume": 3,
@@ -790125,7 +790454,8 @@
                 "devGravel": -6.73,
                 "devChem": 1.45
               }
-            ]
+            ],
+            "shipmentVolume": 3
           },
           "300Б": {
             "totalVolume": 7.5,
@@ -790151,9 +790481,11 @@
                 "devGravel": -6.16,
                 "devChem": -1.08
               }
-            ]
+            ],
+            "shipmentVolume": 7.5
           }
-        }
+        },
+        "shipmentVolume": 224.5
       },
       "ДИН 1": {
         "totalVolume": 218.5,
@@ -791187,7 +791519,8 @@
                 "devGravel": 0,
                 "devChem": -100
               }
-            ]
+            ],
+            "shipmentVolume": 7
           },
           "350Б": {
             "totalVolume": 16,
@@ -791225,7 +791558,8 @@
                 "devGravel": 0.15,
                 "devChem": -100
               }
-            ]
+            ],
+            "shipmentVolume": 16
           },
           "200Б": {
             "totalVolume": 6,
@@ -791263,7 +791597,8 @@
                 "devGravel": -0.72,
                 "devChem": -100
               }
-            ]
+            ],
+            "shipmentVolume": 6
           },
           "300Б": {
             "totalVolume": 17,
@@ -791313,7 +791648,8 @@
                 "devGravel": -2.38,
                 "devChem": -100
               }
-            ]
+            ],
+            "shipmentVolume": 17
           },
           "100Б": {
             "totalVolume": 8.5,
@@ -791339,9 +791675,11 @@
                 "devGravel": -10.42,
                 "devChem": 0
               }
-            ]
+            ],
+            "shipmentVolume": 8.5
           }
-        }
+        },
+        "shipmentVolume": 54.5
       },
       "ТИМ": {
         "totalVolume": 99.8,
@@ -791371,7 +791709,8 @@
                 "devGravel": 3.42,
                 "devChem": 31.55
               }
-            ]
+            ],
+            "shipmentVolume": 10.3
           },
           "М100БФБС": {
             "totalVolume": 75,
@@ -792297,7 +792636,8 @@
                 "devGravel": 0,
                 "devChem": 0
               }
-            ]
+            ],
+            "shipmentVolume": 75
           },
           "250Б": {
             "totalVolume": 14.5,
@@ -792335,9 +792675,11 @@
                 "devGravel": -5.19,
                 "devChem": -5
               }
-            ]
+            ],
+            "shipmentVolume": 14.5
           }
-        }
+        },
+        "shipmentVolume": 99.8
       },
       "ДИН": {
         "totalVolume": 253.7,
@@ -792499,7 +792841,8 @@
                 "devGravel": -7.77,
                 "devChem": 2.04
               }
-            ]
+            ],
+            "shipmentVolume": 69.5
           },
           "350Б": {
             "totalVolume": 80,
@@ -792621,7 +792964,8 @@
                 "devGravel": -4.45,
                 "devChem": -64.71
               }
-            ]
+            ],
+            "shipmentVolume": 80
           },
           "300Б": {
             "totalVolume": 54.5,
@@ -792719,7 +793063,8 @@
                 "devGravel": -9.62,
                 "devChem": -64.52
               }
-            ]
+            ],
+            "shipmentVolume": 54.5
           },
           "200Б": {
             "totalVolume": 1.5,
@@ -792745,7 +793090,8 @@
                 "devGravel": -5.6,
                 "devChem": -100
               }
-            ]
+            ],
+            "shipmentVolume": 1.5
           },
           "М250КОЛЬЦА": {
             "totalVolume": 10.2,
@@ -792903,7 +793249,8 @@
                 "devGravel": 30.29,
                 "devChem": -22.92
               }
-            ]
+            ],
+            "shipmentVolume": 10.2
           },
           "100Б": {
             "totalVolume": 3,
@@ -792979,7 +793326,8 @@
                 "devGravel": -1.84,
                 "devChem": -100
               }
-            ]
+            ],
+            "shipmentVolume": 11
           },
           "М100БФБС": {
             "totalVolume": 24,
@@ -793305,9 +793653,11 @@
                 "devGravel": -5.38,
                 "devChem": 22.22
               }
-            ]
+            ],
+            "shipmentVolume": 27
           }
-        }
+        },
+        "shipmentVolume": 253.7
       }
     },
     "2026-11-10": {
@@ -793339,7 +793689,8 @@
                 "devGravel": -6.74,
                 "devChem": -1.58
               }
-            ]
+            ],
+            "shipmentVolume": 5
           },
           "250Б": {
             "totalVolume": 59,
@@ -793461,7 +793812,8 @@
                 "devGravel": -5.84,
                 "devChem": -4.29
               }
-            ]
+            ],
+            "shipmentVolume": 67
           },
           "200Б": {
             "totalVolume": 17,
@@ -793511,7 +793863,8 @@
                 "devGravel": -7.73,
                 "devChem": -0.48
               }
-            ]
+            ],
+            "shipmentVolume": 9
           },
           "М350Б\\Х": {
             "totalVolume": 61,
@@ -793609,7 +793962,8 @@
                 "devGravel": -4.23,
                 "devChem": 0
               }
-            ]
+            ],
+            "shipmentVolume": 62.5
           },
           "350Б": {
             "totalVolume": 2.5,
@@ -793635,7 +793989,8 @@
                 "devGravel": -8.24,
                 "devChem": -8.24
               }
-            ]
+            ],
+            "shipmentVolume": 2.5
           },
           "300Б": {
             "totalVolume": 8,
@@ -793661,9 +794016,11 @@
                 "devGravel": -5.1,
                 "devChem": -2.42
               }
-            ]
+            ],
+            "shipmentVolume": 8
           }
-        }
+        },
+        "shipmentVolume": 154
       },
       "ДИН 1": {
         "totalVolume": 88.5,
@@ -794545,7 +794902,8 @@
                 "devGravel": 4.96,
                 "devChem": -1.23
               }
-            ]
+            ],
+            "shipmentVolume": 16
           },
           "М100 Р": {
             "totalVolume": 7,
@@ -794571,7 +794929,8 @@
                 "devGravel": 0,
                 "devChem": 0
               }
-            ]
+            ],
+            "shipmentVolume": 7
           },
           "200Б": {
             "totalVolume": 2.5,
@@ -794597,7 +794956,8 @@
                 "devGravel": -1.36,
                 "devChem": -6.96
               }
-            ]
+            ],
+            "shipmentVolume": 2.5
           },
           "250Б": {
             "totalVolume": 79.25,
@@ -794743,7 +795103,8 @@
                 "devGravel": 0.64,
                 "devChem": 2.32
               }
-            ]
+            ],
+            "shipmentVolume": 80.5
           },
           "М100БФБС": {
             "totalVolume": 3,
@@ -794781,7 +795142,8 @@
                 "devGravel": -9.69,
                 "devChem": -100
               }
-            ]
+            ],
+            "shipmentVolume": 3
           },
           "300Б": {
             "totalVolume": 45.7,
@@ -794891,9 +795253,11 @@
                 "devGravel": -14.51,
                 "devChem": 1.29
               }
-            ]
+            ],
+            "shipmentVolume": 45.7
           }
-        }
+        },
+        "shipmentVolume": 154.7
       },
       "ТИМ": {
         "totalVolume": 126.8,
@@ -795571,7 +795935,8 @@
                 "devGravel": -5.66,
                 "devChem": 72.22
               }
-            ]
+            ],
+            "shipmentVolume": 55
           },
           "300Б": {
             "totalVolume": 40,
@@ -795645,7 +796010,8 @@
                 "devGravel": -0.21,
                 "devChem": 0.36
               }
-            ]
+            ],
+            "shipmentVolume": 40
           },
           "250Б": {
             "totalVolume": 7.1,
@@ -795683,7 +796049,8 @@
                 "devGravel": -0.87,
                 "devChem": -6.25
               }
-            ]
+            ],
+            "shipmentVolume": 7.1
           },
           "350Б": {
             "totalVolume": 16.7,
@@ -795721,7 +796088,8 @@
                 "devGravel": -0.06,
                 "devChem": -6.42
               }
-            ]
+            ],
+            "shipmentVolume": 16.7
           },
           "М250КРЫШКИ": {
             "totalVolume": 9,
@@ -795747,9 +796115,11 @@
                 "devGravel": 3.96,
                 "devChem": 31.11
               }
-            ]
+            ],
+            "shipmentVolume": 9
           }
-        }
+        },
+        "shipmentVolume": 127.8
       },
       "ДИН": {
         "totalVolume": 132.9,
@@ -795875,7 +796245,8 @@
                 "devGravel": -5.01,
                 "devChem": -68.06
               }
-            ]
+            ],
+            "shipmentVolume": 58.3
           },
           "250Б": {
             "totalVolume": 27.9,
@@ -795961,7 +796332,8 @@
                 "devGravel": -12.76,
                 "devChem": 4.59
               }
-            ]
+            ],
+            "shipmentVolume": 27.9
           },
           "400Б": {
             "totalVolume": 3,
@@ -795987,7 +796359,8 @@
                 "devGravel": -4.68,
                 "devChem": -52.63
               }
-            ]
+            ],
+            "shipmentVolume": 3
           },
           "М100БФБС": {
             "totalVolume": 26,
@@ -796325,7 +796698,8 @@
                 "devGravel": -3.87,
                 "devChem": 27.78
               }
-            ]
+            ],
+            "shipmentVolume": 26
           },
           "М250КОЛЬЦА": {
             "totalVolume": 17.7,
@@ -796567,9 +796941,11 @@
                 "devGravel": 27.53,
                 "devChem": -100
               }
-            ]
+            ],
+            "shipmentVolume": 17.7
           }
-        }
+        },
+        "shipmentVolume": 132.89999999999998
       }
     },
     "2026-11-11": {
@@ -796625,7 +797001,8 @@
                 "devGravel": -0.61,
                 "devChem": 3.69
               }
-            ]
+            ],
+            "shipmentVolume": 19.8
           },
           "450Б": {
             "totalVolume": 181.58,
@@ -796867,7 +797244,8 @@
                 "devGravel": -21.59,
                 "devChem": 20.5
               }
-            ]
+            ],
+            "shipmentVolume": 183
           },
           "250Б": {
             "totalVolume": 14,
@@ -796917,7 +797295,8 @@
                 "devGravel": 0.42,
                 "devChem": -1.02
               }
-            ]
+            ],
+            "shipmentVolume": 15
           },
           "400Б": {
             "totalVolume": 6.42,
@@ -796955,9 +797334,11 @@
                 "devGravel": 1.26,
                 "devChem": 38.99
               }
-            ]
+            ],
+            "shipmentVolume": 5
           }
-        }
+        },
+        "shipmentVolume": 222.8
       },
       "ДИН 1": {
         "totalVolume": 184.9,
@@ -798125,7 +798506,8 @@
                 "devGravel": -0.97,
                 "devChem": -6.49
               }
-            ]
+            ],
+            "shipmentVolume": 25.5
           },
           "М100БФБС": {
             "totalVolume": 22.5,
@@ -798319,7 +798701,8 @@
                 "devGravel": -9.31,
                 "devChem": -100
               }
-            ]
+            ],
+            "shipmentVolume": 22.5
           },
           "250Б": {
             "totalVolume": 33.5,
@@ -798393,7 +798776,8 @@
                 "devGravel": 0.8,
                 "devChem": -2.68
               }
-            ]
+            ],
+            "shipmentVolume": 33.5
           },
           "300Б": {
             "totalVolume": 59.5,
@@ -798515,7 +798899,8 @@
                 "devGravel": -2.32,
                 "devChem": -6.77
               }
-            ]
+            ],
+            "shipmentVolume": 59.5
           },
           "М100 Р": {
             "totalVolume": 8.5,
@@ -798553,7 +798938,8 @@
                 "devGravel": 0,
                 "devChem": 6.29
               }
-            ]
+            ],
+            "shipmentVolume": 8.5
           },
           "200Б": {
             "totalVolume": 10.5,
@@ -798603,7 +798989,8 @@
                 "devGravel": -0.98,
                 "devChem": -0.79
               }
-            ]
+            ],
+            "shipmentVolume": 10.5
           },
           "100Б": {
             "totalVolume": 7,
@@ -798629,9 +799016,11 @@
                 "devGravel": -0.06,
                 "devChem": 0
               }
-            ]
+            ],
+            "shipmentVolume": 7
           }
-        }
+        },
+        "shipmentVolume": 167
       },
       "ТИМ": {
         "totalVolume": 63.8,
@@ -798985,7 +799374,8 @@
                 "devGravel": -6.42,
                 "devChem": 72.22
               }
-            ]
+            ],
+            "shipmentVolume": 27
           },
           "300Б": {
             "totalVolume": 22,
@@ -799047,7 +799437,8 @@
                 "devGravel": -0.01,
                 "devChem": -3.23
               }
-            ]
+            ],
+            "shipmentVolume": 22
           },
           "М250КРЫШКИ": {
             "totalVolume": 4.3,
@@ -799073,7 +799464,8 @@
                 "devGravel": 3.62,
                 "devChem": 31.4
               }
-            ]
+            ],
+            "shipmentVolume": 4.3
           },
           "250Б": {
             "totalVolume": 10.5,
@@ -799111,9 +799503,11 @@
                 "devGravel": 0.97,
                 "devChem": -3.17
               }
-            ]
+            ],
+            "shipmentVolume": 10.5
           }
-        }
+        },
+        "shipmentVolume": 63.8
       },
       "ДИН": {
         "totalVolume": 254.8,
@@ -799203,7 +799597,8 @@
                 "devGravel": -4.64,
                 "devChem": -100
               }
-            ]
+            ],
+            "shipmentVolume": 59
           },
           "400Б": {
             "totalVolume": 9,
@@ -799229,7 +799624,8 @@
                 "devGravel": -5.05,
                 "devChem": -76.61
               }
-            ]
+            ],
+            "shipmentVolume": 23.9
           },
           "300Б": {
             "totalVolume": 50.2,
@@ -799363,7 +799759,8 @@
                 "devGravel": -4.48,
                 "devChem": -100
               }
-            ]
+            ],
+            "shipmentVolume": 40.2
           },
           "250Б": {
             "totalVolume": 34.6,
@@ -799461,7 +799858,8 @@
                 "devGravel": -9.89,
                 "devChem": 7.14
               }
-            ]
+            ],
+            "shipmentVolume": 34.6
           },
           "200Б": {
             "totalVolume": 49.9,
@@ -799583,7 +799981,8 @@
                 "devGravel": 6.35,
                 "devChem": 6.52
               }
-            ]
+            ],
+            "shipmentVolume": 49.9
           },
           "150Б": {
             "totalVolume": 0,
@@ -799947,7 +800346,8 @@
                 "devGravel": -6.04,
                 "devChem": 33.33
               }
-            ]
+            ],
+            "shipmentVolume": 27
           },
           "М250КОЛЬЦА": {
             "totalVolume": 14.7,
@@ -800153,7 +800553,8 @@
                 "devGravel": 23.19,
                 "devChem": -35.71
               }
-            ]
+            ],
+            "shipmentVolume": 14.7
           },
           "М400СТОЛБЫ": {
             "totalVolume": 14.9,
@@ -800192,8 +800593,23 @@
                 "devChem": -43.88
               }
             ]
+          },
+          "М350Б\\Х": {
+            "totalVolume": 0,
+            "dispatcherVolume": 0,
+            "factCement": 0,
+            "factSand": 0,
+            "factGravel": 0,
+            "factChem": 0,
+            "normCement": 0,
+            "normSand": 0,
+            "normGravel": 0,
+            "normChem": 0,
+            "batches": [],
+            "shipmentVolume": 8
           }
-        }
+        },
+        "shipmentVolume": 257.3
       }
     },
     "2026-11-13": {
@@ -800453,7 +800869,8 @@
                 "devGravel": -21.07,
                 "devChem": 21.11
               }
-            ]
+            ],
+            "shipmentVolume": 187
           },
           "250Б": {
             "totalVolume": 9,
@@ -800479,7 +800896,8 @@
                 "devGravel": -4.62,
                 "devChem": -0.4
               }
-            ]
+            ],
+            "shipmentVolume": 9
           },
           "350Б": {
             "totalVolume": 59,
@@ -800589,7 +801007,8 @@
                 "devGravel": -6.11,
                 "devChem": -9.8
               }
-            ]
+            ],
+            "shipmentVolume": 59
           },
           "300Б": {
             "totalVolume": 15.5,
@@ -800627,7 +801046,8 @@
                 "devGravel": -5.61,
                 "devChem": -1.74
               }
-            ]
+            ],
+            "shipmentVolume": 15.5
           },
           "400Б": {
             "totalVolume": 5.5,
@@ -800653,7 +801073,8 @@
                 "devGravel": -5.88,
                 "devChem": -0.96
               }
-            ]
+            ],
+            "shipmentVolume": 5.5
           },
           "200Б": {
             "totalVolume": 2.5,
@@ -800679,9 +801100,11 @@
                 "devGravel": 4.24,
                 "devChem": -0.87
               }
-            ]
+            ],
+            "shipmentVolume": 2.5
           }
-        }
+        },
+        "shipmentVolume": 278.5
       },
       "ДИН 1": {
         "totalVolume": 121.7,
@@ -801701,7 +802124,8 @@
                 "devGravel": -1.85,
                 "devChem": -2.72
               }
-            ]
+            ],
+            "shipmentVolume": 38.7
           },
           "М100БФБС": {
             "totalVolume": 31.5,
@@ -801991,7 +802415,8 @@
                 "devGravel": -12.58,
                 "devChem": -100
               }
-            ]
+            ],
+            "shipmentVolume": 31.5
           },
           "350Б": {
             "totalVolume": 44.3,
@@ -802065,7 +802490,8 @@
                 "devGravel": 5.74,
                 "devChem": -2.27
               }
-            ]
+            ],
+            "shipmentVolume": 44.3
           },
           "250Б": {
             "totalVolume": 5,
@@ -802091,7 +802517,8 @@
                 "devGravel": -7.3,
                 "devChem": -1.07
               }
-            ]
+            ],
+            "shipmentVolume": 5
           },
           "М100 Р": {
             "totalVolume": 8,
@@ -802117,9 +802544,11 @@
                 "devGravel": 0,
                 "devChem": 10
               }
-            ]
+            ],
+            "shipmentVolume": 8
           }
-        }
+        },
+        "shipmentVolume": 127.5
       },
       "ТИМ": {
         "totalVolume": 33,
@@ -802149,7 +802578,8 @@
                 "devGravel": -6.47,
                 "devChem": -6.03
               }
-            ]
+            ],
+            "shipmentVolume": 10
           },
           "М250КОЛЬЦА": {
             "totalVolume": 18,
@@ -802379,7 +802809,8 @@
                 "devGravel": -1.18,
                 "devChem": -2.5
               }
-            ]
+            ],
+            "shipmentVolume": 18.5
           },
           "М250КРЫШКИ": {
             "totalVolume": 2,
@@ -802405,7 +802836,8 @@
                 "devGravel": 4.06,
                 "devChem": 35
               }
-            ]
+            ],
+            "shipmentVolume": 2
           },
           "300Б": {
             "totalVolume": 3,
@@ -802431,9 +802863,11 @@
                 "devGravel": -0.38,
                 "devChem": -1.08
               }
-            ]
+            ],
+            "shipmentVolume": 3
           }
-        }
+        },
+        "shipmentVolume": 33.5
       },
       "ДИН": {
         "totalVolume": 173.3,
@@ -802583,7 +803017,8 @@
                 "devGravel": -5.04,
                 "devChem": -49.58
               }
-            ]
+            ],
+            "shipmentVolume": 63.6
           },
           "350Б": {
             "totalVolume": 22,
@@ -802645,7 +803080,8 @@
                 "devGravel": -5.49,
                 "devChem": -100
               }
-            ]
+            ],
+            "shipmentVolume": 8.5
           },
           "200Б": {
             "totalVolume": 4.3,
@@ -802683,7 +803119,8 @@
                 "devGravel": -5.5,
                 "devChem": -100
               }
-            ]
+            ],
+            "shipmentVolume": 4.3
           },
           "300Б": {
             "totalVolume": 21.5,
@@ -802733,7 +803170,8 @@
                 "devGravel": -5.23,
                 "devChem": -67.74
               }
-            ]
+            ],
+            "shipmentVolume": 21.5
           },
           "400Б": {
             "totalVolume": 10,
@@ -802759,7 +803197,8 @@
                 "devGravel": -4.52,
                 "devChem": -76.32
               }
-            ]
+            ],
+            "shipmentVolume": 10
           },
           "М250КОЛЬЦА": {
             "totalVolume": 14.3,
@@ -802953,7 +803392,8 @@
                 "devGravel": 28.12,
                 "devChem": -32.5
               }
-            ]
+            ],
+            "shipmentVolume": 14.3
           },
           "М100БФБС": {
             "totalVolume": 26,
@@ -803303,7 +803743,8 @@
                 "devGravel": -8.96,
                 "devChem": 61.11
               }
-            ]
+            ],
+            "shipmentVolume": 26
           },
           "М250КРЫШКИ": {
             "totalVolume": 11.6,
@@ -803341,9 +803782,25 @@
                 "devGravel": -0.94,
                 "devChem": -27.81
               }
-            ]
+            ],
+            "shipmentVolume": 11.6
+          },
+          "М350ПК": {
+            "totalVolume": 0,
+            "dispatcherVolume": 0,
+            "factCement": 0,
+            "factSand": 0,
+            "factGravel": 0,
+            "factChem": 0,
+            "normCement": 0,
+            "normSand": 0,
+            "normGravel": 0,
+            "normChem": 0,
+            "batches": [],
+            "shipmentVolume": 13.5
           }
-        }
+        },
+        "shipmentVolume": 173.3
       }
     },
     "2026-11-14": {
@@ -803615,7 +804072,8 @@
                 "devGravel": -20.91,
                 "devChem": 20.28
               }
-            ]
+            ],
+            "shipmentVolume": 208
           },
           "500Б": {
             "totalVolume": 33,
@@ -803677,7 +804135,8 @@
                 "devGravel": -5.02,
                 "devChem": -25
               }
-            ]
+            ],
+            "shipmentVolume": 33
           },
           "200Б": {
             "totalVolume": 7.3,
@@ -803715,7 +804174,8 @@
                 "devGravel": 1.33,
                 "devChem": -2.5
               }
-            ]
+            ],
+            "shipmentVolume": 7.3
           },
           "250Б": {
             "totalVolume": 2,
@@ -803741,7 +804201,8 @@
                 "devGravel": -5.83,
                 "devChem": 1.79
               }
-            ]
+            ],
+            "shipmentVolume": 2
           },
           "300Б": {
             "totalVolume": 15,
@@ -803779,9 +804240,11 @@
                 "devGravel": -7.96,
                 "devChem": -4.52
               }
-            ]
+            ],
+            "shipmentVolume": 15
           }
-        }
+        },
+        "shipmentVolume": 265.3
       },
       "ДИН 2": {
         "totalVolume": 72.2,
@@ -804393,7 +804856,8 @@
                 "devGravel": -1.49,
                 "devChem": -2.58
               }
-            ]
+            ],
+            "shipmentVolume": 41.7
           },
           "М100 Р": {
             "totalVolume": 5,
@@ -804419,7 +804883,8 @@
                 "devGravel": 0,
                 "devChem": 10.8
               }
-            ]
+            ],
+            "shipmentVolume": 5
           },
           "200Б": {
             "totalVolume": 10.2,
@@ -804457,7 +804922,8 @@
                 "devGravel": 0.31,
                 "devChem": -2.59
               }
-            ]
+            ],
+            "shipmentVolume": 10.2
           },
           "250Б": {
             "totalVolume": 26.8,
@@ -804519,7 +804985,8 @@
                 "devGravel": -0.04,
                 "devChem": -4.12
               }
-            ]
+            ],
+            "shipmentVolume": 26.8
           },
           "350Б": {
             "totalVolume": 12,
@@ -804557,9 +805024,11 @@
                 "devGravel": 0.31,
                 "devChem": 0.25
               }
-            ]
+            ],
+            "shipmentVolume": 12
           }
-        }
+        },
+        "shipmentVolume": 95.7
       },
       "ТИМ": {
         "totalVolume": 50.7,
@@ -804817,7 +805286,8 @@
                 "devGravel": -0.24,
                 "devChem": -2.5
               }
-            ]
+            ],
+            "shipmentVolume": 18.2
           },
           "300Б": {
             "totalVolume": 23.5,
@@ -804879,7 +805349,8 @@
                 "devGravel": 0.51,
                 "devChem": -1.08
               }
-            ]
+            ],
+            "shipmentVolume": 24.5
           },
           "250Б": {
             "totalVolume": 9,
@@ -804917,9 +805388,11 @@
                 "devGravel": 0.08,
                 "devChem": -2.81
               }
-            ]
+            ],
+            "shipmentVolume": 9
           }
-        }
+        },
+        "shipmentVolume": 51.7
       },
       "ДИН": {
         "totalVolume": 72.2,
@@ -804985,7 +805458,8 @@
                 "devGravel": -14.86,
                 "devChem": 2.58
               }
-            ]
+            ],
+            "shipmentVolume": 11.8
           },
           "М100БФБС": {
             "totalVolume": 26,
@@ -805311,7 +805785,8 @@
                 "devGravel": -8.96,
                 "devChem": 50
               }
-            ]
+            ],
+            "shipmentVolume": 26
           },
           "350Б": {
             "totalVolume": 5,
@@ -805337,7 +805812,8 @@
                 "devGravel": -8.58,
                 "devChem": -1.76
               }
-            ]
+            ],
+            "shipmentVolume": 5
           },
           "200Б": {
             "totalVolume": 12.5,
@@ -805387,7 +805863,8 @@
                 "devGravel": -0.4,
                 "devChem": 0
               }
-            ]
+            ],
+            "shipmentVolume": 12.5
           },
           "М400СТОЛБЫ": {
             "totalVolume": 14.9,
@@ -805451,9 +805928,25 @@
                 "devGravel": -0.2,
                 "devChem": 0
               }
-            ]
+            ],
+            "shipmentVolume": 2
+          },
+          "400Б": {
+            "totalVolume": 0,
+            "dispatcherVolume": 0,
+            "factCement": 0,
+            "factSand": 0,
+            "factGravel": 0,
+            "factChem": 0,
+            "normCement": 0,
+            "normSand": 0,
+            "normGravel": 0,
+            "normChem": 0,
+            "batches": [],
+            "shipmentVolume": 14.9
           }
-        }
+        },
+        "shipmentVolume": 72.2
       }
     },
     "2026-11-15": {
@@ -805761,7 +806254,8 @@
                 "devGravel": -21.27,
                 "devChem": 19.06
               }
-            ]
+            ],
+            "shipmentVolume": 224
           },
           "250Б": {
             "totalVolume": 25.5,
@@ -805823,7 +806317,8 @@
                 "devGravel": 0.19,
                 "devChem": -4.29
               }
-            ]
+            ],
+            "shipmentVolume": 25.5
           },
           "350Б": {
             "totalVolume": 78,
@@ -805933,7 +806428,8 @@
                 "devGravel": -5.86,
                 "devChem": -0.59
               }
-            ]
+            ],
+            "shipmentVolume": 78
           },
           "300Б": {
             "totalVolume": 3,
@@ -805959,9 +806455,11 @@
                 "devGravel": -5.27,
                 "devChem": -2.15
               }
-            ]
+            ],
+            "shipmentVolume": 3
           }
-        }
+        },
+        "shipmentVolume": 330.5
       },
       "ДИН 1": {
         "totalVolume": 163.7,
@@ -806835,7 +807333,8 @@
                 "devGravel": -11.46,
                 "devChem": -9.22
               }
-            ]
+            ],
+            "shipmentVolume": 42.5
           },
           "М100 Р": {
             "totalVolume": 7,
@@ -806873,7 +807372,8 @@
                 "devGravel": 0,
                 "devChem": 5.33
               }
-            ]
+            ],
+            "shipmentVolume": 7
           },
           "200Б": {
             "totalVolume": 9,
@@ -806935,9 +807435,11 @@
                 "devGravel": 0.06,
                 "devChem": -4.35
               }
-            ]
+            ],
+            "shipmentVolume": 9
           }
-        }
+        },
+        "shipmentVolume": 58.5
       },
       "ТИМ": {
         "totalVolume": 260.9,
@@ -807111,7 +807613,8 @@
                 "devGravel": -10.58,
                 "devChem": -0.37
               }
-            ]
+            ],
+            "shipmentVolume": 126
           },
           "М100БФБС": {
             "totalVolume": 85,
@@ -808169,7 +808672,8 @@
                 "devGravel": -5.47,
                 "devChem": 61.11
               }
-            ]
+            ],
+            "shipmentVolume": 85
           },
           "300Б": {
             "totalVolume": 49.9,
@@ -808255,7 +808759,8 @@
                 "devGravel": -9.64,
                 "devChem": -3.02
               }
-            ]
+            ],
+            "shipmentVolume": 50.9
           },
           "100Б": {
             "totalVolume": 0,
@@ -808270,7 +808775,8 @@
             "normChem": 0,
             "batches": []
           }
-        }
+        },
+        "shipmentVolume": 261.9
       },
       "ДИН": {
         "totalVolume": 165.7,
@@ -808808,7 +809314,8 @@
                 "devGravel": 27.88,
                 "devChem": -100
               }
-            ]
+            ],
+            "shipmentVolume": 13.6
           },
           "300Б": {
             "totalVolume": 68.5,
@@ -808918,7 +809425,8 @@
                 "devGravel": -4.7,
                 "devChem": -64.87
               }
-            ]
+            ],
+            "shipmentVolume": 68.5
           },
           "350Б": {
             "totalVolume": 24.5,
@@ -808980,7 +809488,8 @@
                 "devGravel": -4.45,
                 "devChem": -58.82
               }
-            ]
+            ],
+            "shipmentVolume": 24.5
           },
           "250Б": {
             "totalVolume": 7,
@@ -809006,7 +809515,8 @@
                 "devGravel": -4.6,
                 "devChem": -73.47
               }
-            ]
+            ],
+            "shipmentVolume": 7
           },
           "200Б": {
             "totalVolume": 13.2,
@@ -809044,9 +809554,53 @@
                 "devGravel": -100,
                 "devChem": -41.73
               }
-            ]
+            ],
+            "shipmentVolume": 3.5
+          },
+          "М100БФБС": {
+            "totalVolume": 0,
+            "dispatcherVolume": 0,
+            "factCement": 0,
+            "factSand": 0,
+            "factGravel": 0,
+            "factChem": 0,
+            "normCement": 0,
+            "normSand": 0,
+            "normGravel": 0,
+            "normChem": 0,
+            "batches": [],
+            "shipmentVolume": 24
+          },
+          "400Б": {
+            "totalVolume": 0,
+            "dispatcherVolume": 0,
+            "factCement": 0,
+            "factSand": 0,
+            "factGravel": 0,
+            "factChem": 0,
+            "normCement": 0,
+            "normSand": 0,
+            "normGravel": 0,
+            "normChem": 0,
+            "batches": [],
+            "shipmentVolume": 14.9
+          },
+          "М200 Р": {
+            "totalVolume": 0,
+            "dispatcherVolume": 0,
+            "factCement": 0,
+            "factSand": 0,
+            "factGravel": 0,
+            "factChem": 0,
+            "normCement": 0,
+            "normSand": 0,
+            "normGravel": 0,
+            "normChem": 0,
+            "batches": [],
+            "shipmentVolume": 9.7
           }
-        }
+        },
+        "shipmentVolume": 165.7
       }
     },
     "2026-11-16": {
@@ -809330,7 +809884,8 @@
                 "devGravel": -20.06,
                 "devChem": 20
               }
-            ]
+            ],
+            "shipmentVolume": 212
           },
           "250Б": {
             "totalVolume": 8.2,
@@ -809380,7 +809935,8 @@
                 "devGravel": -7.57,
                 "devChem": -0.89
               }
-            ]
+            ],
+            "shipmentVolume": 8.2
           },
           "400Б": {
             "totalVolume": 6.2,
@@ -809406,7 +809962,8 @@
                 "devGravel": -4.33,
                 "devChem": 1.02
               }
-            ]
+            ],
+            "shipmentVolume": 6.2
           },
           "500Б": {
             "totalVolume": 20,
@@ -809444,7 +810001,8 @@
                 "devGravel": -4.5,
                 "devChem": -24.74
               }
-            ]
+            ],
+            "shipmentVolume": 21
           },
           "300Б": {
             "totalVolume": 16.5,
@@ -809482,9 +810040,11 @@
                 "devGravel": -6.17,
                 "devChem": -2.23
               }
-            ]
+            ],
+            "shipmentVolume": 16.5
           }
-        }
+        },
+        "shipmentVolume": 263.9
       },
       "ДИН 1": {
         "totalVolume": 130.4,
@@ -810920,7 +811480,8 @@
                 "devGravel": -12.2,
                 "devChem": -100
               }
-            ]
+            ],
+            "shipmentVolume": 63
           },
           "300Б": {
             "totalVolume": 23.5,
@@ -810970,7 +811531,8 @@
                 "devGravel": -2.07,
                 "devChem": -10.39
               }
-            ]
+            ],
+            "shipmentVolume": 23.5
           },
           "200Б": {
             "totalVolume": 1,
@@ -810996,7 +811558,8 @@
                 "devGravel": 1.6,
                 "devChem": -32.61
               }
-            ]
+            ],
+            "shipmentVolume": 1
           },
           "150Б": {
             "totalVolume": 4,
@@ -811034,7 +811597,8 @@
                 "devGravel": 2.22,
                 "devChem": 0
               }
-            ]
+            ],
+            "shipmentVolume": 4
           },
           "100Б": {
             "totalVolume": 3,
@@ -811086,7 +811650,8 @@
                 "devGravel": -0.47,
                 "devChem": -6.86
               }
-            ]
+            ],
+            "shipmentVolume": 1.8
           },
           "М100 Р": {
             "totalVolume": 5,
@@ -811124,9 +811689,11 @@
                 "devGravel": 0,
                 "devChem": 0
               }
-            ]
+            ],
+            "shipmentVolume": 8
           }
-        }
+        },
+        "shipmentVolume": 101.3
       },
       "ТИМ": {
         "totalVolume": 321.4,
@@ -811192,7 +811759,8 @@
                 "devGravel": -0.83,
                 "devChem": -1.08
               }
-            ]
+            ],
+            "shipmentVolume": 25.8
           },
           "М100БФБС": {
             "totalVolume": 53,
@@ -811842,7 +812410,8 @@
                 "devGravel": -5.09,
                 "devChem": 66.67
               }
-            ]
+            ],
+            "shipmentVolume": 53
           },
           "М350ПК": {
             "totalVolume": 233.7,
@@ -812180,7 +812749,8 @@
                 "devGravel": -11.06,
                 "devChem": 9.67
               }
-            ]
+            ],
+            "shipmentVolume": 236
           },
           "М250КРЫШКИ": {
             "totalVolume": 8.9,
@@ -812206,7 +812776,8 @@
                 "devGravel": 3.85,
                 "devChem": 29.78
               }
-            ]
+            ],
+            "shipmentVolume": 8.9
           },
           "100Б": {
             "totalVolume": 0,
@@ -812221,7 +812792,8 @@
             "normChem": 0,
             "batches": []
           }
-        }
+        },
+        "shipmentVolume": 323.7
       },
       "ДИН": {
         "totalVolume": 139.4,
@@ -812275,7 +812847,8 @@
                 "devGravel": 95.13,
                 "devChem": 3.75
               }
-            ]
+            ],
+            "shipmentVolume": 10.8
           },
           "100Б": {
             "totalVolume": 19.2,
@@ -812711,7 +813284,8 @@
                 "devGravel": 28.12,
                 "devChem": -100
               }
-            ]
+            ],
+            "shipmentVolume": 13.6
           },
           "250Б": {
             "totalVolume": 1.5,
@@ -812749,7 +813323,8 @@
                 "devGravel": -3.5,
                 "devChem": -78.57
               }
-            ]
+            ],
+            "shipmentVolume": 1.5
           },
           "300Б": {
             "totalVolume": 27.7,
@@ -812823,7 +813398,8 @@
                 "devGravel": -4.95,
                 "devChem": -64.52
               }
-            ]
+            ],
+            "shipmentVolume": 27.7
           },
           "200Б": {
             "totalVolume": 25,
@@ -812873,7 +813449,8 @@
                 "devGravel": -5.28,
                 "devChem": -100
               }
-            ]
+            ],
+            "shipmentVolume": 25
           },
           "350Б": {
             "totalVolume": 18.2,
@@ -812923,7 +813500,8 @@
                 "devGravel": 2.07,
                 "devChem": -86.63
               }
-            ]
+            ],
+            "shipmentVolume": 18.2
           },
           "400Б": {
             "totalVolume": 4.5,
@@ -812949,7 +813527,8 @@
                 "devGravel": -4.98,
                 "devChem": -92.4
               }
-            ]
+            ],
+            "shipmentVolume": 19.4
           },
           "150Б": {
             "totalVolume": 1,
@@ -813075,15 +813654,17 @@
                 "devGravel": -9.72,
                 "devChem": 55.56
               }
-            ]
+            ],
+            "shipmentVolume": 24.2
           }
-        }
+        },
+        "shipmentVolume": 140.4
       }
     },
     "2026-11-17": {
       "НТ": {
         "totalVolume": 230.7,
-        "dispatcherVolume": 220.7,
+        "dispatcherVolume": 230.7,
         "recipes": {
           "400Б": {
             "totalVolume": 5.7,
@@ -813109,11 +813690,12 @@
                 "devGravel": -6.31,
                 "devChem": -0.74
               }
-            ]
+            ],
+            "shipmentVolume": 5.7
           },
           "450Б": {
             "totalVolume": 214,
-            "dispatcherVolume": 204,
+            "dispatcherVolume": 214,
             "factCement": 81.32,
             "factSand": 233.31,
             "factGravel": 187.53,
@@ -813387,7 +813969,8 @@
                 "devGravel": -21.57,
                 "devChem": 20.25
               }
-            ]
+            ],
+            "shipmentVolume": 214
           },
           "300Б": {
             "totalVolume": 4,
@@ -813413,7 +813996,8 @@
                 "devGravel": -4.48,
                 "devChem": 0
               }
-            ]
+            ],
+            "shipmentVolume": 4
           },
           "250Б": {
             "totalVolume": 7,
@@ -813439,9 +814023,11 @@
                 "devGravel": -6.35,
                 "devChem": -4.08
               }
-            ]
+            ],
+            "shipmentVolume": 7
           }
-        }
+        },
+        "shipmentVolume": 230.7
       },
       "ДИН 1": {
         "totalVolume": 169.7,
@@ -814147,7 +814733,8 @@
                 "devGravel": 72.22,
                 "devChem": 23.21
               }
-            ]
+            ],
+            "shipmentVolume": 76.7
           },
           "М100 Р": {
             "totalVolume": 8,
@@ -814185,7 +814772,8 @@
                 "devGravel": 0,
                 "devChem": 3.6
               }
-            ]
+            ],
+            "shipmentVolume": 8
           },
           "М100БФБС": {
             "totalVolume": 31.5,
@@ -814451,7 +815039,8 @@
                 "devGravel": -10.82,
                 "devChem": -100
               }
-            ]
+            ],
+            "shipmentVolume": 31.5
           },
           "250Б": {
             "totalVolume": 23.5,
@@ -814525,7 +815114,8 @@
                 "devGravel": -0.49,
                 "devChem": -13.39
               }
-            ]
+            ],
+            "shipmentVolume": 23.5
           },
           "200Б": {
             "totalVolume": 3,
@@ -814551,9 +815141,11 @@
                 "devGravel": -1.53,
                 "devChem": -6.52
               }
-            ]
+            ],
+            "shipmentVolume": 3
           }
-        }
+        },
+        "shipmentVolume": 142.7
       },
       "ТИМ": {
         "totalVolume": 99.8,
@@ -814763,7 +815355,8 @@
                 "devGravel": 0.94,
                 "devChem": -7.5
               }
-            ]
+            ],
+            "shipmentVolume": 14.6
           },
           "500Б": {
             "totalVolume": 30.2,
@@ -814825,7 +815418,8 @@
                 "devGravel": -10.86,
                 "devChem": -0.31
               }
-            ]
+            ],
+            "shipmentVolume": 31.2
           },
           "250Б": {
             "totalVolume": 36,
@@ -814899,7 +815493,8 @@
                 "devGravel": -12.94,
                 "devChem": -4.55
               }
-            ]
+            ],
+            "shipmentVolume": 36
           },
           "М250КРЫШКИ": {
             "totalVolume": 8,
@@ -814925,7 +815520,8 @@
                 "devGravel": 4.28,
                 "devChem": 32.19
               }
-            ]
+            ],
+            "shipmentVolume": 8
           },
           "100Б": {
             "totalVolume": 11,
@@ -814951,9 +815547,11 @@
                 "devGravel": -5,
                 "devChem": 0
               }
-            ]
+            ],
+            "shipmentVolume": 11
           }
-        }
+        },
+        "shipmentVolume": 100.8
       },
       "ДИН": {
         "totalVolume": 169.7,
@@ -815043,7 +815641,8 @@
                 "devGravel": -4.89,
                 "devChem": -37.27
               }
-            ]
+            ],
+            "shipmentVolume": 38
           },
           "300Б": {
             "totalVolume": 67.4,
@@ -815189,7 +815788,8 @@
                 "devGravel": -4.87,
                 "devChem": -67.74
               }
-            ]
+            ],
+            "shipmentVolume": 67.4
           },
           "250Б": {
             "totalVolume": 46.6,
@@ -815311,7 +815911,8 @@
                 "devGravel": -4.47,
                 "devChem": -100
               }
-            ]
+            ],
+            "shipmentVolume": 48.1
           },
           "М250КОЛЬЦА": {
             "totalVolume": 10.7,
@@ -815469,7 +816070,8 @@
                 "devGravel": 4.94,
                 "devChem": -100
               }
-            ]
+            ],
+            "shipmentVolume": 10.7
           },
           "М250КРЫШКИ": {
             "totalVolume": 7,
@@ -815495,9 +816097,11 @@
                 "devGravel": -1.6,
                 "devChem": -30
               }
-            ]
+            ],
+            "shipmentVolume": 7
           }
-        }
+        },
+        "shipmentVolume": 171.2
       }
     },
     "2026-11-18": {
@@ -815541,7 +816145,8 @@
                 "devGravel": -5.44,
                 "devChem": 1.57
               }
-            ]
+            ],
+            "shipmentVolume": 11
           },
           "450Б": {
             "totalVolume": 217,
@@ -815819,7 +816424,8 @@
                 "devGravel": -21.2,
                 "devChem": 20.25
               }
-            ]
+            ],
+            "shipmentVolume": 218
           },
           "400Б": {
             "totalVolume": 6.5,
@@ -815845,7 +816451,8 @@
                 "devGravel": -6.53,
                 "devChem": -2.02
               }
-            ]
+            ],
+            "shipmentVolume": 6.5
           },
           "300Б": {
             "totalVolume": 7.5,
@@ -815871,7 +816478,8 @@
                 "devGravel": -6.21,
                 "devChem": -1.51
               }
-            ]
+            ],
+            "shipmentVolume": 7.5
           },
           "250Б": {
             "totalVolume": 28.2,
@@ -815933,7 +816541,8 @@
                 "devGravel": -6.9,
                 "devChem": -4.37
               }
-            ]
+            ],
+            "shipmentVolume": 28.2
           },
           "100Б": {
             "totalVolume": 28,
@@ -815983,7 +816592,8 @@
                 "devGravel": -6.62,
                 "devChem": 0
               }
-            ]
+            ],
+            "shipmentVolume": 28
           },
           "200Б": {
             "totalVolume": 7,
@@ -816009,9 +816619,11 @@
                 "devGravel": -9.31,
                 "devChem": -4.35
               }
-            ]
+            ],
+            "shipmentVolume": 7
           }
-        }
+        },
+        "shipmentVolume": 306.2
       },
       "ДИН 1": {
         "totalVolume": 172.5,
@@ -816989,7 +817601,8 @@
                 "devGravel": 0,
                 "devChem": -98.67
               }
-            ]
+            ],
+            "shipmentVolume": 11
           },
           "300Б": {
             "totalVolume": 78.7,
@@ -817147,7 +817760,8 @@
                 "devGravel": -3.45,
                 "devChem": -103.89
               }
-            ]
+            ],
+            "shipmentVolume": 78.7
           },
           "200Б": {
             "totalVolume": 12.5,
@@ -817221,7 +817835,8 @@
                 "devGravel": 0,
                 "devChem": 0
               }
-            ]
+            ],
+            "shipmentVolume": 12.5
           },
           "250Б": {
             "totalVolume": 5,
@@ -817247,9 +817862,11 @@
                 "devGravel": -1.01,
                 "devChem": -100
               }
-            ]
+            ],
+            "shipmentVolume": 5
           }
-        }
+        },
+        "shipmentVolume": 107.2
       },
       "ТИМ": {
         "totalVolume": 254.09,
@@ -817627,7 +818244,8 @@
                 "devGravel": -10.91,
                 "devChem": 9.78
               }
-            ]
+            ],
+            "shipmentVolume": 239
           },
           "М250КРЫШКИ": {
             "totalVolume": 6.1,
@@ -817665,7 +818283,8 @@
                 "devGravel": 3.32,
                 "devChem": 31.25
               }
-            ]
+            ],
+            "shipmentVolume": 7.1
           },
           "350Б": {
             "totalVolume": 11.79,
@@ -817703,7 +818322,8 @@
                 "devGravel": 17.43,
                 "devChem": 27.56
               }
-            ]
+            ],
+            "shipmentVolume": 9
           },
           "М250КОЛЬЦА": {
             "totalVolume": 4,
@@ -817765,9 +818385,11 @@
                 "devGravel": -0.24,
                 "devChem": -2.5
               }
-            ]
+            ],
+            "shipmentVolume": 4
           }
-        }
+        },
+        "shipmentVolume": 259.1
       },
       "ДИН": {
         "totalVolume": 172.5,
@@ -818315,7 +818937,8 @@
                 "devGravel": -2.59,
                 "devChem": -40
               }
-            ]
+            ],
+            "shipmentVolume": 15.4
           },
           "350Б": {
             "totalVolume": 13,
@@ -818353,7 +818976,8 @@
                 "devGravel": -5.26,
                 "devChem": -64.25
               }
-            ]
+            ],
+            "shipmentVolume": 13
           },
           "250Б": {
             "totalVolume": 31,
@@ -818451,7 +819075,8 @@
                 "devGravel": -3.01,
                 "devChem": -100
               }
-            ]
+            ],
+            "shipmentVolume": 31
           },
           "М250КРЫШКИ": {
             "totalVolume": 9,
@@ -818477,7 +819102,8 @@
                 "devGravel": -1.56,
                 "devChem": -100
               }
-            ]
+            ],
+            "shipmentVolume": 9
           },
           "300Б": {
             "totalVolume": 21.7,
@@ -818527,7 +819153,8 @@
                 "devGravel": -6.49,
                 "devChem": -100
               }
-            ]
+            ],
+            "shipmentVolume": 21.7
           },
           "150Б": {
             "totalVolume": 1,
@@ -818651,7 +819278,8 @@
                 "devGravel": -5.57,
                 "devChem": -87.83
               }
-            ]
+            ],
+            "shipmentVolume": 39.5
           },
           "М400СТОЛБЫ": {
             "totalVolume": 14.9,
@@ -818690,8 +819318,37 @@
                 "devChem": -21.63
               }
             ]
+          },
+          "М100БФБС": {
+            "totalVolume": 0,
+            "dispatcherVolume": 0,
+            "factCement": 0,
+            "factSand": 0,
+            "factGravel": 0,
+            "factChem": 0,
+            "normCement": 0,
+            "normSand": 0,
+            "normGravel": 0,
+            "normChem": 0,
+            "batches": [],
+            "shipmentVolume": 27
+          },
+          "400Б": {
+            "totalVolume": 0,
+            "dispatcherVolume": 0,
+            "factCement": 0,
+            "factSand": 0,
+            "factGravel": 0,
+            "factChem": 0,
+            "normCement": 0,
+            "normSand": 0,
+            "normGravel": 0,
+            "normChem": 0,
+            "batches": [],
+            "shipmentVolume": 14.9
           }
-        }
+        },
+        "shipmentVolume": 171.5
       }
     },
     "2026-11-19": {
@@ -818723,7 +819380,8 @@
                 "devGravel": -8.57,
                 "devChem": 1.61
               }
-            ]
+            ],
+            "shipmentVolume": 2
           },
           "400Б": {
             "totalVolume": 6.2,
@@ -818749,7 +819407,8 @@
                 "devGravel": -5.38,
                 "devChem": 0.59
               }
-            ]
+            ],
+            "shipmentVolume": 6.2
           },
           "200Б": {
             "totalVolume": 0,
@@ -818777,7 +819436,8 @@
             "normChem": 0,
             "batches": []
           }
-        }
+        },
+        "shipmentVolume": 8.2
       },
       "ДИН 1": {
         "totalVolume": 43.3,
@@ -820001,7 +820661,8 @@
                 "devGravel": -15.6,
                 "devChem": -100
               }
-            ]
+            ],
+            "shipmentVolume": 76.5
           },
           "М100 Р": {
             "totalVolume": 10,
@@ -820039,7 +820700,8 @@
                 "devGravel": 0,
                 "devChem": -95.2
               }
-            ]
+            ],
+            "shipmentVolume": 10
           },
           "200Б": {
             "totalVolume": 3,
@@ -820065,7 +820727,8 @@
                 "devGravel": 0.4,
                 "devChem": -98.55
               }
-            ]
+            ],
+            "shipmentVolume": 3
           },
           "250Б": {
             "totalVolume": 3.5,
@@ -820091,9 +820754,11 @@
                 "devGravel": 0.42,
                 "devChem": -98.98
               }
-            ]
+            ],
+            "shipmentVolume": 3.5
           }
-        }
+        },
+        "shipmentVolume": 93
       },
       "ТИМ": {
         "totalVolume": 137.2,
@@ -820303,7 +820968,8 @@
                 "devGravel": -7.26,
                 "devChem": 0.74
               }
-            ]
+            ],
+            "shipmentVolume": 130
           },
           "М250КРЫШКИ": {
             "totalVolume": 7.2,
@@ -820329,7 +820995,8 @@
                 "devGravel": 4.63,
                 "devChem": 32.29
               }
-            ]
+            ],
+            "shipmentVolume": 7.2
           },
           "М100БФБС": {
             "totalVolume": 1,
@@ -820357,7 +821024,8 @@
               }
             ]
           }
-        }
+        },
+        "shipmentVolume": 137.2
       },
       "ДИН": {
         "totalVolume": 43.3,
@@ -820835,7 +821503,8 @@
                 "devGravel": 6.12,
                 "devChem": -30
               }
-            ]
+            ],
+            "shipmentVolume": 8.3
           },
           "350Б": {
             "totalVolume": 1,
@@ -820861,7 +821530,8 @@
                 "devGravel": -0.47,
                 "devChem": -70.59
               }
-            ]
+            ],
+            "shipmentVolume": 1
           },
           "М250КРЫШКИ": {
             "totalVolume": 8,
@@ -820887,7 +821557,8 @@
                 "devGravel": -1.66,
                 "devChem": -83.12
               }
-            ]
+            ],
+            "shipmentVolume": 8
           },
           "200Б": {
             "totalVolume": 0.3,
@@ -820913,9 +821584,25 @@
                 "devGravel": -4,
                 "devChem": 15.94
               }
-            ]
+            ],
+            "shipmentVolume": 0.3
+          },
+          "М100БФБС": {
+            "totalVolume": 0,
+            "dispatcherVolume": 0,
+            "factCement": 0,
+            "factSand": 0,
+            "factGravel": 0,
+            "factChem": 0,
+            "normCement": 0,
+            "normSand": 0,
+            "normGravel": 0,
+            "normChem": 0,
+            "batches": [],
+            "shipmentVolume": 25.7
           }
-        }
+        },
+        "shipmentVolume": 43.3
       }
     },
     "2026-11-20": {
@@ -820959,7 +821646,8 @@
                 "devGravel": -6.03,
                 "devChem": -0.54
               }
-            ]
+            ],
+            "shipmentVolume": 3.2
           },
           "400Б": {
             "totalVolume": 5.6,
@@ -820985,7 +821673,8 @@
                 "devGravel": -5.76,
                 "devChem": -2.73
               }
-            ]
+            ],
+            "shipmentVolume": 5.6
           },
           "200Б": {
             "totalVolume": 0.5,
@@ -821011,7 +821700,8 @@
                 "devGravel": 1.6,
                 "devChem": -4.35
               }
-            ]
+            ],
+            "shipmentVolume": 0.5
           },
           "М200 Р": {
             "totalVolume": 3.2,
@@ -821049,7 +821739,8 @@
                 "devGravel": 0,
                 "devChem": 8.06
               }
-            ]
+            ],
+            "shipmentVolume": 3.2
           },
           "350Б": {
             "totalVolume": 29,
@@ -821099,9 +821790,11 @@
                 "devGravel": -6.71,
                 "devChem": 1.63
               }
-            ]
+            ],
+            "shipmentVolume": 30
           }
-        }
+        },
+        "shipmentVolume": 42.50000000000001
       },
       "ДИН 1": {
         "totalVolume": 57.5,
@@ -822105,7 +822798,8 @@
                 "devGravel": 0,
                 "devChem": -99.6
               }
-            ]
+            ],
+            "shipmentVolume": 10
           },
           "М100БФБС": {
             "totalVolume": 10.5,
@@ -822203,7 +822897,8 @@
                 "devGravel": -12.45,
                 "devChem": -100
               }
-            ]
+            ],
+            "shipmentVolume": 10.5
           },
           "200Б": {
             "totalVolume": 3,
@@ -822229,9 +822924,11 @@
                 "devGravel": 0.8,
                 "devChem": -112.32
               }
-            ]
+            ],
+            "shipmentVolume": 3
           }
-        }
+        },
+        "shipmentVolume": 23.5
       },
       "ТИМ": {
         "totalVolume": 133,
@@ -822561,7 +823258,8 @@
                 "devGravel": -5.09,
                 "devChem": 83.33
               }
-            ]
+            ],
+            "shipmentVolume": 26
           },
           "350Б": {
             "totalVolume": 90.9,
@@ -822707,7 +823405,8 @@
                 "devGravel": -6.7,
                 "devChem": 0.15
               }
-            ]
+            ],
+            "shipmentVolume": 92
           },
           "300Б": {
             "totalVolume": 7,
@@ -822745,7 +823444,8 @@
                 "devGravel": 0,
                 "devChem": -2.42
               }
-            ]
+            ],
+            "shipmentVolume": 7
           },
           "М250КРЫШКИ": {
             "totalVolume": 9.1,
@@ -822771,9 +823471,11 @@
                 "devGravel": 4.34,
                 "devChem": 31.59
               }
-            ]
+            ],
+            "shipmentVolume": 9.1
           }
-        }
+        },
+        "shipmentVolume": 134.1
       },
       "ДИН": {
         "totalVolume": 136.3,
@@ -822875,7 +823577,8 @@
                 "devGravel": -4.72,
                 "devChem": -64.52
               }
-            ]
+            ],
+            "shipmentVolume": 43.1
           },
           "250Б": {
             "totalVolume": 2.4,
@@ -822901,7 +823604,8 @@
                 "devGravel": -6.55,
                 "devChem": -100
               }
-            ]
+            ],
+            "shipmentVolume": 2.4
           },
           "400Б": {
             "totalVolume": 12,
@@ -822939,7 +823643,8 @@
                 "devGravel": -5.05,
                 "devChem": -52.63
               }
-            ]
+            ],
+            "shipmentVolume": 27.4
           },
           "М250КОЛЬЦА": {
             "totalVolume": 14.9,
@@ -823145,7 +823850,8 @@
                 "devGravel": 24.59,
                 "devChem": -30
               }
-            ]
+            ],
+            "shipmentVolume": 14.9
           },
           "М100БФБС": {
             "totalVolume": 38,
@@ -823639,7 +824345,8 @@
                 "devGravel": -8.58,
                 "devChem": 55.56
               }
-            ]
+            ],
+            "shipmentVolume": 38
           },
           "М400СТОЛБЫ": {
             "totalVolume": 15.3,
@@ -823727,9 +824434,11 @@
                 "devGravel": -3.04,
                 "devChem": -26.92
               }
-            ]
+            ],
+            "shipmentVolume": 10.6
           }
-        }
+        },
+        "shipmentVolume": 136.4
       }
     },
     "2026-11-21": {
@@ -823761,7 +824470,8 @@
                 "devGravel": -5.59,
                 "devChem": 1.88
               }
-            ]
+            ],
+            "shipmentVolume": 7
           },
           "450Б": {
             "totalVolume": 218,
@@ -824051,7 +824761,8 @@
                 "devGravel": -21.25,
                 "devChem": -5.75
               }
-            ]
+            ],
+            "shipmentVolume": 218
           },
           "М200 Р": {
             "totalVolume": 2,
@@ -824089,7 +824800,8 @@
                 "devGravel": 0,
                 "devChem": 3.23
               }
-            ]
+            ],
+            "shipmentVolume": 2
           },
           "300Б": {
             "totalVolume": 54.5,
@@ -824187,7 +824899,8 @@
                 "devGravel": -6.56,
                 "devChem": -3.23
               }
-            ]
+            ],
+            "shipmentVolume": 54.5
           },
           "350Б": {
             "totalVolume": 0,
@@ -824239,7 +824952,8 @@
                 "devGravel": 0.76,
                 "devChem": -2.61
               }
-            ]
+            ],
+            "shipmentVolume": 5
           },
           "250Б": {
             "totalVolume": 13,
@@ -824289,7 +825003,8 @@
                 "devGravel": -5.85,
                 "devChem": -4.76
               }
-            ]
+            ],
+            "shipmentVolume": 13
           },
           "100Б": {
             "totalVolume": 2.5,
@@ -824315,9 +825030,11 @@
                 "devGravel": 3.18,
                 "devChem": 0
               }
-            ]
+            ],
+            "shipmentVolume": 2.5
           }
-        }
+        },
+        "shipmentVolume": 302
       },
       "ДИН 2": {
         "totalVolume": 165,
@@ -825065,7 +825782,8 @@
                 "devGravel": 0,
                 "devChem": -104
               }
-            ]
+            ],
+            "shipmentVolume": 14
           },
           "250Б": {
             "totalVolume": 17.6,
@@ -825139,7 +825857,8 @@
                 "devGravel": -7.96,
                 "devChem": -114.29
               }
-            ]
+            ],
+            "shipmentVolume": 17.6
           },
           "300Б": {
             "totalVolume": 24.5,
@@ -825201,9 +825920,11 @@
                 "devGravel": -1.43,
                 "devChem": -111.29
               }
-            ]
+            ],
+            "shipmentVolume": 24.5
           }
-        }
+        },
+        "shipmentVolume": 56.1
       },
       "ТИМ": {
         "totalVolume": 254.6,
@@ -825245,7 +825966,8 @@
                 "devGravel": -3.26,
                 "devChem": -5.88
               }
-            ]
+            ],
+            "shipmentVolume": 2.5
           },
           "400Б": {
             "totalVolume": 175,
@@ -825499,7 +826221,8 @@
                 "devGravel": -8.94,
                 "devChem": -0.12
               }
-            ]
+            ],
+            "shipmentVolume": 175
           },
           "М300Б\\Х": {
             "totalVolume": 22,
@@ -825549,7 +826272,8 @@
                 "devGravel": -3.62,
                 "devChem": 0
               }
-            ]
+            ],
+            "shipmentVolume": 23
           },
           "М100БФБС": {
             "totalVolume": 24,
@@ -825851,7 +826575,8 @@
                 "devGravel": -6.98,
                 "devChem": 88.89
               }
-            ]
+            ],
+            "shipmentVolume": 24
           },
           "300Б": {
             "totalVolume": 24.1,
@@ -825925,7 +826650,8 @@
                 "devGravel": -2.16,
                 "devChem": -4.12
               }
-            ]
+            ],
+            "shipmentVolume": 24.1
           },
           "250Б": {
             "totalVolume": 7,
@@ -825951,9 +826677,11 @@
                 "devGravel": -2.02,
                 "devChem": -3.83
               }
-            ]
+            ],
+            "shipmentVolume": 7
           }
-        }
+        },
+        "shipmentVolume": 255.6
       },
       "ДИН": {
         "totalVolume": 165,
@@ -826031,7 +826759,8 @@
                 "devGravel": -15.53,
                 "devChem": 6.44
               }
-            ]
+            ],
+            "shipmentVolume": 50.5
           },
           "М100БФБС": {
             "totalVolume": 16,
@@ -826237,7 +826966,8 @@
                 "devGravel": -7.26,
                 "devChem": 0
               }
-            ]
+            ],
+            "shipmentVolume": 16
           },
           "250Б": {
             "totalVolume": 16.5,
@@ -826287,7 +827017,8 @@
                 "devGravel": -1.18,
                 "devChem": 4.64
               }
-            ]
+            ],
+            "shipmentVolume": 16.5
           },
           "М250КОЛЬЦА": {
             "totalVolume": 12.9,
@@ -826469,7 +827200,8 @@
                 "devGravel": 24.82,
                 "devChem": -35
               }
-            ]
+            ],
+            "shipmentVolume": 12.9
           },
           "М400СТОЛБЫ": {
             "totalVolume": 16.1,
@@ -826557,7 +827289,8 @@
                 "devGravel": -1.35,
                 "devChem": 15.22
               }
-            ]
+            ],
+            "shipmentVolume": 8.5
           },
           "300Б": {
             "totalVolume": 35.5,
@@ -826619,7 +827352,8 @@
                 "devGravel": -9.06,
                 "devChem": 5.28
               }
-            ]
+            ],
+            "shipmentVolume": 35.5
           },
           "М250КРЫШКИ": {
             "totalVolume": 9,
@@ -826645,9 +827379,25 @@
                 "devGravel": -1.44,
                 "devChem": -29.17
               }
-            ]
+            ],
+            "shipmentVolume": 9
+          },
+          "400Б": {
+            "totalVolume": 0,
+            "dispatcherVolume": 0,
+            "factCement": 0,
+            "factSand": 0,
+            "factGravel": 0,
+            "factChem": 0,
+            "normCement": 0,
+            "normSand": 0,
+            "normGravel": 0,
+            "normChem": 0,
+            "batches": [],
+            "shipmentVolume": 16.1
           }
-        }
+        },
+        "shipmentVolume": 165
       }
     },
     "2026-11-22": {
@@ -826931,7 +827681,8 @@
                 "devGravel": -20.75,
                 "devChem": 9.75
               }
-            ]
+            ],
+            "shipmentVolume": 213
           },
           "250Б": {
             "totalVolume": 89,
@@ -827089,7 +827840,8 @@
                 "devGravel": -5.9,
                 "devChem": -2.5
               }
-            ]
+            ],
+            "shipmentVolume": 89
           },
           "М200 Р": {
             "totalVolume": 0.8,
@@ -827115,7 +827867,8 @@
                 "devGravel": 0,
                 "devChem": 8.87
               }
-            ]
+            ],
+            "shipmentVolume": 0.8
           },
           "200Б": {
             "totalVolume": 1,
@@ -827141,7 +827894,8 @@
                 "devGravel": -0.4,
                 "devChem": 0
               }
-            ]
+            ],
+            "shipmentVolume": 1
           },
           "350Б": {
             "totalVolume": 6.2,
@@ -827167,7 +827921,8 @@
                 "devGravel": -5.27,
                 "devChem": -5.12
               }
-            ]
+            ],
+            "shipmentVolume": 6.2
           },
           "300Б": {
             "totalVolume": 3.5,
@@ -827193,9 +827948,11 @@
                 "devGravel": -6.29,
                 "devChem": -4.15
               }
-            ]
+            ],
+            "shipmentVolume": 3.5
           }
-        }
+        },
+        "shipmentVolume": 313.5
       },
       "ДИН 1": {
         "totalVolume": 141.3,
@@ -828045,7 +828802,8 @@
                 "devGravel": 6.02,
                 "devChem": -102.23
               }
-            ]
+            ],
+            "shipmentVolume": 4
           },
           "М100 Р": {
             "totalVolume": 5,
@@ -828071,7 +828829,8 @@
                 "devGravel": 0,
                 "devChem": -101.6
               }
-            ]
+            ],
+            "shipmentVolume": 10
           },
           "200Б": {
             "totalVolume": 8.5,
@@ -828121,7 +828880,8 @@
                 "devGravel": 2.2,
                 "devChem": -106.52
               }
-            ]
+            ],
+            "shipmentVolume": 8.5
           },
           "М50 Р": {
             "totalVolume": 5,
@@ -828149,7 +828909,8 @@
               }
             ]
           }
-        }
+        },
+        "shipmentVolume": 22.5
       },
       "ТИМ": {
         "totalVolume": 133,
@@ -828827,7 +829588,8 @@
                 "devGravel": -3.77,
                 "devChem": 61.11
               }
-            ]
+            ],
+            "shipmentVolume": 55
           },
           "300Б": {
             "totalVolume": 65.5,
@@ -828937,7 +829699,8 @@
                 "devGravel": -7.24,
                 "devChem": -7.17
               }
-            ]
+            ],
+            "shipmentVolume": 67
           },
           "350Б": {
             "totalVolume": 2.5,
@@ -828963,7 +829726,8 @@
                 "devGravel": -5.19,
                 "devChem": -0.59
               }
-            ]
+            ],
+            "shipmentVolume": 2.5
           },
           "250Б": {
             "totalVolume": 10,
@@ -829001,9 +829765,11 @@
                 "devGravel": 0.23,
                 "devChem": -3.57
               }
-            ]
+            ],
+            "shipmentVolume": 10
           }
-        }
+        },
+        "shipmentVolume": 134.5
       },
       "ДИН": {
         "totalVolume": 141.3,
@@ -829093,7 +829859,8 @@
                 "devGravel": -5.5,
                 "devChem": -76.19
               }
-            ]
+            ],
+            "shipmentVolume": 32
           },
           "100Б": {
             "totalVolume": 34,
@@ -829697,7 +830464,8 @@
                 "devGravel": 9.18,
                 "devChem": -100
               }
-            ]
+            ],
+            "shipmentVolume": 13.3
           },
           "350Б": {
             "totalVolume": 45.8,
@@ -829783,7 +830551,8 @@
                 "devGravel": -4.81,
                 "devChem": -59.15
               }
-            ]
+            ],
+            "shipmentVolume": 45.8
           },
           "М400СТОЛБЫ": {
             "totalVolume": 16.2,
@@ -829822,8 +830591,37 @@
                 "devChem": -41.03
               }
             ]
+          },
+          "М100БФБС": {
+            "totalVolume": 0,
+            "dispatcherVolume": 0,
+            "factCement": 0,
+            "factSand": 0,
+            "factGravel": 0,
+            "factChem": 0,
+            "normCement": 0,
+            "normSand": 0,
+            "normGravel": 0,
+            "normChem": 0,
+            "batches": [],
+            "shipmentVolume": 34
+          },
+          "400Б": {
+            "totalVolume": 0,
+            "dispatcherVolume": 0,
+            "factCement": 0,
+            "factSand": 0,
+            "factGravel": 0,
+            "factChem": 0,
+            "normCement": 0,
+            "normSand": 0,
+            "normGravel": 0,
+            "normChem": 0,
+            "batches": [],
+            "shipmentVolume": 16.2
           }
-        }
+        },
+        "shipmentVolume": 141.29999999999998
       }
     },
     "2026-01-09": {
@@ -847659,7 +848457,8 @@
                 "devGravel": -1.12,
                 "devChem": -5.8
               }
-            ]
+            ],
+            "shipmentVolume": 4
           },
           "М100БФБС": {
             "totalVolume": 46.5,
@@ -848057,7 +848856,8 @@
                 "devGravel": -12.58,
                 "devChem": -100
               }
-            ]
+            ],
+            "shipmentVolume": 46.5
           },
           "М100 Р": {
             "totalVolume": 16,
@@ -848095,7 +848895,8 @@
                 "devGravel": 0,
                 "devChem": 10
               }
-            ]
+            ],
+            "shipmentVolume": 16
           },
           "М300Б\\Х": {
             "totalVolume": 66.5,
@@ -848217,7 +849018,8 @@
                 "devGravel": -9.71,
                 "devChem": 0
               }
-            ]
+            ],
+            "shipmentVolume": 66.5
           },
           "300Б": {
             "totalVolume": 17,
@@ -848255,9 +849057,11 @@
                 "devGravel": -0.88,
                 "devChem": -4.19
               }
-            ]
+            ],
+            "shipmentVolume": 17
           }
-        }
+        },
+        "shipmentVolume": 150
       },
       "ТИМ": {
         "totalVolume": 50.5,
@@ -848767,7 +849571,8 @@
                 "devGravel": -6.23,
                 "devChem": 33.33
               }
-            ]
+            ],
+            "shipmentVolume": 39
           },
           "250Б": {
             "totalVolume": 3.5,
@@ -848793,7 +849598,8 @@
                 "devGravel": -0.25,
                 "devChem": -3.57
               }
-            ]
+            ],
+            "shipmentVolume": 3.5
           },
           "М250КРЫШКИ": {
             "totalVolume": 8,
@@ -848819,9 +849625,11 @@
                 "devGravel": 3.77,
                 "devChem": 28.44
               }
-            ]
+            ],
+            "shipmentVolume": 8
           }
-        }
+        },
+        "shipmentVolume": 50.5
       },
       "ДИН": {
         "totalVolume": 237.8,
@@ -848995,7 +849803,8 @@
                 "devGravel": -8.79,
                 "devChem": -91.18
               }
-            ]
+            ],
+            "shipmentVolume": 122
           },
           "300Б": {
             "totalVolume": 31.5,
@@ -849069,7 +849878,8 @@
                 "devGravel": -4.86,
                 "devChem": -100
               }
-            ]
+            ],
+            "shipmentVolume": 31.5
           },
           "400Б": {
             "totalVolume": 1,
@@ -849095,7 +849905,8 @@
                 "devGravel": -4.32,
                 "devChem": -78.95
               }
-            ]
+            ],
+            "shipmentVolume": 15.8
           },
           "250Б": {
             "totalVolume": 30.5,
@@ -849193,7 +850004,8 @@
                 "devGravel": -10.36,
                 "devChem": 4.17
               }
-            ]
+            ],
+            "shipmentVolume": 31.5
           },
           "М400СТОЛБЫ": {
             "totalVolume": 14.8,
@@ -849557,7 +850369,8 @@
                 "devGravel": -7.17,
                 "devChem": 44.44
               }
-            ]
+            ],
+            "shipmentVolume": 25.5
           },
           "М250КОЛЬЦА": {
             "totalVolume": 12.5,
@@ -849751,9 +850564,74 @@
                 "devGravel": 23.18,
                 "devChem": -32.5
               }
-            ]
+            ],
+            "shipmentVolume": 11.5
           }
-        }
+        },
+        "shipmentVolume": 237.8
+      },
+      "НТ": {
+        "totalVolume": 0,
+        "dispatcherVolume": 0,
+        "recipes": {
+          "250Б": {
+            "totalVolume": 0,
+            "dispatcherVolume": 0,
+            "factCement": 0,
+            "factSand": 0,
+            "factGravel": 0,
+            "factChem": 0,
+            "normCement": 0,
+            "normSand": 0,
+            "normGravel": 0,
+            "normChem": 0,
+            "batches": [],
+            "shipmentVolume": 32.5
+          },
+          "300Б": {
+            "totalVolume": 0,
+            "dispatcherVolume": 0,
+            "factCement": 0,
+            "factSand": 0,
+            "factGravel": 0,
+            "factChem": 0,
+            "normCement": 0,
+            "normSand": 0,
+            "normGravel": 0,
+            "normChem": 0,
+            "batches": [],
+            "shipmentVolume": 8.5
+          },
+          "400Б": {
+            "totalVolume": 0,
+            "dispatcherVolume": 0,
+            "factCement": 0,
+            "factSand": 0,
+            "factGravel": 0,
+            "factChem": 0,
+            "normCement": 0,
+            "normSand": 0,
+            "normGravel": 0,
+            "normChem": 0,
+            "batches": [],
+            "shipmentVolume": 4.5
+          },
+          "450Б": {
+            "totalVolume": 0,
+            "dispatcherVolume": 0,
+            "factCement": 0,
+            "factSand": 0,
+            "factGravel": 0,
+            "factChem": 0,
+            "normCement": 0,
+            "normSand": 0,
+            "normGravel": 0,
+            "normChem": 0,
+            "batches": [],
+            "shipmentVolume": 206
+          }
+        },
+        "shipmentVolume": 251.5
       }
     },
     "2026-11-24": {
@@ -850659,7 +851537,8 @@
                 "devGravel": -1.9,
                 "devChem": -106.52
               }
-            ]
+            ],
+            "shipmentVolume": 6.5
           },
           "М100БФБС": {
             "totalVolume": 57,
@@ -851189,7 +852068,8 @@
                 "devGravel": -11.45,
                 "devChem": -100
               }
-            ]
+            ],
+            "shipmentVolume": 58
           },
           "300Б": {
             "totalVolume": 4,
@@ -851215,7 +852095,8 @@
                 "devGravel": -2.86,
                 "devChem": -104.03
               }
-            ]
+            ],
+            "shipmentVolume": 4
           },
           "М100 Р": {
             "totalVolume": 2.5,
@@ -851253,7 +852134,8 @@
                 "devGravel": 0,
                 "devChem": -100
               }
-            ]
+            ],
+            "shipmentVolume": 2.5
           },
           "250Б": {
             "totalVolume": 4.5,
@@ -851291,9 +852173,11 @@
                 "devGravel": -0.37,
                 "devChem": -101.59
               }
-            ]
+            ],
+            "shipmentVolume": 4.5
           }
-        }
+        },
+        "shipmentVolume": 75.5
       },
       "ТИМ": {
         "totalVolume": 65.3,
@@ -851479,7 +852363,8 @@
                 "devGravel": -5.47,
                 "devChem": 66.67
               }
-            ]
+            ],
+            "shipmentVolume": 14
           },
           "М250КРЫШКИ": {
             "totalVolume": 8.3,
@@ -851505,7 +852390,8 @@
                 "devGravel": 3.14,
                 "devChem": 29.22
               }
-            ]
+            ],
+            "shipmentVolume": 8.8
           },
           "М250КОЛЬЦА": {
             "totalVolume": 1,
@@ -851531,7 +852417,8 @@
                 "devGravel": -1.18,
                 "devChem": -10
               }
-            ]
+            ],
+            "shipmentVolume": 1
           },
           "350Б": {
             "totalVolume": 5,
@@ -851557,7 +852444,8 @@
                 "devGravel": -0.32,
                 "devChem": 1.18
               }
-            ]
+            ],
+            "shipmentVolume": 5
           },
           "300Б": {
             "totalVolume": 34,
@@ -851631,7 +852519,8 @@
                 "devGravel": -11.6,
                 "devChem": -3.94
               }
-            ]
+            ],
+            "shipmentVolume": 35.3
           },
           "250Б": {
             "totalVolume": 3,
@@ -851657,9 +852546,11 @@
                 "devGravel": -0.71,
                 "devChem": 0.6
               }
-            ]
+            ],
+            "shipmentVolume": 3
           }
-        }
+        },
+        "shipmentVolume": 67.1
       },
       "НТ": {
         "totalVolume": 0,
@@ -851676,7 +852567,8 @@
             "normSand": 0,
             "normGravel": 0,
             "normChem": 0,
-            "batches": []
+            "batches": [],
+            "shipmentVolume": 1
           },
           "300Б": {
             "totalVolume": 0,
@@ -851689,7 +852581,8 @@
             "normSand": 0,
             "normGravel": 0,
             "normChem": 0,
-            "batches": []
+            "batches": [],
+            "shipmentVolume": 13.1
           },
           "450Б": {
             "totalVolume": 0,
@@ -851702,7 +852595,8 @@
             "normSand": 0,
             "normGravel": 0,
             "normChem": 0,
-            "batches": []
+            "batches": [],
+            "shipmentVolume": 166
           },
           "400Б": {
             "totalVolume": 0,
@@ -851715,7 +852609,8 @@
             "normSand": 0,
             "normGravel": 0,
             "normChem": 0,
-            "batches": []
+            "batches": [],
+            "shipmentVolume": 7
           },
           "350Б": {
             "totalVolume": 0,
@@ -851728,7 +852623,8 @@
             "normSand": 0,
             "normGravel": 0,
             "normChem": 0,
-            "batches": []
+            "batches": [],
+            "shipmentVolume": 45
           },
           "200Б": {
             "totalVolume": 0,
@@ -851741,9 +852637,11 @@
             "normSand": 0,
             "normGravel": 0,
             "normChem": 0,
-            "batches": []
+            "batches": [],
+            "shipmentVolume": 1.5
           }
-        }
+        },
+        "shipmentVolume": 233.6
       },
       "ДИН": {
         "totalVolume": 134.5,
@@ -851785,7 +852683,8 @@
                 "devGravel": -4.99,
                 "devChem": -67.74
               }
-            ]
+            ],
+            "shipmentVolume": 12
           },
           "350Б": {
             "totalVolume": 23,
@@ -851847,7 +852746,8 @@
                 "devGravel": -4.83,
                 "devChem": -71.04
               }
-            ]
+            ],
+            "shipmentVolume": 23
           },
           "200Б": {
             "totalVolume": 14,
@@ -851885,7 +852785,8 @@
                 "devGravel": -5.15,
                 "devChem": -43.48
               }
-            ]
+            ],
+            "shipmentVolume": 14
           },
           "250Б": {
             "totalVolume": 4.5,
@@ -851923,7 +852824,8 @@
                 "devGravel": -6.27,
                 "devChem": -51.3
               }
-            ]
+            ],
+            "shipmentVolume": 4.5
           },
           "М250КОЛЬЦА": {
             "totalVolume": 15.9,
@@ -852129,7 +853031,8 @@
                 "devGravel": 23.18,
                 "devChem": -35
               }
-            ]
+            ],
+            "shipmentVolume": 15.9
           },
           "100Б": {
             "totalVolume": 1,
@@ -852545,7 +853448,8 @@
                 "devGravel": 0,
                 "devChem": 0
               }
-            ]
+            ],
+            "shipmentVolume": 38.5
           },
           "М250КРЫШКИ": {
             "totalVolume": 10,
@@ -852571,9 +853475,25 @@
                 "devGravel": -1.69,
                 "devChem": -30.25
               }
-            ]
+            ],
+            "shipmentVolume": 10
+          },
+          "400Б": {
+            "totalVolume": 0,
+            "dispatcherVolume": 0,
+            "factCement": 0,
+            "factSand": 0,
+            "factGravel": 0,
+            "factChem": 0,
+            "normCement": 0,
+            "normSand": 0,
+            "normGravel": 0,
+            "normChem": 0,
+            "batches": [],
+            "shipmentVolume": 16.6
           }
-        }
+        },
+        "shipmentVolume": 134.5
       }
     },
     "2026-11-25": {
@@ -853831,7 +854751,8 @@
                 "devGravel": -13.21,
                 "devChem": -100
               }
-            ]
+            ],
+            "shipmentVolume": 90
           },
           "200Б": {
             "totalVolume": 7.5,
@@ -853881,7 +854802,8 @@
                 "devGravel": -0.55,
                 "devChem": -108.7
               }
-            ]
+            ],
+            "shipmentVolume": 7.5
           },
           "300Б": {
             "totalVolume": 4.5,
@@ -853907,7 +854829,8 @@
                 "devGravel": -3.45,
                 "devChem": -103.23
               }
-            ]
+            ],
+            "shipmentVolume": 4.5
           },
           "350Б": {
             "totalVolume": 17,
@@ -853945,7 +854868,8 @@
                 "devGravel": -0.34,
                 "devChem": -103.1
               }
-            ]
+            ],
+            "shipmentVolume": 17
           },
           "М100 Р": {
             "totalVolume": 1,
@@ -853971,7 +854895,8 @@
                 "devGravel": 0,
                 "devChem": -104
               }
-            ]
+            ],
+            "shipmentVolume": 1
           },
           "250Б": {
             "totalVolume": 10,
@@ -853997,9 +854922,11 @@
                 "devGravel": 0.7,
                 "devChem": -8.39
               }
-            ]
+            ],
+            "shipmentVolume": 10
           }
-        }
+        },
+        "shipmentVolume": 130
       },
       "ТИМ": {
         "totalVolume": 107.9,
@@ -854041,7 +854968,8 @@
                 "devGravel": -2.8,
                 "devChem": -3.23
               }
-            ]
+            ],
+            "shipmentVolume": 15.5
           },
           "М100БФБС": {
             "totalVolume": 55,
@@ -854715,7 +855643,8 @@
                 "devGravel": -4.72,
                 "devChem": 72.22
               }
-            ]
+            ],
+            "shipmentVolume": 55
           },
           "350Б": {
             "totalVolume": 25,
@@ -854801,7 +855730,8 @@
                 "devGravel": -3.76,
                 "devChem": -5.88
               }
-            ]
+            ],
+            "shipmentVolume": 26
           },
           "250Б": {
             "totalVolume": 4,
@@ -854827,7 +855757,8 @@
                 "devGravel": -2.33,
                 "devChem": -1.79
               }
-            ]
+            ],
+            "shipmentVolume": 4
           },
           "М250КРЫШКИ": {
             "totalVolume": 8.4,
@@ -854853,9 +855784,11 @@
                 "devGravel": 3.57,
                 "devChem": 29.46
               }
-            ]
+            ],
+            "shipmentVolume": 8.4
           }
-        }
+        },
+        "shipmentVolume": 108.9
       },
       "НТ": {
         "totalVolume": 0,
@@ -854872,7 +855805,8 @@
             "normSand": 0,
             "normGravel": 0,
             "normChem": 0,
-            "batches": []
+            "batches": [],
+            "shipmentVolume": 211
           },
           "300Б": {
             "totalVolume": 0,
@@ -854885,7 +855819,8 @@
             "normSand": 0,
             "normGravel": 0,
             "normChem": 0,
-            "batches": []
+            "batches": [],
+            "shipmentVolume": 62.7
           },
           "400Б": {
             "totalVolume": 0,
@@ -854898,7 +855833,8 @@
             "normSand": 0,
             "normGravel": 0,
             "normChem": 0,
-            "batches": []
+            "batches": [],
+            "shipmentVolume": 6.1
           },
           "350Б": {
             "totalVolume": 0,
@@ -854911,7 +855847,8 @@
             "normSand": 0,
             "normGravel": 0,
             "normChem": 0,
-            "batches": []
+            "batches": [],
+            "shipmentVolume": 4
           },
           "250Б": {
             "totalVolume": 0,
@@ -854924,7 +855861,8 @@
             "normSand": 0,
             "normGravel": 0,
             "normChem": 0,
-            "batches": []
+            "batches": [],
+            "shipmentVolume": 42.6
           },
           "200Б": {
             "totalVolume": 0,
@@ -854937,9 +855875,11 @@
             "normSand": 0,
             "normGravel": 0,
             "normChem": 0,
-            "batches": []
+            "batches": [],
+            "shipmentVolume": 1.1
           }
-        }
+        },
+        "shipmentVolume": 327.5
       },
       "ДИН": {
         "totalVolume": 165.4,
@@ -854969,7 +855909,8 @@
                 "devGravel": -5.14,
                 "devChem": -88.82
               }
-            ]
+            ],
+            "shipmentVolume": 7
           },
           "350Б": {
             "totalVolume": 114,
@@ -855127,7 +856068,8 @@
                 "devGravel": -4.09,
                 "devChem": -59.56
               }
-            ]
+            ],
+            "shipmentVolume": 114
           },
           "250Б": {
             "totalVolume": 11.5,
@@ -855165,7 +856107,8 @@
                 "devGravel": -5.18,
                 "devChem": -71.43
               }
-            ]
+            ],
+            "shipmentVolume": 11.5
           },
           "400Б": {
             "totalVolume": 6,
@@ -855191,7 +856134,8 @@
                 "devGravel": -4.62,
                 "devChem": -78.95
               }
-            ]
+            ],
+            "shipmentVolume": 6
           },
           "300Б": {
             "totalVolume": 3,
@@ -855217,7 +856161,8 @@
                 "devGravel": -4.44,
                 "devChem": -67.74
               }
-            ]
+            ],
+            "shipmentVolume": 3
           },
           "М250КОЛЬЦА": {
             "totalVolume": 13.9,
@@ -855399,7 +856344,8 @@
                 "devGravel": 21.7,
                 "devChem": -27.78
               }
-            ]
+            ],
+            "shipmentVolume": 13.9
           },
           "М250КРЫШКИ": {
             "totalVolume": 10,
@@ -855425,9 +856371,11 @@
                 "devGravel": -1.06,
                 "devChem": -30
               }
-            ]
+            ],
+            "shipmentVolume": 10
           }
-        }
+        },
+        "shipmentVolume": 165.4
       }
     },
     "2026-11-26": {
@@ -856351,7 +857299,8 @@
                 "devGravel": 0,
                 "devChem": -99.33
               }
-            ]
+            ],
+            "shipmentVolume": 7
           },
           "200Б": {
             "totalVolume": 51,
@@ -856461,7 +857410,8 @@
                 "devGravel": -0.4,
                 "devChem": -17.83
               }
-            ]
+            ],
+            "shipmentVolume": 51
           },
           "250Б": {
             "totalVolume": 12.5,
@@ -856511,7 +857461,8 @@
                 "devGravel": -10.68,
                 "devChem": -100
               }
-            ]
+            ],
+            "shipmentVolume": 12.5
           },
           "300Б": {
             "totalVolume": 24.6,
@@ -856597,7 +857548,8 @@
                 "devGravel": -2.81,
                 "devChem": -14.34
               }
-            ]
+            ],
+            "shipmentVolume": 25.8
           },
           "М100БФБС": {
             "totalVolume": 30.2,
@@ -856863,9 +857815,11 @@
                 "devGravel": -28.3,
                 "devChem": -100
               }
-            ]
+            ],
+            "shipmentVolume": 29.7
           }
-        }
+        },
+        "shipmentVolume": 126
       },
       "ТИМ": {
         "totalVolume": 430.3,
@@ -856919,7 +857873,8 @@
                 "devGravel": -5.37,
                 "devChem": 0
               }
-            ]
+            ],
+            "shipmentVolume": 28
           },
           "350Б": {
             "totalVolume": 129.8,
@@ -857113,7 +858068,8 @@
                 "devGravel": -6.38,
                 "devChem": 0.15
               }
-            ]
+            ],
+            "shipmentVolume": 131
           },
           "100Б": {
             "totalVolume": 81,
@@ -857223,7 +858179,8 @@
                 "devGravel": 0.02,
                 "devChem": 0
               }
-            ]
+            ],
+            "shipmentVolume": 81
           },
           "400Б": {
             "totalVolume": 175,
@@ -857501,7 +858458,8 @@
                 "devGravel": -4.49,
                 "devChem": -0.13
               }
-            ]
+            ],
+            "shipmentVolume": 175
           },
           "М100БФБС": {
             "totalVolume": 3.5,
@@ -857563,7 +858521,8 @@
                 "devGravel": -5.66,
                 "devChem": 61.11
               }
-            ]
+            ],
+            "shipmentVolume": 3.5
           },
           "300Б": {
             "totalVolume": 5.5,
@@ -857589,7 +858548,8 @@
                 "devGravel": -3.34,
                 "devChem": -3.23
               }
-            ]
+            ],
+            "shipmentVolume": 5.5
           },
           "М300Б\\Х": {
             "totalVolume": 5.5,
@@ -857615,7 +858575,8 @@
                 "devGravel": -3.59,
                 "devChem": 0
               }
-            ]
+            ],
+            "shipmentVolume": 5.5
           },
           "М250КРЫШКИ": {
             "totalVolume": 2,
@@ -857641,9 +858602,11 @@
                 "devGravel": 5.67,
                 "devChem": 28.75
               }
-            ]
+            ],
+            "shipmentVolume": 2
           }
-        }
+        },
+        "shipmentVolume": 431.5
       },
       "НТ": {
         "totalVolume": 0,
@@ -857660,7 +858623,8 @@
             "normSand": 0,
             "normGravel": 0,
             "normChem": 0,
-            "batches": []
+            "batches": [],
+            "shipmentVolume": 182
           },
           "550Б": {
             "totalVolume": 0,
@@ -857673,7 +858637,8 @@
             "normSand": 0,
             "normGravel": 0,
             "normChem": 0,
-            "batches": []
+            "batches": [],
+            "shipmentVolume": 1.5
           },
           "400Б": {
             "totalVolume": 0,
@@ -857686,7 +858651,8 @@
             "normSand": 0,
             "normGravel": 0,
             "normChem": 0,
-            "batches": []
+            "batches": [],
+            "shipmentVolume": 6.5
           },
           "300Б": {
             "totalVolume": 0,
@@ -857699,7 +858665,8 @@
             "normSand": 0,
             "normGravel": 0,
             "normChem": 0,
-            "batches": []
+            "batches": [],
+            "shipmentVolume": 91
           },
           "350Б": {
             "totalVolume": 0,
@@ -857712,7 +858679,8 @@
             "normSand": 0,
             "normGravel": 0,
             "normChem": 0,
-            "batches": []
+            "batches": [],
+            "shipmentVolume": 6
           },
           "250Б": {
             "totalVolume": 0,
@@ -857725,7 +858693,8 @@
             "normSand": 0,
             "normGravel": 0,
             "normChem": 0,
-            "batches": []
+            "batches": [],
+            "shipmentVolume": 5.7
           },
           "200Б": {
             "totalVolume": 0,
@@ -857738,9 +858707,11 @@
             "normSand": 0,
             "normGravel": 0,
             "normChem": 0,
-            "batches": []
+            "batches": [],
+            "shipmentVolume": 5
           }
-        }
+        },
+        "shipmentVolume": 297.7
       },
       "ДИН": {
         "totalVolume": 179.8,
@@ -857854,7 +858825,8 @@
                 "devGravel": 0,
                 "devChem": 0
               }
-            ]
+            ],
+            "shipmentVolume": 54
           },
           "350Б": {
             "totalVolume": 28.4,
@@ -857916,7 +858888,8 @@
                 "devGravel": -6.12,
                 "devChem": -100
               }
-            ]
+            ],
+            "shipmentVolume": 28.4
           },
           "250Б": {
             "totalVolume": 26.7,
@@ -858002,7 +858975,8 @@
                 "devGravel": -6.26,
                 "devChem": 1.19
               }
-            ]
+            ],
+            "shipmentVolume": 21.7
           },
           "М100БФБС": {
             "totalVolume": 43.8,
@@ -858400,7 +859374,8 @@
                 "devGravel": -12.77,
                 "devChem": 66.67
               }
-            ]
+            ],
+            "shipmentVolume": 43.8
           },
           "М250КОЛЬЦА": {
             "totalVolume": 9.5,
@@ -858534,7 +859509,8 @@
                 "devGravel": 25.18,
                 "devChem": -100
               }
-            ]
+            ],
+            "shipmentVolume": 9.5
           },
           "М250КРЫШКИ": {
             "totalVolume": 10,
@@ -858560,7 +859536,8 @@
                 "devGravel": -1.05,
                 "devChem": -30.75
               }
-            ]
+            ],
+            "shipmentVolume": 10
           },
           "М400СТОЛБЫ": {
             "totalVolume": 16.6,
@@ -858599,8 +859576,37 @@
                 "devChem": -42.86
               }
             ]
+          },
+          "200Б": {
+            "totalVolume": 0,
+            "dispatcherVolume": 0,
+            "factCement": 0,
+            "factSand": 0,
+            "factGravel": 0,
+            "factChem": 0,
+            "normCement": 0,
+            "normSand": 0,
+            "normGravel": 0,
+            "normChem": 0,
+            "batches": [],
+            "shipmentVolume": 5
+          },
+          "400Б": {
+            "totalVolume": 0,
+            "dispatcherVolume": 0,
+            "factCement": 0,
+            "factSand": 0,
+            "factGravel": 0,
+            "factChem": 0,
+            "normCement": 0,
+            "normSand": 0,
+            "normGravel": 0,
+            "normChem": 0,
+            "batches": [],
+            "shipmentVolume": 16.6
           }
-        }
+        },
+        "shipmentVolume": 189
       }
     },
     "2026-11-27": {
@@ -868040,7 +869046,8 @@
                 "devGravel": -9.3,
                 "devChem": -8.73
               }
-            ]
+            ],
+            "shipmentVolume": 498.5
           },
           "200Б": {
             "totalVolume": 0.2,
@@ -868066,7 +869073,8 @@
                 "devGravel": -5,
                 "devChem": -100
               }
-            ]
+            ],
+            "shipmentVolume": 0.2
           },
           "М100 Р": {
             "totalVolume": 8,
@@ -868092,9 +869100,11 @@
                 "devGravel": 0,
                 "devChem": -100.25
               }
-            ]
+            ],
+            "shipmentVolume": 8
           }
-        }
+        },
+        "shipmentVolume": 506.7
       },
       "ТИМ": {
         "totalVolume": 78.7,
@@ -868256,7 +869266,8 @@
                 "devGravel": 0.94,
                 "devChem": -2.5
               }
-            ]
+            ],
+            "shipmentVolume": 12
           },
           "М250КРЫШКИ": {
             "totalVolume": 9,
@@ -868282,7 +869293,8 @@
                 "devGravel": 3.53,
                 "devChem": 32.22
               }
-            ]
+            ],
+            "shipmentVolume": 9
           },
           "300Б": {
             "totalVolume": 39,
@@ -868344,7 +869356,8 @@
                 "devGravel": -11.62,
                 "devChem": -3.06
               }
-            ]
+            ],
+            "shipmentVolume": 39
           },
           "250Б": {
             "totalVolume": 5,
@@ -868370,7 +869383,8 @@
                 "devGravel": 0.27,
                 "devChem": -0.71
               }
-            ]
+            ],
+            "shipmentVolume": 5
           },
           "М100БФБС": {
             "totalVolume": 13.7,
@@ -868552,9 +869566,11 @@
                 "devGravel": -9.43,
                 "devChem": 66.67
               }
-            ]
+            ],
+            "shipmentVolume": 13.7
           }
-        }
+        },
+        "shipmentVolume": 78.7
       },
       "НТ": {
         "totalVolume": 0,
@@ -868571,7 +869587,8 @@
             "normSand": 0,
             "normGravel": 0,
             "normChem": 0,
-            "batches": []
+            "batches": [],
+            "shipmentVolume": 21
           },
           "450Б": {
             "totalVolume": 0,
@@ -868584,7 +869601,8 @@
             "normSand": 0,
             "normGravel": 0,
             "normChem": 0,
-            "batches": []
+            "batches": [],
+            "shipmentVolume": 191
           },
           "400Б": {
             "totalVolume": 0,
@@ -868597,7 +869615,8 @@
             "normSand": 0,
             "normGravel": 0,
             "normChem": 0,
-            "batches": []
+            "batches": [],
+            "shipmentVolume": 5.5
           },
           "350Б": {
             "totalVolume": 0,
@@ -868610,9 +869629,11 @@
             "normSand": 0,
             "normGravel": 0,
             "normChem": 0,
-            "batches": []
+            "batches": [],
+            "shipmentVolume": 25
           }
-        }
+        },
+        "shipmentVolume": 242.5
       },
       "ДИН": {
         "totalVolume": 202.3,
@@ -868642,7 +869663,8 @@
                 "devGravel": -1.24,
                 "devChem": -29.47
               }
-            ]
+            ],
+            "shipmentVolume": 9.5
           },
           "250Б": {
             "totalVolume": 55.1,
@@ -868776,7 +869798,8 @@
                 "devGravel": -3.24,
                 "devChem": 5.95
               }
-            ]
+            ],
+            "shipmentVolume": 56.1
           },
           "200Б": {
             "totalVolume": 11,
@@ -868814,7 +869837,8 @@
                 "devGravel": 3.5,
                 "devChem": 5.98
               }
-            ]
+            ],
+            "shipmentVolume": 11
           },
           "300Б": {
             "totalVolume": 39.8,
@@ -868924,7 +869948,8 @@
                 "devGravel": -4.57,
                 "devChem": 0.16
               }
-            ]
+            ],
+            "shipmentVolume": 39.8
           },
           "М100БФБС": {
             "totalVolume": 37.7,
@@ -869286,7 +870311,8 @@
                 "devGravel": -12.64,
                 "devChem": -96.3
               }
-            ]
+            ],
+            "shipmentVolume": 36.7
           },
           "М250КОЛЬЦА": {
             "totalVolume": 13.3,
@@ -869480,7 +870506,8 @@
                 "devGravel": 11.06,
                 "devChem": -100
               }
-            ]
+            ],
+            "shipmentVolume": 13.3
           },
           "400Б": {
             "totalVolume": 9.5,
@@ -869506,7 +870533,8 @@
                 "devGravel": -21.2,
                 "devChem": 5.82
               }
-            ]
+            ],
+            "shipmentVolume": 25.9
           },
           "350Б": {
             "totalVolume": 10,
@@ -869544,7 +870572,8 @@
                 "devGravel": -11.35,
                 "devChem": 1.18
               }
-            ]
+            ],
+            "shipmentVolume": 10
           },
           "М400СТОЛБЫ": {
             "totalVolume": 16.4,
@@ -869621,7 +870650,8 @@
             "normChem": 0,
             "batches": []
           }
-        }
+        },
+        "shipmentVolume": 202.3
       }
     },
     "2026-01-19": {
@@ -869654,6 +870684,27 @@
                 "devChem": -100
               }
             ]
+          }
+        }
+      }
+    },
+    "2026-11-30": {
+      "ТИМ": {
+        "totalVolume": 0,
+        "dispatcherVolume": 7.4,
+        "recipes": {
+          "М250КРЫШКИ": {
+            "totalVolume": 0,
+            "dispatcherVolume": 7.4,
+            "factCement": 0,
+            "factSand": 0,
+            "factGravel": 0,
+            "factChem": 0,
+            "normCement": 0,
+            "normSand": 0,
+            "normGravel": 0,
+            "normChem": 0,
+            "batches": []
           }
         }
       }
