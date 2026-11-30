@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-23T05:25:34.102Z",
+  "generatedAt": "2026-11-30T05:25:31.367Z",
   "schemaVersion": 1,
   "funnel": "spec",
   "funnelLabel": "Спецтехника",
@@ -3590,7 +3590,7 @@
         "contacts": 0,
         "favorites": 0,
         "calls": 0,
-        "balance": 9789,
+        "balance": 2423,
         "conversion": "—",
         "rentExpired": 7,
         "scope": "rent"
@@ -3703,7 +3703,7 @@
         "contacts": 0,
         "favorites": 0,
         "calls": 0,
-        "balance": 9789,
+        "balance": 2423,
         "conversion": "—",
         "rentExpired": 7,
         "scope": "rent"
@@ -3808,7 +3808,7 @@
         "contacts": 0,
         "favorites": 0,
         "calls": 0,
-        "balance": 9789,
+        "balance": 2423,
         "conversion": "—",
         "rentExpired": 7,
         "scope": "rent"
@@ -3908,7 +3908,7 @@
         "contacts": 0,
         "favorites": 0,
         "calls": 0,
-        "balance": 9789,
+        "balance": 2423,
         "conversion": "—",
         "rentExpired": 7,
         "scope": "rent"
@@ -4018,7 +4018,7 @@
         "contacts": 0,
         "favorites": 0,
         "calls": 0,
-        "balance": 9789,
+        "balance": 2423,
         "conversion": "—",
         "rentExpired": 7,
         "scope": "rent"
@@ -4128,7 +4128,7 @@
         "contacts": 0,
         "favorites": 0,
         "calls": 0,
-        "balance": 9789,
+        "balance": 2423,
         "conversion": "—",
         "rentExpired": 7,
         "scope": "rent"
@@ -4236,7 +4236,7 @@
         "contacts": 0,
         "favorites": 0,
         "calls": 0,
-        "balance": 9789,
+        "balance": 2423,
         "conversion": "—",
         "rentExpired": 7,
         "scope": "rent"
@@ -4348,7 +4348,7 @@
         "contacts": 0,
         "favorites": 0,
         "calls": 0,
-        "balance": 9789,
+        "balance": 2423,
         "conversion": "—",
         "rentExpired": 7,
         "scope": "rent"
@@ -4450,7 +4450,7 @@
         "contacts": 0,
         "favorites": 0,
         "calls": 0,
-        "balance": 9789,
+        "balance": 2423,
         "conversion": "—",
         "rentExpired": 7,
         "scope": "rent"
@@ -4551,7 +4551,7 @@
         "contacts": 0,
         "favorites": 0,
         "calls": 0,
-        "balance": 9789,
+        "balance": 2423,
         "conversion": "—",
         "rentExpired": 7,
         "scope": "rent"
@@ -4643,7 +4643,7 @@
         "contacts": 0,
         "favorites": 0,
         "calls": 0,
-        "balance": 9789,
+        "balance": 2423,
         "conversion": "—",
         "rentExpired": 7,
         "scope": "rent"
@@ -4669,20 +4669,41 @@
       "isoWeek": 48,
       "isoYear": 2026,
       "deals": {
-        "total": 0,
+        "total": 21,
         "won": 0,
         "wonSum": 0,
-        "inWork": 0,
+        "inWork": 21,
         "inWorkSum": 0,
         "lost": 0,
         "lostSum": 0,
         "winRate": null,
-        "noOppCount": 0,
-        "noOppPct": 0
+        "noOppCount": 21,
+        "noOppPct": 100
       },
-      "byStage": [],
+      "byStage": [
+        {
+          "stageId": "C14:EXECUTING",
+          "name": "В работе",
+          "count": 21,
+          "sum": 0,
+          "semantics": "P"
+        }
+      ],
       "stageOrder": [],
-      "byManager": [],
+      "byManager": [
+        {
+          "name": "Ангелина Зименко",
+          "total": 21,
+          "won": 0,
+          "wonSum": 0,
+          "inWork": 21,
+          "inWorkSum": 0,
+          "lost": 0,
+          "avgDeal": null,
+          "avgCycleDays": null,
+          "conversionRate": null
+        }
+      ],
       "lostReasons": {},
       "kpiBlock": {
         "КП выставлено": {
@@ -4702,30 +4723,124 @@
         },
         "В работе": {
           "stageId": "C14:EXECUTING",
-          "count": 0,
+          "count": 21,
           "sum": 0
         }
       },
-      "bySource": {},
+      "bySource": {
+        "Ангелина Зименко": 20,
+        "Виктория Генадьева": 1
+      },
       "avito": {
         "itemsCount": 0,
         "views": 0,
         "contacts": 0,
         "favorites": 0,
         "calls": 0,
-        "balance": 9789,
+        "balance": 2423,
         "conversion": "—",
         "rentExpired": 7,
         "scope": "rent"
       },
       "metrika": {
-        "visits": 1,
-        "users": 1,
-        "bounceRate": 0,
-        "depth": 1,
+        "visits": 27,
+        "users": 16,
+        "bounceRate": 25.9,
+        "depth": 1.74,
         "bySource": {
-          "Search engine traffic": 1
+          "Search engine traffic": 12,
+          "Direct traffic": 9,
+          "Link traffic": 4,
+          "Social network traffic": 2
         },
+        "goalConversions": {}
+      }
+    },
+    {
+      "label": "Неделя 49",
+      "from": "2026-11-30",
+      "to": "2026-12-06",
+      "isoWeek": 49,
+      "isoYear": 2026,
+      "deals": {
+        "total": 1,
+        "won": 0,
+        "wonSum": 0,
+        "inWork": 1,
+        "inWorkSum": 0,
+        "lost": 0,
+        "lostSum": 0,
+        "winRate": null,
+        "noOppCount": 1,
+        "noOppPct": 100
+      },
+      "byStage": [
+        {
+          "stageId": "C14:EXECUTING",
+          "name": "В работе",
+          "count": 1,
+          "sum": 0,
+          "semantics": "P"
+        }
+      ],
+      "stageOrder": [],
+      "byManager": [
+        {
+          "name": "Ангелина Зименко",
+          "total": 1,
+          "won": 0,
+          "wonSum": 0,
+          "inWork": 1,
+          "inWorkSum": 0,
+          "lost": 0,
+          "avgDeal": null,
+          "avgCycleDays": null,
+          "conversionRate": null
+        }
+      ],
+      "lostReasons": {},
+      "kpiBlock": {
+        "КП выставлено": {
+          "stageId": "C14:FINAL_INVOICE",
+          "count": 0,
+          "sum": 0
+        },
+        "Текущая сделка": {
+          "stageId": "C14:PREPAYMENT_INVOIC",
+          "count": 0,
+          "sum": 0
+        },
+        "Поиск исполнителей": {
+          "stageId": "C14:PREPARATION",
+          "count": 0,
+          "sum": 0
+        },
+        "В работе": {
+          "stageId": "C14:EXECUTING",
+          "count": 1,
+          "sum": 0
+        }
+      },
+      "bySource": {
+        "Ангелина Зименко": 1
+      },
+      "avito": {
+        "itemsCount": 0,
+        "views": 0,
+        "contacts": 0,
+        "favorites": 0,
+        "calls": 0,
+        "balance": 2423,
+        "conversion": "—",
+        "rentExpired": 7,
+        "scope": "rent"
+      },
+      "metrika": {
+        "visits": 0,
+        "users": 0,
+        "bounceRate": 0,
+        "depth": 0,
+        "bySource": {},
         "goalConversions": {}
       }
     }
@@ -5845,13 +5960,13 @@
     {
       "label": "Ноябрь 2026",
       "from": "2026-11-02",
-      "to": "2026-11-29",
-      "weeksCount": 4,
+      "to": "2026-12-06",
+      "weeksCount": 5,
       "deals": {
-        "total": 53,
+        "total": 75,
         "won": 0,
         "wonSum": 0,
-        "inWork": 53,
+        "inWork": 75,
         "inWorkSum": 0,
         "lost": 0,
         "winRate": null
@@ -5860,7 +5975,7 @@
         {
           "stageId": "C14:EXECUTING",
           "name": "В работе",
-          "count": 26,
+          "count": 48,
           "sum": 0,
           "semantics": "P"
         },
@@ -5882,10 +5997,10 @@
       "byManager": [
         {
           "name": "Ангелина Зименко",
-          "total": 53,
+          "total": 75,
           "won": 0,
           "wonSum": 0,
-          "inWork": 53,
+          "inWork": 75,
           "inWorkSum": 0,
           "lost": 0
         }
@@ -5909,14 +6024,14 @@
         },
         "В работе": {
           "stageId": 0,
-          "count": 26,
+          "count": 48,
           "sum": 0
         }
       },
       "bySource": {
-        "Ангелина Зименко": 51,
+        "Ангелина Зименко": 72,
         "Яндекс": 1,
-        "Виктория Генадьева": 1
+        "Виктория Генадьева": 2
       },
       "year": 2026,
       "month": 11,
@@ -5924,6 +6039,100 @@
     }
   ],
   "latest": {
+    "label": "Неделя 48",
+    "from": "2026-11-23",
+    "to": "2026-11-29",
+    "isoWeek": 48,
+    "isoYear": 2026,
+    "deals": {
+      "total": 21,
+      "won": 0,
+      "wonSum": 0,
+      "inWork": 21,
+      "inWorkSum": 0,
+      "lost": 0,
+      "lostSum": 0,
+      "winRate": null,
+      "noOppCount": 21,
+      "noOppPct": 100
+    },
+    "byStage": [
+      {
+        "stageId": "C14:EXECUTING",
+        "name": "В работе",
+        "count": 21,
+        "sum": 0,
+        "semantics": "P"
+      }
+    ],
+    "stageOrder": [],
+    "byManager": [
+      {
+        "name": "Ангелина Зименко",
+        "total": 21,
+        "won": 0,
+        "wonSum": 0,
+        "inWork": 21,
+        "inWorkSum": 0,
+        "lost": 0,
+        "avgDeal": null,
+        "avgCycleDays": null,
+        "conversionRate": null
+      }
+    ],
+    "lostReasons": {},
+    "kpiBlock": {
+      "КП выставлено": {
+        "stageId": "C14:FINAL_INVOICE",
+        "count": 0,
+        "sum": 0
+      },
+      "Текущая сделка": {
+        "stageId": "C14:PREPAYMENT_INVOIC",
+        "count": 0,
+        "sum": 0
+      },
+      "Поиск исполнителей": {
+        "stageId": "C14:PREPARATION",
+        "count": 0,
+        "sum": 0
+      },
+      "В работе": {
+        "stageId": "C14:EXECUTING",
+        "count": 21,
+        "sum": 0
+      }
+    },
+    "bySource": {
+      "Ангелина Зименко": 20,
+      "Виктория Генадьева": 1
+    },
+    "avito": {
+      "itemsCount": 0,
+      "views": 0,
+      "contacts": 0,
+      "favorites": 0,
+      "calls": 0,
+      "balance": 2423,
+      "conversion": "—",
+      "rentExpired": 7,
+      "scope": "rent"
+    },
+    "metrika": {
+      "visits": 27,
+      "users": 16,
+      "bounceRate": 25.9,
+      "depth": 1.74,
+      "bySource": {
+        "Search engine traffic": 12,
+        "Direct traffic": 9,
+        "Link traffic": 4,
+        "Social network traffic": 2
+      },
+      "goalConversions": {}
+    }
+  },
+  "prev": {
     "label": "Неделя 47",
     "from": "2026-11-16",
     "to": "2026-11-22",
@@ -5997,7 +6206,7 @@
       "contacts": 0,
       "favorites": 0,
       "calls": 0,
-      "balance": 9789,
+      "balance": 2423,
       "conversion": "—",
       "rentExpired": 7,
       "scope": "rent"
@@ -6016,115 +6225,16 @@
       "goalConversions": {}
     }
   },
-  "prev": {
-    "label": "Неделя 46",
-    "from": "2026-11-09",
-    "to": "2026-11-15",
-    "isoWeek": 46,
-    "isoYear": 2026,
-    "deals": {
-      "total": 15,
-      "won": 0,
-      "wonSum": 0,
-      "inWork": 15,
-      "inWorkSum": 0,
-      "lost": 0,
-      "lostSum": 0,
-      "winRate": null,
-      "noOppCount": 15,
-      "noOppPct": 100
-    },
-    "byStage": [
-      {
-        "stageId": "C14:EXECUTING",
-        "name": "В работе",
-        "count": 9,
-        "sum": 0,
-        "semantics": "P"
-      },
-      {
-        "stageId": "C14:UC_6Y05CH",
-        "name": "Реклама\\ Внутренняя Коммуникация",
-        "count": 6,
-        "sum": 0,
-        "semantics": "P"
-      }
-    ],
-    "stageOrder": [],
-    "byManager": [
-      {
-        "name": "Ангелина Зименко",
-        "total": 15,
-        "won": 0,
-        "wonSum": 0,
-        "inWork": 15,
-        "inWorkSum": 0,
-        "lost": 0,
-        "avgDeal": null,
-        "avgCycleDays": null,
-        "conversionRate": null
-      }
-    ],
-    "lostReasons": {},
-    "kpiBlock": {
-      "КП выставлено": {
-        "stageId": "C14:FINAL_INVOICE",
-        "count": 0,
-        "sum": 0
-      },
-      "Текущая сделка": {
-        "stageId": "C14:PREPAYMENT_INVOIC",
-        "count": 0,
-        "sum": 0
-      },
-      "Поиск исполнителей": {
-        "stageId": "C14:PREPARATION",
-        "count": 0,
-        "sum": 0
-      },
-      "В работе": {
-        "stageId": "C14:EXECUTING",
-        "count": 9,
-        "sum": 0
-      }
-    },
-    "bySource": {
-      "Ангелина Зименко": 15
-    },
-    "avito": {
-      "itemsCount": 0,
-      "views": 0,
-      "contacts": 0,
-      "favorites": 0,
-      "calls": 0,
-      "balance": 9789,
-      "conversion": "—",
-      "rentExpired": 7,
-      "scope": "rent"
-    },
-    "metrika": {
-      "visits": 23,
-      "users": 13,
-      "bounceRate": 30.4,
-      "depth": 1.26,
-      "bySource": {
-        "Direct traffic": 14,
-        "Search engine traffic": 7,
-        "Link traffic": 2
-      },
-      "goalConversions": {}
-    }
-  },
   "latestMonth": {
     "label": "Ноябрь 2026",
     "from": "2026-11-02",
-    "to": "2026-11-29",
-    "weeksCount": 4,
+    "to": "2026-12-06",
+    "weeksCount": 5,
     "deals": {
-      "total": 53,
+      "total": 75,
       "won": 0,
       "wonSum": 0,
-      "inWork": 53,
+      "inWork": 75,
       "inWorkSum": 0,
       "lost": 0,
       "winRate": null
@@ -6133,7 +6243,7 @@
       {
         "stageId": "C14:EXECUTING",
         "name": "В работе",
-        "count": 26,
+        "count": 48,
         "sum": 0,
         "semantics": "P"
       },
@@ -6155,10 +6265,10 @@
     "byManager": [
       {
         "name": "Ангелина Зименко",
-        "total": 53,
+        "total": 75,
         "won": 0,
         "wonSum": 0,
-        "inWork": 53,
+        "inWork": 75,
         "inWorkSum": 0,
         "lost": 0
       }
@@ -6182,14 +6292,14 @@
       },
       "В работе": {
         "stageId": 0,
-        "count": 26,
+        "count": 48,
         "sum": 0
       }
     },
     "bySource": {
-      "Ангелина Зименко": 51,
+      "Ангелина Зименко": 72,
       "Яндекс": 1,
-      "Виктория Генадьева": 1
+      "Виктория Генадьева": 2
     },
     "year": 2026,
     "month": 11,
@@ -6522,6 +6632,12 @@
         "label": "Неделя 48",
         "from": "2026-11-23",
         "to": "2026-11-29"
+      },
+      {
+        "id": "2026-W49",
+        "label": "Неделя 49",
+        "from": "2026-11-30",
+        "to": "2026-12-06"
       }
     ],
     "months": [
@@ -6577,7 +6693,7 @@
         "id": "2026-11",
         "label": "Ноябрь 2026",
         "from": "2026-11-02",
-        "to": "2026-11-29"
+        "to": "2026-12-06"
       }
     ],
     "ranges": [
