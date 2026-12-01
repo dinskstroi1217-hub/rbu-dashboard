@@ -398,7 +398,14 @@
     const pd = paidOf(b);
     const pk = prevKey(month), pm = pk ? DATA.months[pk] : null, pb = pm ? pm[line] : null, pmk = pb ? pb.marketing : null, ppd = pb ? paidOf(pb) : null;
     const lbl = pk ? 'к ' + MNG[+pk.split('-')[1] - 1] : '';
-    const MONEY = new Set(['buyers', 'buyersNew', 'revenue', 'conversionTarget', 'costBuyer', 'costBuyerNew', 'costNewBuyer', 'drr', 'romi']);
+    const MONEY = new Set(['buyers', 'buyersNew', 'revenue', 'conversionTarget', 'costBuyer', 'costBuyerNew', 'costNewBuyer', 'drr', 'romi',
+      'revenueNew', 'revenueExisting', 'drrNew', 'romiNew']);
+    // 01.12.2026 (Денис «меня смущает выручка»): окупаемость рекламы — от выручки НОВЫХ клиентов (новые + «был в базе»);
+    // постоянные клиенты, позвонившие через рекламный канал, — отдельно: они купили бы и без рекламы.
+    const withNew = x => { if (!x) return x; const rn = x.revenueNewClients ?? x.revenue; x.revenueNew = rn;
+      x.revenueExisting = x.revenueExisting ?? Math.max(0, (x.revenue || 0) - rn);
+      x.drrNew = x.spend && rn ? Math.round(1000 * x.spend / rn) / 10 : null; x.romiNew = x.spend ? Math.round(1000 * (rn - x.spend) / x.spend) / 10 : null; return x; };
+    withNew(mk); withNew(pmk); (b.channels || []).forEach(withNew); (pb?.channels || []).forEach(withNew); withNew(b.nonMarketing); withNew(b.total);
     const D = (f, o = {}) => (early || !pmk) ? '' : (fresh && MONEY.has(f)) ? `<div class="dlt flat">дозревает · ${lbl}</div>` : delta(mk[f], pmk[f], { ...o, label: lbl });
     const Dp = (f, o = {}) => (early || !ppd) ? '' : (fresh && MONEY.has(f)) ? `<div class="dlt flat">дозревает · ${lbl}</div>` : delta(pd[f], ppd[f], { ...o, label: lbl });
     $('kpis').innerHTML = [
@@ -407,11 +414,12 @@
       kpi('Целевых', num(mk.target), `мусор (спам, дубли) ${num(mk.junk)}`, '', D('target')),
       kpi('Купили', num(mk.buyers), `первая покупка ${num(mk.buyersNew)} (новые + был в базе)`, '', D('buyers')),
       kpi('Конверсия', pc(mk.conversionTarget), 'целевое обращение → покупка', '', D('conversionTarget', { pp: true })),
-      kpi('Выручка с рекламы', rub(mk.revenue), `по обращениям месяца · по воронке ${rub(mk.revenueStrong)}`, '', D('revenue')),
+      kpi('Выручка с рекламы', rub(mk.revenueNew), `новые клиенты (и «был в базе»)` + (mk.revenueNewStrong != null ? ` · из лида ${rub(mk.revenueNewStrong)} · по клиенту ${rub(mk.revenueNew - mk.revenueNewStrong)}` : ''), '', D('revenueNew')),
+      kpi('Постоянные клиенты', rub(mk.revenueExisting), 'позвонили через рекламный канал — купили бы и так; в окупаемость не входит', '', D('revenueExisting')),
       kpi('Цена обращения', rub(pd.cpl), `платные каналы · целевого ${rub(pd.costTarget)}`, '', Dp('cpl', { lower: true })),
       early ? kpi('Цена покупателя', '—', whyNo) : kpi('Цена покупателя', rub(pd.costBuyer), `платные каналы · первой покупки ${rub(pd.costBuyerNew)}`, '', Dp('costBuyer', { lower: true })),
-      early ? kpi('ДРР', '—', whyNo) : kpi('ДРР', pc(mk.drr), 'расход / выручка', '', D('drr', { lower: true, pp: true })),
-      early ? kpi('ROMI', '—', whyNo) : kpi('ROMI', pc(mk.romi), '(выручка − расход) / расход · от выручки, не от прибыли', romiCls(mk.romi), D('romi', { pp: true })),
+      early ? kpi('ДРР', '—', whyNo) : kpi('ДРР', pc(mk.drrNew), 'расход / выручка новых клиентов', '', D('drrNew', { lower: true, pp: true })),
+      early ? kpi('ROMI', '—', whyNo) : kpi('ROMI', pc(mk.romiNew), '(выручка новых − расход) / расход · от выручки, не от прибыли', romiCls(mk.romiNew), D('romiNew', { pp: true })),
     ].join('');
     // каналы
     const rows = b.channels;
@@ -426,10 +434,10 @@
     const tr = (r, cls) => `<tr class="${cls || ''}"><td class="name">${esc(r.channel)}${r.spendMissing ? ' <span class="dk-badge dk-badge--warn">расход неполный</span>' : ''}</td>` +
       `<td class="dk-num">${num(r.requests)}${cd(r, 'requests')}</td><td class="dk-num muted0">${num(r.junk)}</td><td class="dk-num">${num(r.target)}</td>` +
       `<td class="dk-num">${num(r.buyers)}${cd(r, 'buyers')}</td><td class="dk-num${low(r) ? ' muted0' : ''}" title="${low(r) ? 'мало данных: меньше 10 целевых или 3 покупок' : ''}">${pc(r.conversionTarget)}${low(r) ? '*' : ''}</td>` +
-      `<td class="dk-num" title="по воронке ${rub(r.revenueStrong)} · от новых клиентов ${rub(r.revenueNewClients)}">${rub(r.revenue)}${cd(r, 'revenue')}</td>` +
+      `<td class="dk-num" title="новые клиенты · из лида ${rub(r.revenueNewStrong ?? r.revenueStrong)} · постоянные (не в окупаемости) ${rub(r.revenueExisting)}">${rub(r.revenueNew)}${r.revenueExisting ? `<div class="dlt flat">+ постоянные ${rub(r.revenueExisting)}</div>` : ''}${cd(r, 'revenueNew')}</td>` +
       `<td class="dk-num">${rub(r.spend)}</td><td class="dk-num">${rub(r.cpl)}${r.spend == null ? '' : cd(r, 'cpl', { lower: true })}</td>` +
-      `<td class="dk-num">${r.spend == null ? '—' : cut(r, rub(r.costBuyer))}</td><td class="dk-num">${r.spend == null ? '—' : cut(r, pc(r.drr))}</td>` +
-      `<td class="dk-num ${early || !r.buyers ? '' : romiCls(r.romi)}">${r.spend == null ? '—' : cut(r, pc(r.romi))}</td></tr>`;
+      `<td class="dk-num">${r.spend == null ? '—' : cut(r, rub(r.costBuyer))}</td><td class="dk-num">${r.spend == null ? '—' : cut(r, pc(r.drrNew))}</td>` +
+      `<td class="dk-num ${early || !r.buyers ? '' : romiCls(r.romiNew)}">${r.spend == null ? '—' : cut(r, pc(r.romiNew))}</td></tr>`;
     rows.forEach(r => { r._prev = prevCh(r.channel); });
     const mkRows = rows.filter(r => r.kind === 'marketing'), slRows = rows.filter(r => r.kind !== 'marketing');
     $('chan').innerHTML = head +
@@ -438,7 +446,7 @@
       '<tr class="sep"><td colspan="12"><span class="dk-kicker">Продажи и прочие источники (без рекламного расхода)</span></td></tr>' + slRows.map(r => tr(r)).join('') +
       tr({ ...b.nonMarketing, channel: 'Итого продажи', kind: 'sales' }, 'sum') + tr({ ...b.total, channel: 'Всего', kind: 'sales' }, 'sum');
     renderWeeks(m);
-    $('chanNote').textContent = '«*» — мало данных (меньше 10 целевых или 3 покупок): конверсия и окупаемость канала — шум. ' + (fresh && !early ? 'Месяц закрыт меньше 30 дн назад — покупки и выручка ещё дозревают, окупаемость не считаем. ' : '') + (pk && !early ? 'Стрелки — изменение ' + lbl + ' (зелёный — лучше). ' : '') + 'Наведите на выручку — видно, сколько «по воронке» и от новых клиентов. Конверсия — от целевых обращений. «По воронке» — сделки, созданные прямо из лида обращения; остальное — сделки того же клиента в окне ' +
+    $('chanNote').textContent = '«*» — мало данных (меньше 10 целевых или 3 покупок): конверсия и окупаемость канала — шум. ' + (fresh && !early ? 'Месяц закрыт меньше 30 дн назад — покупки и выручка ещё дозревают, окупаемость не считаем. ' : '') + (pk && !early ? 'Стрелки — изменение ' + lbl + ' (зелёный — лучше). ' : '') + 'Выручка — от новых клиентов (и «был в базе»); «+ постоянные» — действующие клиенты, позвонившие через рекламу, в ДРР и ROMI не входят. Наведите — видно, сколько подтверждено лидом. Конверсия — от целевых обращений. «По воронке» — сделки, созданные прямо из лида обращения; остальное — сделки того же клиента в окне ' +
       m.params.windowDays + ' дн (действующему клиенту — ' + (m.params.windowExistingDays ?? '—') + ' дн). «Сайт и Директ» — звонки на номера сайта и заявки с форм: Директ и SEO внутри не разделить (номер на сайте один, метки у форм почти не передаются).';
     // выручка по дате закрытия
     const p = m.period;
