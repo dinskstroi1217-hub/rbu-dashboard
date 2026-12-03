@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-03T06:30:22.554Z",
+  "updated": "2026-12-03T08:30:21.827Z",
   "source_freshness": {
     "sheets": {
-      "batch_id": "d236eb96f4f042c5be7bbe068b5d8a18",
-      "published_at": "2026-12-03T05:45:47.651923+00:00",
-      "last_refresh_status": "failed",
+      "batch_id": "023b7defcbf3444b9a17098fc3524607",
+      "published_at": "2026-12-03T08:15:46.714557+00:00",
+      "last_refresh_status": "ok",
       "dispatcher_diagnostics": [
         {
           "base": "НТ",
@@ -30,115 +30,115 @@
       "sources": [
         {
           "source": "dispatcher_din",
-          "fetched_at": "2026-12-03T05:45:14.703Z",
+          "fetched_at": "2026-12-03T08:15:13.597Z",
           "event_through": "2026-12-01",
           "rows": 36522
         },
         {
           "source": "dispatcher_din_fmt",
-          "fetched_at": "2026-12-03T05:45:26.048Z",
+          "fetched_at": "2026-12-03T08:15:24.168Z",
           "event_through": "2026-12-01",
           "rows": 36522
         },
         {
           "source": "dispatcher_kr",
-          "fetched_at": "2026-12-03T05:45:12.070Z",
+          "fetched_at": "2026-12-03T08:15:10.765Z",
           "event_through": "2026-12-02",
           "rows": 17011
         },
         {
           "source": "dispatcher_kr_fmt",
-          "fetched_at": "2026-12-03T05:45:23.528Z",
+          "fetched_at": "2026-12-03T08:15:21.390Z",
           "event_through": "2026-12-02",
           "rows": 17011
         },
         {
           "source": "dispatcher_nt",
-          "fetched_at": "2026-12-03T05:45:08.711Z",
-          "event_through": "2026-12-02",
+          "fetched_at": "2026-12-03T08:15:07.192Z",
+          "event_through": "2026-12-03",
           "rows": 25128
         },
         {
           "source": "dispatcher_nt_fmt",
-          "fetched_at": "2026-12-03T05:45:21.793Z",
-          "event_through": "2026-12-02",
+          "fetched_at": "2026-12-03T08:15:19.879Z",
+          "event_through": "2026-12-03",
           "rows": 25128
         },
         {
           "source": "dispatcher_tim",
-          "fetched_at": "2026-12-03T05:45:18.710Z",
+          "fetched_at": "2026-12-03T08:15:17.130Z",
           "event_through": "2026-11-30",
           "rows": 20341
         },
         {
           "source": "dispatcher_tim_fmt",
-          "fetched_at": "2026-12-03T05:45:28.138Z",
+          "fetched_at": "2026-12-03T08:15:25.525Z",
           "event_through": "2026-11-30",
           "rows": 20341
         },
         {
           "source": "enert_materials_fmt",
-          "fetched_at": "2026-12-03T05:45:45.083Z",
+          "fetched_at": "2026-12-03T08:15:44.217Z",
           "event_through": "2026-12-01",
           "rows": 37993
         },
         {
           "source": "jbi_sales_din",
-          "fetched_at": "2026-12-03T05:45:29.844Z",
-          "event_through": "2026-12-02",
+          "fetched_at": "2026-12-03T08:15:28.853Z",
+          "event_through": "2026-12-03",
           "rows": 21140
         },
         {
           "source": "jbi_sales_kr",
-          "fetched_at": "2026-12-03T05:45:32.832Z",
+          "fetched_at": "2026-12-03T08:15:33.203Z",
           "event_through": "2026-12-01",
           "rows": 13126
         },
         {
           "source": "jbi_sales_tim",
-          "fetched_at": "2026-12-03T05:45:31.183Z",
-          "event_through": "2026-12-02",
+          "fetched_at": "2026-12-03T08:15:31.667Z",
+          "event_through": "2026-12-03",
           "rows": 7132
         },
         {
           "source": "kip_din",
-          "fetched_at": "2026-12-03T05:45:34.038Z",
+          "fetched_at": "2026-12-03T08:15:34.630Z",
           "event_through": null,
           "rows": 653
         },
         {
           "source": "kip_kr",
-          "fetched_at": "2026-12-03T05:45:36.337Z",
+          "fetched_at": "2026-12-03T08:15:36.812Z",
           "event_through": null,
           "rows": 475
         },
         {
           "source": "kip_nt",
-          "fetched_at": "2026-12-03T05:45:35.270Z",
+          "fetched_at": "2026-12-03T08:15:35.675Z",
           "event_through": null,
           "rows": 577
         },
         {
           "source": "kip_spectech",
-          "fetched_at": "2026-12-03T05:45:41.104Z",
+          "fetched_at": "2026-12-03T08:15:41.342Z",
           "event_through": null,
           "rows": 760
         },
         {
           "source": "kip_tim",
-          "fetched_at": "2026-12-03T05:45:37.825Z",
+          "fetched_at": "2026-12-03T08:15:38.137Z",
           "event_through": null,
           "rows": 566
         },
         {
           "source": "kip_tyagachi",
-          "fetched_at": "2026-12-03T05:45:40.138Z",
+          "fetched_at": "2026-12-03T08:15:39.723Z",
           "event_through": null,
           "rows": 689
         },
         {
           "source": "recipes",
-          "fetched_at": "2026-12-03T05:45:19.861Z",
+          "fetched_at": "2026-12-03T08:15:18.323Z",
           "event_through": "2024-03-01",
           "rows": 57
         }
