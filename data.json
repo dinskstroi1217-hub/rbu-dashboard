@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-04T10:30:20.859Z",
+  "updated": "2026-12-04T12:30:21.699Z",
   "source_freshness": {
     "sheets": {
-      "batch_id": "9142a82fe7d9434593d15b6798227f46",
-      "published_at": "2026-12-04T10:15:49.983453+00:00",
+      "batch_id": "c224c0de171e4a63bba577adc047397b",
+      "published_at": "2026-12-04T12:15:57.912843+00:00",
       "last_refresh_status": "ok",
       "dispatcher_diagnostics": [
         {
@@ -23,128 +23,128 @@
         },
         {
           "base": "ТИМ",
-          "accepted_rows": 4031,
+          "accepted_rows": 4038,
           "unknown_grade_rows": 2
         }
       ],
       "sources": [
         {
           "source": "dispatcher_din",
-          "fetched_at": "2026-12-04T10:15:14.624Z",
+          "fetched_at": "2026-12-04T12:15:23.090Z",
           "event_through": "2026-12-01",
           "rows": 36522
         },
         {
           "source": "dispatcher_din_fmt",
-          "fetched_at": "2026-12-04T10:15:25.926Z",
+          "fetched_at": "2026-12-04T12:15:31.574Z",
           "event_through": "2026-12-01",
           "rows": 36522
         },
         {
           "source": "dispatcher_kr",
-          "fetched_at": "2026-12-04T10:15:11.780Z",
+          "fetched_at": "2026-12-04T12:15:19.751Z",
           "event_through": "2026-12-02",
           "rows": 17011
         },
         {
           "source": "dispatcher_kr_fmt",
-          "fetched_at": "2026-12-04T10:15:23.739Z",
+          "fetched_at": "2026-12-04T12:15:28.814Z",
           "event_through": "2026-12-02",
           "rows": 17011
         },
         {
           "source": "dispatcher_nt",
-          "fetched_at": "2026-12-04T10:15:08.511Z",
+          "fetched_at": "2026-12-04T12:15:16.240Z",
           "event_through": "2026-12-03",
           "rows": 25128
         },
         {
           "source": "dispatcher_nt_fmt",
-          "fetched_at": "2026-12-04T10:15:22.373Z",
+          "fetched_at": "2026-12-04T12:15:27.434Z",
           "event_through": "2026-12-03",
           "rows": 25128
         },
         {
           "source": "dispatcher_stm",
-          "fetched_at": "2026-12-04T10:15:30.133Z",
+          "fetched_at": "2026-12-04T12:15:36.207Z",
           "event_through": "2026-09-03",
           "rows": 17186
         },
         {
           "source": "dispatcher_tim",
-          "fetched_at": "2026-12-04T10:15:18.952Z",
-          "event_through": "2026-12-03",
+          "fetched_at": "2026-12-04T12:15:24.768Z",
+          "event_through": "2026-12-04",
           "rows": 20341
         },
         {
           "source": "dispatcher_tim_fmt",
-          "fetched_at": "2026-12-04T10:15:27.824Z",
-          "event_through": "2026-12-03",
+          "fetched_at": "2026-12-04T12:15:33.761Z",
+          "event_through": "2026-12-04",
           "rows": 20341
         },
         {
           "source": "enert_materials_fmt",
-          "fetched_at": "2026-12-04T10:15:47.315Z",
+          "fetched_at": "2026-12-04T12:15:55.219Z",
           "event_through": "2026-12-01",
           "rows": 37993
         },
         {
           "source": "jbi_sales_din",
-          "fetched_at": "2026-12-04T10:15:31.832Z",
+          "fetched_at": "2026-12-04T12:15:42.470Z",
           "event_through": "2026-12-04",
           "rows": 21140
         },
         {
           "source": "jbi_sales_kr",
-          "fetched_at": "2026-12-04T10:15:35.802Z",
+          "fetched_at": "2026-12-04T12:15:45.239Z",
           "event_through": "2026-12-01",
           "rows": 13126
         },
         {
           "source": "jbi_sales_tim",
-          "fetched_at": "2026-12-04T10:15:34.100Z",
-          "event_through": "2026-12-03",
+          "fetched_at": "2026-12-04T12:15:43.701Z",
+          "event_through": "2026-12-04",
           "rows": 7132
         },
         {
           "source": "kip_din",
-          "fetched_at": "2026-12-04T10:15:37.127Z",
+          "fetched_at": "2026-12-04T12:15:46.512Z",
           "event_through": null,
           "rows": 653
         },
         {
           "source": "kip_kr",
-          "fetched_at": "2026-12-04T10:15:40.047Z",
+          "fetched_at": "2026-12-04T12:15:48.915Z",
           "event_through": null,
           "rows": 475
         },
         {
           "source": "kip_nt",
-          "fetched_at": "2026-12-04T10:15:39.030Z",
+          "fetched_at": "2026-12-04T12:15:47.645Z",
           "event_through": null,
           "rows": 577
         },
         {
           "source": "kip_spectech",
-          "fetched_at": "2026-12-04T10:15:43.760Z",
+          "fetched_at": "2026-12-04T12:15:52.857Z",
           "event_through": null,
           "rows": 760
         },
         {
           "source": "kip_tim",
-          "fetched_at": "2026-12-04T10:15:41.120Z",
+          "fetched_at": "2026-12-04T12:15:50.103Z",
           "event_through": null,
           "rows": 566
         },
         {
           "source": "kip_tyagachi",
-          "fetched_at": "2026-12-04T10:15:42.450Z",
+          "fetched_at": "2026-12-04T12:15:51.327Z",
           "event_through": null,
           "rows": 689
         },
         {
           "source": "recipes",
-          "fetched_at": "2026-12-04T10:15:20.039Z",
+          "fetched_at": "2026-12-04T12:15:25.508Z",
           "event_through": "2024-03-01",
           "rows": 57
         }
@@ -871376,6 +871376,53 @@
           "М250КОЛЬЦА": {
             "totalVolume": 0,
             "dispatcherVolume": 10,
+            "factCement": 0,
+            "factSand": 0,
+            "factGravel": 0,
+            "factChem": 0,
+            "normCement": 0,
+            "normSand": 0,
+            "normGravel": 0,
+            "normChem": 0,
+            "batches": []
+          }
+        }
+      }
+    },
+    "2026-12-04": {
+      "ТИМ": {
+        "totalVolume": 0,
+        "dispatcherVolume": 59.4,
+        "recipes": {
+          "М250КРЫШКИ": {
+            "totalVolume": 0,
+            "dispatcherVolume": 2.9,
+            "factCement": 0,
+            "factSand": 0,
+            "factGravel": 0,
+            "factChem": 0,
+            "normCement": 0,
+            "normSand": 0,
+            "normGravel": 0,
+            "normChem": 0,
+            "batches": []
+          },
+          "200Б": {
+            "totalVolume": 0,
+            "dispatcherVolume": 36.5,
+            "factCement": 0,
+            "factSand": 0,
+            "factGravel": 0,
+            "factChem": 0,
+            "normCement": 0,
+            "normSand": 0,
+            "normGravel": 0,
+            "normChem": 0,
+            "batches": []
+          },
+          "100Б": {
+            "totalVolume": 0,
+            "dispatcherVolume": 20,
             "factCement": 0,
             "factSand": 0,
             "factGravel": 0,
