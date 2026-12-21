@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T05:25:58.915Z",
+  "generatedAt": "2026-12-21T05:26:05.436Z",
   "schemaVersion": 1,
   "funnel": "spec",
   "funnelLabel": "Спецтехника",
@@ -4947,22 +4947,22 @@
       "isoWeek": 51,
       "isoYear": 2026,
       "deals": {
-        "total": 1,
+        "total": 40,
         "won": 0,
         "wonSum": 0,
-        "inWork": 1,
+        "inWork": 38,
         "inWorkSum": 0,
         "lost": 0,
         "lostSum": 0,
         "winRate": null,
-        "noOppCount": 1,
+        "noOppCount": 38,
         "noOppPct": 100
       },
       "byStage": [
         {
           "stageId": "C14:EXECUTING",
           "name": "В работе",
-          "count": 1,
+          "count": 38,
           "sum": 0,
           "semantics": "P"
         }
@@ -4971,10 +4971,10 @@
       "byManager": [
         {
           "name": "Ангелина Зименко",
-          "total": 1,
+          "total": 38,
           "won": 0,
           "wonSum": 0,
-          "inWork": 1,
+          "inWork": 38,
           "inWorkSum": 0,
           "lost": 0,
           "avgDeal": null,
@@ -5001,12 +5001,13 @@
         },
         "В работе": {
           "stageId": "C14:EXECUTING",
-          "count": 1,
+          "count": 38,
           "sum": 0
         }
       },
       "bySource": {
-        "Ангелина Зименко": 1
+        "Ангелина Зименко": 36,
+        "Яндекс": 2
       },
       "avito": {
         "itemsCount": 0,
@@ -5020,11 +5021,82 @@
         "scope": "rent"
       },
       "metrika": {
-        "visits": 0,
-        "users": 0,
+        "visits": 12,
+        "users": 9,
+        "bounceRate": 25,
+        "depth": 1.08,
+        "bySource": {
+          "Direct traffic": 6,
+          "Search engine traffic": 5,
+          "Link traffic": 1
+        },
+        "goalConversions": {}
+      }
+    },
+    {
+      "label": "Неделя 52",
+      "from": "2026-12-21",
+      "to": "2026-12-27",
+      "isoWeek": 52,
+      "isoYear": 2026,
+      "deals": {
+        "total": 0,
+        "won": 0,
+        "wonSum": 0,
+        "inWork": 0,
+        "inWorkSum": 0,
+        "lost": 0,
+        "lostSum": 0,
+        "winRate": null,
+        "noOppCount": 0,
+        "noOppPct": 0
+      },
+      "byStage": [],
+      "stageOrder": [],
+      "byManager": [],
+      "lostReasons": {},
+      "kpiBlock": {
+        "КП выставлено": {
+          "stageId": "C14:FINAL_INVOICE",
+          "count": 0,
+          "sum": 0
+        },
+        "Текущая сделка": {
+          "stageId": "C14:PREPAYMENT_INVOIC",
+          "count": 0,
+          "sum": 0
+        },
+        "Поиск исполнителей": {
+          "stageId": "C14:PREPARATION",
+          "count": 0,
+          "sum": 0
+        },
+        "В работе": {
+          "stageId": "C14:EXECUTING",
+          "count": 0,
+          "sum": 0
+        }
+      },
+      "bySource": {},
+      "avito": {
+        "itemsCount": 0,
+        "views": 0,
+        "contacts": 0,
+        "favorites": 0,
+        "calls": 0,
+        "balance": 587,
+        "conversion": "—",
+        "rentExpired": 7,
+        "scope": "rent"
+      },
+      "metrika": {
+        "visits": 1,
+        "users": 1,
         "bounceRate": 0,
-        "depth": 0,
-        "bySource": {},
+        "depth": 1,
+        "bySource": {
+          "Search engine traffic": 1
+        },
         "goalConversions": {}
       }
     }
@@ -6224,13 +6296,13 @@
     {
       "label": "Декабрь 2026",
       "from": "2026-12-07",
-      "to": "2026-12-20",
-      "weeksCount": 2,
+      "to": "2026-12-27",
+      "weeksCount": 3,
       "deals": {
-        "total": 33,
+        "total": 72,
         "won": 0,
         "wonSum": 0,
-        "inWork": 33,
+        "inWork": 70,
         "inWorkSum": 0,
         "lost": 0,
         "winRate": null
@@ -6239,7 +6311,7 @@
         {
           "stageId": "C14:EXECUTING",
           "name": "В работе",
-          "count": 33,
+          "count": 70,
           "sum": 0,
           "semantics": "P"
         }
@@ -6247,10 +6319,10 @@
       "byManager": [
         {
           "name": "Ангелина Зименко",
-          "total": 33,
+          "total": 70,
           "won": 0,
           "wonSum": 0,
-          "inWork": 33,
+          "inWork": 70,
           "inWorkSum": 0,
           "lost": 0
         }
@@ -6274,13 +6346,13 @@
         },
         "В работе": {
           "stageId": 0,
-          "count": 33,
+          "count": 70,
           "sum": 0
         }
       },
       "bySource": {
-        "Ангелина Зименко": 32,
-        "Яндекс": 1
+        "Ангелина Зименко": 67,
+        "Яндекс": 3
       },
       "year": 2026,
       "month": 12,
@@ -6288,6 +6360,99 @@
     }
   ],
   "latest": {
+    "label": "Неделя 51",
+    "from": "2026-12-14",
+    "to": "2026-12-20",
+    "isoWeek": 51,
+    "isoYear": 2026,
+    "deals": {
+      "total": 40,
+      "won": 0,
+      "wonSum": 0,
+      "inWork": 38,
+      "inWorkSum": 0,
+      "lost": 0,
+      "lostSum": 0,
+      "winRate": null,
+      "noOppCount": 38,
+      "noOppPct": 100
+    },
+    "byStage": [
+      {
+        "stageId": "C14:EXECUTING",
+        "name": "В работе",
+        "count": 38,
+        "sum": 0,
+        "semantics": "P"
+      }
+    ],
+    "stageOrder": [],
+    "byManager": [
+      {
+        "name": "Ангелина Зименко",
+        "total": 38,
+        "won": 0,
+        "wonSum": 0,
+        "inWork": 38,
+        "inWorkSum": 0,
+        "lost": 0,
+        "avgDeal": null,
+        "avgCycleDays": null,
+        "conversionRate": null
+      }
+    ],
+    "lostReasons": {},
+    "kpiBlock": {
+      "КП выставлено": {
+        "stageId": "C14:FINAL_INVOICE",
+        "count": 0,
+        "sum": 0
+      },
+      "Текущая сделка": {
+        "stageId": "C14:PREPAYMENT_INVOIC",
+        "count": 0,
+        "sum": 0
+      },
+      "Поиск исполнителей": {
+        "stageId": "C14:PREPARATION",
+        "count": 0,
+        "sum": 0
+      },
+      "В работе": {
+        "stageId": "C14:EXECUTING",
+        "count": 38,
+        "sum": 0
+      }
+    },
+    "bySource": {
+      "Ангелина Зименко": 36,
+      "Яндекс": 2
+    },
+    "avito": {
+      "itemsCount": 0,
+      "views": 0,
+      "contacts": 0,
+      "favorites": 0,
+      "calls": 0,
+      "balance": 587,
+      "conversion": "—",
+      "rentExpired": 7,
+      "scope": "rent"
+    },
+    "metrika": {
+      "visits": 12,
+      "users": 9,
+      "bounceRate": 25,
+      "depth": 1.08,
+      "bySource": {
+        "Direct traffic": 6,
+        "Search engine traffic": 5,
+        "Link traffic": 1
+      },
+      "goalConversions": {}
+    }
+  },
+  "prev": {
     "label": "Неделя 50",
     "from": "2026-12-07",
     "to": "2026-12-13",
@@ -6380,107 +6545,16 @@
       "goalConversions": {}
     }
   },
-  "prev": {
-    "label": "Неделя 49",
-    "from": "2026-11-30",
-    "to": "2026-12-06",
-    "isoWeek": 49,
-    "isoYear": 2026,
-    "deals": {
-      "total": 21,
-      "won": 0,
-      "wonSum": 0,
-      "inWork": 21,
-      "inWorkSum": 0,
-      "lost": 0,
-      "lostSum": 0,
-      "winRate": null,
-      "noOppCount": 21,
-      "noOppPct": 100
-    },
-    "byStage": [
-      {
-        "stageId": "C14:EXECUTING",
-        "name": "В работе",
-        "count": 21,
-        "sum": 0,
-        "semantics": "P"
-      }
-    ],
-    "stageOrder": [],
-    "byManager": [
-      {
-        "name": "Ангелина Зименко",
-        "total": 21,
-        "won": 0,
-        "wonSum": 0,
-        "inWork": 21,
-        "inWorkSum": 0,
-        "lost": 0,
-        "avgDeal": null,
-        "avgCycleDays": null,
-        "conversionRate": null
-      }
-    ],
-    "lostReasons": {},
-    "kpiBlock": {
-      "КП выставлено": {
-        "stageId": "C14:FINAL_INVOICE",
-        "count": 0,
-        "sum": 0
-      },
-      "Текущая сделка": {
-        "stageId": "C14:PREPAYMENT_INVOIC",
-        "count": 0,
-        "sum": 0
-      },
-      "Поиск исполнителей": {
-        "stageId": "C14:PREPARATION",
-        "count": 0,
-        "sum": 0
-      },
-      "В работе": {
-        "stageId": "C14:EXECUTING",
-        "count": 21,
-        "sum": 0
-      }
-    },
-    "bySource": {
-      "Ангелина Зименко": 21
-    },
-    "avito": {
-      "itemsCount": 0,
-      "views": 0,
-      "contacts": 0,
-      "favorites": 0,
-      "calls": 0,
-      "balance": 587,
-      "conversion": "—",
-      "rentExpired": 7,
-      "scope": "rent"
-    },
-    "metrika": {
-      "visits": 27,
-      "users": 17,
-      "bounceRate": 33.3,
-      "depth": 3.07,
-      "bySource": {
-        "Direct traffic": 19,
-        "Search engine traffic": 8
-      },
-      "goalConversions": {}
-    }
-  },
   "latestMonth": {
     "label": "Декабрь 2026",
     "from": "2026-12-07",
-    "to": "2026-12-20",
-    "weeksCount": 2,
+    "to": "2026-12-27",
+    "weeksCount": 3,
     "deals": {
-      "total": 33,
+      "total": 72,
       "won": 0,
       "wonSum": 0,
-      "inWork": 33,
+      "inWork": 70,
       "inWorkSum": 0,
       "lost": 0,
       "winRate": null
@@ -6489,7 +6563,7 @@
       {
         "stageId": "C14:EXECUTING",
         "name": "В работе",
-        "count": 33,
+        "count": 70,
         "sum": 0,
         "semantics": "P"
       }
@@ -6497,10 +6571,10 @@
     "byManager": [
       {
         "name": "Ангелина Зименко",
-        "total": 33,
+        "total": 70,
         "won": 0,
         "wonSum": 0,
-        "inWork": 33,
+        "inWork": 70,
         "inWorkSum": 0,
         "lost": 0
       }
@@ -6524,13 +6598,13 @@
       },
       "В работе": {
         "stageId": 0,
-        "count": 33,
+        "count": 70,
         "sum": 0
       }
     },
     "bySource": {
-      "Ангелина Зименко": 32,
-      "Яндекс": 1
+      "Ангелина Зименко": 67,
+      "Яндекс": 3
     },
     "year": 2026,
     "month": 12,
@@ -6863,6 +6937,12 @@
         "label": "Неделя 51",
         "from": "2026-12-14",
         "to": "2026-12-20"
+      },
+      {
+        "id": "2026-W52",
+        "label": "Неделя 52",
+        "from": "2026-12-21",
+        "to": "2026-12-27"
       }
     ],
     "months": [
@@ -6924,7 +7004,7 @@
         "id": "2026-12",
         "label": "Декабрь 2026",
         "from": "2026-12-07",
-        "to": "2026-12-20"
+        "to": "2026-12-27"
       }
     ],
     "ranges": [
